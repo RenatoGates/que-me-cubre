@@ -5,18 +5,18 @@
   "aviso": null,
   "cubre": "no_encontrado",
   "etiqueta_veredicto": "No está en tu póliza",
-  "razonamiento": "Esquiar en una pista reglamentaria y autorizada no entra en la exclusión de esquí fuera de pistas, por lo que el caso no queda excluido por esa cláusula. Los pasajes revisados no describen una cobertura específica para fracturas, así que no puedo confirmar el monto ni el procedimiento de atención para tu caso.",
+  "razonamiento": "Esquiar en una pista autorizada no entra en la exclusión de esquí fuera de pistas, porque esa exclusión solo aplica fuera de pistas reglamentarias y autorizadas. Los pasajes revisados no describen ninguna cobertura de accidentes que cubra una fractura, y remiten a otros documentos que no aparecen aquí, por lo que no puedo confirmar si la fractura está cubierta.",
   "limite": null,
   "veredicto_ajustado": null,
-  "respuesta": "No encontré esto en tu póliza de forma directa. Los pasajes revisados tratan sobre exclusiones, y la que menciona el esquí solo excluye practicarlo fuera de pistas reglamentarias y autorizadas, así que tu caso no queda excluido por esa parte. Si fuiste en competencia o entrenamiento, sí podría aplicar otra exclusión de deportes.",
+  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan sobre exclusiones y sobre las condiciones generales, y no describen la cobertura de una fractura por accidente. Lo que sí encontré es que la exclusión de esquí aplica solo fuera de pistas autorizadas, así que tu caso no entra en ella. Para saber si te cubre, pregúntale a tu aseguradora por las Condiciones Particulares o Especiales de tu póliza.",
   "apertura_contradictoria": null,
   "condiciones": [],
   "exclusiones_aplicables": [],
   "podrian_aplicar": [
     {
-      "descripcion": "La exclusión de esquí fuera de pistas reglamentarias y autorizadas no aplicaría al esquiar en una pista autorizada, pero si la práctica hubiera sido en competencia o entrenamiento, podría aplicar la exclusión de deportes.",
+      "descripcion": "Si la lesión derivara de una grave imprudencia tuya o de un acto notoriamente peligroso, la póliza la excluiría.",
       "citas": [
-        2
+        3
       ]
     }
   ],
@@ -25,18 +25,18 @@
     {
       "n": 1,
       "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
-      "seccion": "PARTE C. EXCLUSIONES",
-      "articulo": "1. EXCLUSIONES GENERALES (parte 4 de 8)",
-      "pagina": 14,
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones (parte 2 de 3)",
+      "pagina": 3,
       "paginas": [
-        14
+        3
       ],
-      "texto_literal": "Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas.",
-      "pasaje": "P2",
-      "trozo_id": "pacifico_viajes:0041",
+      "texto_literal": "c. Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0011",
       "posicion": [
-        943,
-        1142
+        950,
+        1152
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -48,18 +48,41 @@
     {
       "n": 2,
       "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
-      "seccion": "PARTE C. EXCLUSIONES",
-      "articulo": "1. EXCLUSIONES GENERALES (parte 4 de 8)",
-      "pagina": 14,
+      "seccion": "PARTE G. CONDICIONES LEGALES",
+      "articulo": "6. Coberturas y Exclusiones",
+      "pagina": 29,
       "paginas": [
-        14
+        29
       ],
-      "texto_literal": "Deportes (profesional o amateur) Quedan expresamente excluidos los siguientes eventos: o Las asistencias que puedan ocurrir a consecuencia de entrenamiento, práctica o participación en toda clase de competencias deportivas, cualquiera sea el deporte que se practique en las mismas.",
-      "pasaje": "P2",
-      "trozo_id": "pacifico_viajes:0041",
+      "texto_literal": "PACIFICO SEGUROS brindará al ASEGURADO las coberturas del seguro en la forma y bajo los términos y condiciones establecidos en estas Condiciones Generales, en las Condiciones Particulares y/o Condiciones Especiales, de ser el caso.",
+      "pasaje": "P5",
+      "trozo_id": "pacifico_viajes:0097",
       "posicion": [
-        2,
-        283
+        28,
+        259
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 8 de 8)",
+      "pagina": 15,
+      "paginas": [
+        15
+      ],
+      "texto_literal": "Las enfermedades o lesiones derivadas de actos notoriamente peligrosos o riesgosos, de grave imprudencia del Titular, sean en forma directa o indirecta",
+      "pasaje": "P4",
+      "trozo_id": "pacifico_viajes:0045",
+      "posicion": [
+        44,
+        195
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -221,35 +244,52 @@
     "citas": [
       {
         "n": 1,
-        "pasaje": "P2",
-        "texto_literal": "Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas."
+        "pasaje": "P1",
+        "texto_literal": "c. Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas."
       },
       {
         "n": 2,
-        "pasaje": "P2",
-        "texto_literal": "Deportes (profesional o amateur) Quedan expresamente excluidos los siguientes eventos: o Las asistencias que puedan ocurrir a consecuencia de entrenamiento, práctica o participación en toda clase de competencias deportivas, cualquiera sea el deporte que se practique en las mismas."
+        "pasaje": "P5",
+        "texto_literal": "PACIFICO SEGUROS brindará al ASEGURADO las coberturas del seguro en la forma y bajo los términos y condiciones establecidos en estas Condiciones Generales, en las Condiciones Particulares y/o Condiciones Especiales, de ser el caso."
+      },
+      {
+        "n": 3,
+        "pasaje": "P4",
+        "texto_literal": "Las enfermedades o lesiones derivadas de actos notoriamente peligrosos o riesgosos, de grave imprudencia del Titular, sean en forma directa o indirecta"
       }
     ],
     "condiciones": [],
     "exclusiones_aplicables": [],
     "podrian_aplicar": [
       {
-        "descripcion": "La exclusión de esquí fuera de pistas reglamentarias y autorizadas no aplicaría al esquiar en una pista autorizada, pero si la práctica hubiera sido en competencia o entrenamiento, podría aplicar la exclusión de deportes.",
+        "descripcion": "Si la lesión derivara de una grave imprudencia tuya o de un acto notoriamente peligroso, la póliza la excluiría.",
         "citas": [
-          2
+          3
         ]
       }
     ],
-    "no_incluido_en_documento": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Condiciones Particulares y/o Condiciones Especiales",
+        "por_que_importa": "Las coberturas del seguro se rigen por lo que dicen estos documentos, y en los pasajes revisados no aparece el texto de la cobertura de accidentes que cubriría una fractura.",
+        "cita": 2
+      }
+    ],
     "limite": {
       "descripcion": "",
       "cita": 0
     },
-    "razonamiento": "Esquiar en una pista reglamentaria y autorizada no entra en la exclusión de esquí fuera de pistas, por lo que el caso no queda excluido por esa cláusula. Los pasajes revisados no describen una cobertura específica para fracturas, así que no puedo confirmar el monto ni el procedimiento de atención para tu caso.",
+    "razonamiento": "Esquiar en una pista autorizada no entra en la exclusión de esquí fuera de pistas, porque esa exclusión solo aplica fuera de pistas reglamentarias y autorizadas. Los pasajes revisados no describen ninguna cobertura de accidentes que cubra una fractura, y remiten a otros documentos que no aparecen aquí, por lo que no puedo confirmar si la fractura está cubierta.",
     "cubre": "no_encontrado",
-    "respuesta": "No encontré esto en tu póliza de forma directa. Los pasajes revisados tratan sobre exclusiones, y la que menciona el esquí solo excluye practicarlo fuera de pistas reglamentarias y autorizadas, así que tu caso no queda excluido por esa parte. Si fuiste en competencia o entrenamiento, sí podría aplicar otra exclusión de deportes."
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan sobre exclusiones y sobre las condiciones generales, y no describen la cobertura de una fractura por accidente. Lo que sí encontré es que la exclusión de esquí aplica solo fuera de pistas autorizadas, así que tu caso no entra en ella. Para saber si te cubre, pregúntale a tu aseguradora por las Condiciones Particulares o Especiales de tu póliza."
   },
-  "descartes": [],
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Condiciones Particulares y/o Condiciones Especiales",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    }
+  ],
   "proveedor": {
     "nombre": "claude",
     "modelo": "claude-haiku-5-5",
@@ -263,16 +303,16 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 7727,
-        "tokens_salida": 691,
+        "tokens_entrada": 7923,
+        "tokens_salida": 2596,
         "tokens_razonamiento": 0,
-        "segundos": 3.67,
-        "costo_usd": 0.001118
+        "segundos": 11.75,
+        "costo_usd": 0.00209
       }
     ],
-    "tokens": 8418,
-    "costo_usd": 0.001118,
-    "segundos": 3.67
+    "tokens": 10519,
+    "costo_usd": 0.00209,
+    "segundos": 11.75
   },
   "prueba": {
     "id": "P09",

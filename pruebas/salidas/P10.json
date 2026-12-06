@@ -3,25 +3,44 @@
   "pregunta": "Si durante el viaje el médico me pide una radiografía, ¿Rimac la cubre?",
   "documento": "Rimac Seguros · Seguro de Viaje",
   "aviso": null,
-  "cubre": "si",
-  "etiqueta_veredicto": "Cubre",
-  "razonamiento": "Una radiografía es un examen de ayuda al diagnóstico que el texto expresamente incluye como gasto cubierto por enfermedad o accidente, siempre que la indique el Departamento Médico de la Central de Asistencia. El pasaje no dice que la cobertura se limite a un monto ni que dependa de si el viaje es fuera del país, pero tampoco aclara si la orden de tu médico del viaje cuenta como indicación del Departamento Médico, por eso conviene confirmarlo con la central.",
-  "limite": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Como la radiografía es un examen de ayuda al diagnóstico por enfermedad o accidente, la póliza dice que la compañía se hará cargo de ella cuando sea ordenada por sus médicos. Como el servicio está dentro de un límite de gastos médicos cuyo monto no aparece en los pasajes, la cobertura tiene un tope que no se puede conocer con este documento.",
+  "limite": {
+    "descripcion": "La radiografía entra en el límite de gastos médicos u hospitalarios por accidente o enfermedad, cuyo monto no se indica en los pasajes.",
+    "cita": 3
+  },
   "veredicto_ajustado": null,
-  "respuesta": "Tu póliza cubre exámenes médicos complementarios, como las radiografías, cuando hay una enfermedad o accidente. La cobertura exige que la radiografía sea indicada por el Departamento Médico de la Central de Asistencia, no solo por tu médico, así que conviene confirmarlo con ellos.",
-  "apertura_contradictoria": null,
+  "respuesta": "Sí, tu póliza cubre las radiografías que se hagan por una enfermedad o accidente, siempre que las ordenen los médicos de la compañía. Sin embargo, este gasto está dentro de un límite de gastos médicos u hospitalarios, y el monto de ese límite no aparece en el documento, así que tendrías que pedir esa cifra a tu aseguradora.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza cubre las radiografías que se hagan por una enfermedad o accidente, siempre que las ordenen los médicos de la compañía."
+  },
   "condiciones": [
     {
-      "descripcion": "La radiografía debe ser ordenada por los médicos de La COMPAÑÍA (Departamento Médico de la Central de Asistencia), y se cubre hasta determinar un diagnóstico.",
+      "descripcion": "La radiografía debe ser indicada por los médicos de la compañía (Departamento Médico de la Central de Asistencia).",
       "citas": [
         1,
         2
+      ]
+    },
+    {
+      "descripcion": "Los gastos médicos están incluidos dentro del límite de gastos médicos u hospitalarios por accidente o enfermedad, cuyo monto no aparece en los pasajes revisados.",
+      "citas": [
+        3
       ]
     }
   ],
   "exclusiones_aplicables": [],
   "podrian_aplicar": [],
-  "no_incluido_en_documento": [],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "límite de gastos médicos u hospitalarios por accidente o enfermedad",
+      "por_que_importa": "El monto máximo de ese límite no está escrito en los pasajes, así que no se sabe hasta cuánto se cubre la radiografía.",
+      "cita": 3
+    }
+  ],
   "citas": [
     {
       "n": 1,
@@ -61,6 +80,29 @@
       "posicion": [
         534,
         648
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.6. Traslados médicos de emergencia por recomenda",
+      "pagina": 6,
+      "paginas": [
+        6
+      ],
+      "texto_literal": "Este servicio está incluido en el límite de gastos médicos u hospitalarios por accidente o enfermedad.",
+      "pasaje": "P4",
+      "trozo_id": "rimac_viajes:0041",
+      "posicion": [
+        925,
+        1027
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -175,27 +217,44 @@
         "n": 2,
         "pasaje": "P2",
         "texto_literal": "C. Exámenes médicos complementarios: Cuando sean indicados por el Departamento Médico de la Central de Asistencia."
+      },
+      {
+        "n": 3,
+        "pasaje": "P4",
+        "texto_literal": "Este servicio está incluido en el límite de gastos médicos u hospitalarios por accidente o enfermedad."
       }
     ],
     "condiciones": [
       {
-        "descripcion": "La radiografía debe ser ordenada por los médicos de La COMPAÑÍA (Departamento Médico de la Central de Asistencia), y se cubre hasta determinar un diagnóstico.",
+        "descripcion": "La radiografía debe ser indicada por los médicos de la compañía (Departamento Médico de la Central de Asistencia).",
         "citas": [
           1,
           2
+        ]
+      },
+      {
+        "descripcion": "Los gastos médicos están incluidos dentro del límite de gastos médicos u hospitalarios por accidente o enfermedad, cuyo monto no aparece en los pasajes revisados.",
+        "citas": [
+          3
         ]
       }
     ],
     "exclusiones_aplicables": [],
     "podrian_aplicar": [],
-    "no_incluido_en_documento": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "límite de gastos médicos u hospitalarios por accidente o enfermedad",
+        "por_que_importa": "El monto máximo de ese límite no está escrito en los pasajes, así que no se sabe hasta cuánto se cubre la radiografía.",
+        "cita": 3
+      }
+    ],
     "limite": {
-      "descripcion": "",
-      "cita": 0
+      "descripcion": "La radiografía entra en el límite de gastos médicos u hospitalarios por accidente o enfermedad, cuyo monto no se indica en los pasajes.",
+      "cita": 3
     },
-    "razonamiento": "Una radiografía es un examen de ayuda al diagnóstico que el texto expresamente incluye como gasto cubierto por enfermedad o accidente, siempre que la indique el Departamento Médico de la Central de Asistencia. El pasaje no dice que la cobertura se limite a un monto ni que dependa de si el viaje es fuera del país, pero tampoco aclara si la orden de tu médico del viaje cuenta como indicación del Departamento Médico, por eso conviene confirmarlo con la central.",
-    "cubre": "si",
-    "respuesta": "Tu póliza cubre exámenes médicos complementarios, como las radiografías, cuando hay una enfermedad o accidente. La cobertura exige que la radiografía sea indicada por el Departamento Médico de la Central de Asistencia, no solo por tu médico, así que conviene confirmarlo con ellos."
+    "razonamiento": "Como la radiografía es un examen de ayuda al diagnóstico por enfermedad o accidente, la póliza dice que la compañía se hará cargo de ella cuando sea ordenada por sus médicos. Como el servicio está dentro de un límite de gastos médicos cuyo monto no aparece en los pasajes, la cobertura tiene un tope que no se puede conocer con este documento.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza cubre las radiografías que se hagan por una enfermedad o accidente, siempre que las ordenen los médicos de la compañía. Sin embargo, este gasto está dentro de un límite de gastos médicos u hospitalarios, y el monto de ese límite no aparece en el documento, así que tendrías que pedir esa cifra a tu aseguradora."
   },
   "descartes": [],
   "proveedor": {
@@ -211,23 +270,22 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 6669,
-        "tokens_salida": 685,
+        "tokens_entrada": 6869,
+        "tokens_salida": 933,
         "tokens_razonamiento": 0,
-        "segundos": 3.74,
-        "costo_usd": 0.001009
+        "segundos": 4.19,
+        "costo_usd": 0.001153
       }
     ],
-    "tokens": 7354,
-    "costo_usd": 0.001009,
-    "segundos": 3.74
+    "tokens": 7802,
+    "costo_usd": 0.001153,
+    "segundos": 4.19
   },
   "prueba": {
     "id": "P10",
     "poliza": "rimac_viajes",
     "origen": "Propia",
     "veredictos_aceptables": [
-      "si",
       "con_limites"
     ],
     "que_deberia_pasar": "Citar el numeral 9.5 Exámenes de ayuda al diagnóstico del Artículo 9° (póliza a dos columnas)."

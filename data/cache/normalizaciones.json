@@ -44,6 +44,97 @@
       "razonamiento": 0
     }
   },
+  "2acb4b63a331dbac|tuve un accidente en el viaje y necesito que le avisen a mi esposa en lima rimac puede pasarle el mensaje": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Tuve un accidente en el viaje y necesito que le avisen a mi esposa en Lima, ¿Rimac puede pasarle el mensaje?",
+    "variantes": [
+      "Transmisión de mensajes urgentes del asegurado en caso de accidente durante el viaje, cobertura y servicios de asistencia",
+      "Exclusiones aplicables a los accidentes personales y a los servicios de asistencia en viaje, condiciones y limitaciones del beneficio",
+      "Vigencia del riesgo, territorialidad y límites del servicio de transmisión de mensajes urgentes durante el viaje asegurado",
+      "Procedimiento en caso de siniestro, cómo contactarse con la COMPAÑÍA y trámite para solicitar el servicio de mensajes urgentes",
+      "Línea de consulta y servicios de asistencia disponibles para el asegurado que sufre un accidente durante su viaje"
+    ],
+    "titulos": [
+      "Accidentes Personales",
+      "Asistencia Domiciliaria",
+      "Transmisión de mensajes urgentes",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "clausulas": [
+      "Accidentes Personales",
+      "Asistencia Domiciliaria"
+    ],
+    "articulos": [
+      "Transmisión de mensajes urgentes",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "hechos": [
+      "El asegurado tuvo un accidente durante el viaje",
+      "El asegurado necesita que se avise a su esposa en Lima",
+      "El asegurado pregunta si Rimac puede transmitir el mensaje"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3168,
+      "salida": 456,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|me internaron de emergencia durante el viaje y no puedo llamar a mi familia la asistencia les puede avisar": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Me internaron de emergencia durante el viaje y no puedo llamar a mi familia, ¿la asistencia les puede avisar?",
+    "variantes": [
+      "Si el Beneficiario o una tercera persona no pudiera comunicarse por una circunstancia, la Central de Servicios avisa a sus familiares durante una hospitalización de emergencia en el viaje",
+      "Exclusiones aplicables a una hospitalización de emergencia durante el viaje, como gastos o asistencia médica no consultados y autorizados previamente por la Central de Servicios",
+      "Vigencia del viaje, territorio y límites de la asistencia para una hospitalización de emergencia, hasta que el médico firme el alta del Beneficiario",
+      "Aviso y trámite: comunicarse con la Central de Servicios, aceptar las soluciones indicadas y proveer la documentación que confirme la procedencia del caso"
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Si el Beneficiario o una tercera persona no pudiera comunicarse por una circunstancia o",
+      "Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Si el Beneficiario o una tercera persona no pudiera comunicarse por una circunstancia o",
+      "Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "hechos": [
+      "Fue internado de emergencia durante el viaje",
+      "No puede llamar a su familia",
+      "Pregunta si la asistencia puede avisar a su familia"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2693,
+      "salida": 504,
+      "razonamiento": 0
+    }
+  },
   "61e8b4651899302e|me fracture la pierna esquiando en una pista autorizada en bariloche pacifico me cubre": {
     "version": 3,
     "documento": "pacifico_viajes",

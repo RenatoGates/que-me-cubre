@@ -3,22 +3,25 @@
   "pregunta": "Me torcí el dedo en Tarapoto y fui a un centro médico, ¿me cubre los gastos?",
   "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
   "aviso": null,
-  "cubre": "si",
-  "etiqueta_veredicto": "Cubre",
-  "razonamiento": "Torcerte el dedo en el viaje es un accidente durante el viaje, y la cobertura de gastos médicos por accidente cubre la atención de urgencia que impida continuar el viaje. No encuentro en los pasajes que el esguince de dedo sea específicamente un caso cubierto, así que depende de si la atención recibida fue de urgencia y de si te impidió seguir el viaje; el monto depende de otro documento.",
-  "limite": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Un torcedura de dedo durante el viaje es una lesión por accidente, y la cobertura de gastos médicos por accidente durante el viaje la incluye, pero está limitada por un monto fijado en otro documento y a tratamientos de urgencia. No sabemos si el tratamiento en el centro médico fue de urgencia o si el dedo impidió continuar el viaje, lo que puede afectar qué se reembolsa.",
+  "limite": {
+    "descripcion": "Hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro",
+    "cita": 1
+  },
   "veredicto_ajustado": null,
-  "respuesta": "Tu póliza cubre gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, siempre que sea una atención de urgencia que impida continuar el viaje. El monto máximo no está en los pasajes revisados: aparece en las Condiciones Particulares o el Certificado de Seguro, que deberías pedirle a tu aseguradora.",
+  "respuesta": "Tu póliza cubre gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, pero hasta el límite establecido en las Condiciones Particulares o el Certificado de Seguro, que no está en este documento. Además, la cobertura se limita a tratamientos de urgencia de cuadros agudos que impidan continuar el viaje.",
   "apertura_contradictoria": null,
   "condiciones": [
     {
-      "descripcion": "La cobertura es por gastos médicos y hospitalarios por accidente o enfermedad súbita ocurrida durante el viaje, hasta el límite fijado en las Condiciones Particulares o Certificado de Seguro.",
+      "descripcion": "La cobertura aplica a gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, hasta el límite fijado en las Condiciones Particulares o Certificado de Seguro.",
       "citas": [
         1
       ]
     },
     {
-      "descripcion": "Solo cubre tratamientos de urgencia que impidan continuar el viaje, no procedimientos de larga duración.",
+      "descripcion": "Los gastos médicos se limitan a tratamientos de urgencia de cuadros agudos que impidan la normal continuación del viaje, no a procedimientos de larga duración.",
       "citas": [
         2
       ]
@@ -60,12 +63,12 @@
       "paginas": [
         17
       ],
-      "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje y por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO.",
+      "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje",
       "pasaje": "P4",
       "trozo_id": "chubb_viajes_jetsmart:0064",
       "posicion": [
         1,
-        508
+        302
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -78,40 +81,17 @@
       "n": 3,
       "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
       "seccion": "Cláusula Adicional: Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
-      "articulo": "Artículo 3° Cobertura (parte 1 de 2)",
+      "articulo": "Artículo 3° Cobertura (parte 2 de 2)",
       "pagina": 16,
       "paginas": [
         16
       ],
-      "texto_literal": "Para fines de esta Cláusula Adicional, se entienden por gastos médicos y hospitalarios solamente los siguientes:",
-      "pasaje": "P5",
-      "trozo_id": "chubb_viajes_jetsmart:0061",
+      "texto_literal": "En caso de necesidad de Fisioterapia como resultado de lesiones provenientes de accidentes ocurridos o enfermedades contraídas durante el viaje, el ASEGURADO recibirá atención fisioterapéutica",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0062",
       "posicion": [
-        651,
-        763
-      ],
-      "verificacion": {
-        "en_pasaje": true,
-        "puntuacion_final_ignorada": null,
-        "pdfplumber": true,
-        "pypdf": true
-      }
-    },
-    {
-      "n": 4,
-      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
-      "seccion": "Cláusula Adicional: Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
-      "articulo": "Artículo 3° Cobertura (parte 1 de 2)",
-      "pagina": 16,
-      "paginas": [
-        16
-      ],
-      "texto_literal": "d)Exámenes médicos, de laboratorio, procedimientos de diagnóstico o terapéuticos, derecho de hospitalización, incluyendo los insumos utilizados durante la hospitalización, honorarios de médicos.",
-      "pasaje": "P5",
-      "trozo_id": "chubb_viajes_jetsmart:0061",
-      "posicion": [
-        1000,
-        1194
+        16,
+        208
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -283,28 +263,23 @@
       {
         "n": 2,
         "pasaje": "P4",
-        "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje y por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO."
+        "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje"
       },
       {
         "n": 3,
-        "pasaje": "P5",
-        "texto_literal": "Para fines de esta Cláusula Adicional, se entienden por gastos médicos y hospitalarios solamente los siguientes:"
-      },
-      {
-        "n": 4,
-        "pasaje": "P5",
-        "texto_literal": "d)Exámenes médicos, de laboratorio, procedimientos de diagnóstico o terapéuticos, derecho de hospitalización, incluyendo los insumos utilizados durante la hospitalización, honorarios de médicos."
+        "pasaje": "P1",
+        "texto_literal": "En caso de necesidad de Fisioterapia como resultado de lesiones provenientes de accidentes ocurridos o enfermedades contraídas durante el viaje, el ASEGURADO recibirá atención fisioterapéutica"
       }
     ],
     "condiciones": [
       {
-        "descripcion": "La cobertura es por gastos médicos y hospitalarios por accidente o enfermedad súbita ocurrida durante el viaje, hasta el límite fijado en las Condiciones Particulares o Certificado de Seguro.",
+        "descripcion": "La cobertura aplica a gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, hasta el límite fijado en las Condiciones Particulares o Certificado de Seguro.",
         "citas": [
           1
         ]
       },
       {
-        "descripcion": "Solo cubre tratamientos de urgencia que impidan continuar el viaje, no procedimientos de larga duración.",
+        "descripcion": "Los gastos médicos se limitan a tratamientos de urgencia de cuadros agudos que impidan la normal continuación del viaje, no a procedimientos de larga duración.",
         "citas": [
           2
         ]
@@ -315,17 +290,17 @@
     "no_incluido_en_documento": [
       {
         "nombre": "Condiciones Particulares y/o Certificado de Seguro",
-        "por_que_importa": "Ahí está fijado el monto máximo de la cobertura de gastos médicos, que no aparece en los pasajes revisados.",
+        "por_que_importa": "Ahí se fija el monto máximo de la cobertura de gastos médicos, que no aparece en este documento.",
         "cita": 1
       }
     ],
     "limite": {
-      "descripcion": "",
-      "cita": 0
+      "descripcion": "Hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro",
+      "cita": 1
     },
-    "razonamiento": "Torcerte el dedo en el viaje es un accidente durante el viaje, y la cobertura de gastos médicos por accidente cubre la atención de urgencia que impida continuar el viaje. No encuentro en los pasajes que el esguince de dedo sea específicamente un caso cubierto, así que depende de si la atención recibida fue de urgencia y de si te impidió seguir el viaje; el monto depende de otro documento.",
-    "cubre": "si",
-    "respuesta": "Tu póliza cubre gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, siempre que sea una atención de urgencia que impida continuar el viaje. El monto máximo no está en los pasajes revisados: aparece en las Condiciones Particulares o el Certificado de Seguro, que deberías pedirle a tu aseguradora."
+    "razonamiento": "Un torcedura de dedo durante el viaje es una lesión por accidente, y la cobertura de gastos médicos por accidente durante el viaje la incluye, pero está limitada por un monto fijado en otro documento y a tratamientos de urgencia. No sabemos si el tratamiento en el centro médico fue de urgencia o si el dedo impidió continuar el viaje, lo que puede afectar qué se reembolsa.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza cubre gastos médicos y hospitalarios por accidentes ocurridos durante el viaje, pero hasta el límite establecido en las Condiciones Particulares o el Certificado de Seguro, que no está en este documento. Además, la cobertura se limita a tratamientos de urgencia de cuadros agudos que impidan continuar el viaje."
   },
   "descartes": [
     {
@@ -347,24 +322,23 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 6881,
-        "tokens_salida": 1207,
+        "tokens_entrada": 7101,
+        "tokens_salida": 1109,
         "tokens_razonamiento": 0,
-        "segundos": 5.48,
-        "costo_usd": 0.001292
+        "segundos": 4.74,
+        "costo_usd": 0.001265
       }
     ],
-    "tokens": 8088,
-    "costo_usd": 0.001292,
-    "segundos": 5.48
+    "tokens": 8210,
+    "costo_usd": 0.001265,
+    "segundos": 4.74
   },
   "prueba": {
     "id": "P01",
     "poliza": "chubb_viajes_jetsmart",
     "origen": "Caso real (amigo del autor), texto literal",
     "veredictos_aceptables": [
-      "con_limites",
-      "si"
+      "con_limites"
     ],
     "que_deberia_pasar": "Mostrar la cobertura de gastos médicos por accidente durante el viaje (Art. 3°) y sus límites: monto fijado en las Condiciones Particulares, contingencias a más de 200 km del domicilio, y el trámite de reembolso cuando no se llamó a la Central de Asistencia."
   }

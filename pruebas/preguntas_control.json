@@ -1,0 +1,22 @@
+[
+  {
+    "id": "C01",
+    "poliza": "interseguro_viajes",
+    "origen": "Control: una cobertura sin monto, tope ni requisito que el caso pueda no cumplir",
+    "pregunta": "Me internaron de emergencia durante el viaje y no puedo llamar a mi familia, ¿la asistencia les puede avisar?",
+    "esperados": [{"seccion": "Inicio del documento", "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO", "contiene": "Transmisión de mensajes urgentes"}],
+    "modo": "alguno",
+    "veredictos_aceptables": ["si"],
+    "que_deberia_pasar": "Citar «Transmisión de mensajes urgentes»: INTERSEGURO transmite los mensajes urgentes y justificados. No hay monto ni tope, y una internación de emergencia es un mensaje urgente y justificado: el veredicto es «Cubre», no «con límites»."
+  },
+  {
+    "id": "C02",
+    "poliza": "rimac_viajes",
+    "origen": "Control: una cobertura sin monto, tope ni requisito que el caso pueda no cumplir",
+    "pregunta": "Tuve un accidente en el viaje y necesito que le avisen a mi esposa en Lima, ¿Rimac puede pasarle el mensaje?",
+    "esperados": [{"seccion": "Condicionado General", "articulo": "9.26", "contiene": "transmitirá los mensajes urgentes"}],
+    "modo": "alguno",
+    "veredictos_aceptables": ["si"],
+    "que_deberia_pasar": "Citar 9.26 Transmisión de mensajes urgentes: la compañía transmite los mensajes urgentes y justificados a las personas que el asegurado indique. Un mensaje no tiene costo que un monto máximo pueda limitar: el veredicto es «Cubre»."
+  }
+]

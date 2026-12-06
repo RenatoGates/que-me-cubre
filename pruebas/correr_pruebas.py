@@ -5,6 +5,7 @@
     python pruebas/correr_pruebas.py --solo P02
 
     python pruebas/correr_pruebas.py --rehacer --esfuerzo low --salidas salidas_low --resumen resultados_low.md
+    python pruebas/correr_pruebas.py --preguntas preguntas_control.json --salidas salidas_control --resumen resultados_control.md
 
 Usa el proveedor de QMC_PROVEEDOR (claude por defecto) con su clave en .env. Antes normaliza
 las preguntas que falten en la caché versionada (data/cache/), así las pruebas y el demo
@@ -143,6 +144,7 @@ def main() -> int:
     p.add_argument("--esfuerzo", help="esfuerzo de razonamiento de la respuesta (low, medium, high)")
     p.add_argument("--salidas", default="salidas", help="carpeta dentro de pruebas/ para las salidas")
     p.add_argument("--resumen", default="resultados.md")
+    p.add_argument("--preguntas", help="otro archivo de preguntas dentro de pruebas/ (por ejemplo preguntas_control.json)")
     args = p.parse_args()
     salidas = PRUEBAS / args.salidas
     try:
@@ -153,7 +155,7 @@ def main() -> int:
         print(f"✗ {e}")
         return 1
 
-    todas = preguntas()
+    todas = preguntas(args.preguntas)
     elegidas = [q for q in todas if not args.solo or q["id"] in args.solo]
     con_cuota = proveedor.nombre == "groq"
     espera_reintento = ESPERA_REINTENTO if con_cuota else 2

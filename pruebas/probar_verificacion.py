@@ -160,7 +160,7 @@ def main() -> int:
     print("Apertura del texto contra el veredicto (se marca, no se borra):")
 
     def abre(respuesta: str, cubre: str) -> tuple[str, str | None, str]:
-        # «con límites» solo vale con un límite concreto y su cita (si no, pasa a «Cubre»: abajo)
+        # «con límites» va con un límite concreto y su cita (abajo, qué pasa si falta)
         limite = {"descripcion": "solo urgencias", "cita": crudo["citas"][0]["n"]} if cubre == "con_limites" else {"descripcion": "", "cita": 0}
         f, d = _validar({**crudo, "cubre": cubre, "respuesta": respuesta, "limite": limite}, pas, pol)
         marca = f["apertura_contradictoria"]
@@ -180,18 +180,25 @@ def main() -> int:
          abre("Si la radiografía es de urgencia, tu póliza la cubre.", "con_limites")[1], None)
     caso("'No obstante, …' no es un 'No'", abre("No obstante, tu póliza cubre urgencias.", "con_limites")[1], None)
 
-    print("«Con límites» exige un límite concreto con su cita:")
+    print("«Con límites» va con un límite citado y nunca pasa a «Cubre» en silencio:")
     sin_limite, d = _validar({**crudo, "cubre": "con_limites", "respuesta": "Cubre.", "limite": {"descripcion": "", "cita": 0}}, pas, pol)
-    caso("sin límite nombrado, «con límites» pasa a «Cubre» y queda anotado",
-         (sin_limite["cubre"], sin_limite["etiqueta_veredicto"], sin_limite["limite"], sin_limite["veredicto_ajustado"]),
-         ("si", "Cubre", None, "con_limites sin un límite concreto citado"))
+    caso("sin límite nombrado pero con una condición citada, sigue «con límites» y el límite sale de esa condición",
+         (sin_limite["cubre"], sin_limite["etiqueta_veredicto"], sin_limite["limite"]["descripcion"].startswith("El monto máximo"),
+          sin_limite["limite"]["cita"] >= 1, sin_limite["veredicto_ajustado"]),
+         ("con_limites", "Cubre con límites", True, True, "límite tomado de la primera condición citada"))
     cita_falsa, d = _validar({**crudo, "cubre": "con_limites", "respuesta": "Cubre.", "limite": {"descripcion": "hasta USD 500", "cita": 99}},
                              pas, pol)
-    caso("con un límite que cita algo que no está entre las citas verificadas, tampoco", cita_falsa["cubre"], "si")
+    caso("con un límite que cita algo que no está entre las citas verificadas, tampoco pasa a «Cubre»",
+         (cita_falsa["cubre"], cita_falsa["limite"]["descripcion"] != "hasta USD 500"), ("con_limites", True))
+    nada, d = _validar({**crudo, "cubre": "con_limites", "respuesta": "Cubre.", "condiciones": [], "exclusiones_aplicables": [],
+                        "limite": {"descripcion": "", "cita": 0}}, pas, pol)
+    caso("solo sin ningún límite ni condición citada pasa a «Cubre», y queda anotado",
+         (nada["cubre"], nada["limite"], nada["veredicto_ajustado"]), ("si", None, "con_limites sin ningún límite ni condición citada"))
     con_limite, d = _validar({**crudo, "cubre": "con_limites", "respuesta": "Cubre.",
                               "limite": {"descripcion": "solo urgencias", "cita": crudo["citas"][0]["n"]}}, pas, pol)
     caso("con el límite y su cita verificada, queda «Cubre con límites» y el límite sale con su cita",
-         (con_limite["cubre"], con_limite["limite"]["descripcion"], con_limite["limite"]["cita"] >= 1), ("con_limites", "solo urgencias", True))
+         (con_limite["cubre"], con_limite["limite"]["descripcion"], con_limite["limite"]["cita"] >= 1, con_limite["veredicto_ajustado"]),
+         ("con_limites", "solo urgencias", True, None))
 
     print(f"\n{'Todo bien' if not FALLAS else f'{len(FALLAS)} fallas'}.")
     return 1 if FALLAS else 0

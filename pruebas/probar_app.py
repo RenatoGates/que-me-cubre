@@ -151,7 +151,7 @@ def main() -> int:
     caso("P02: responde sin errores", not at.exception, str(at.exception))
     t = textos(at)
     html = "\n".join(m.value for m in at.markdown)
-    caso("P02: el veredicto arriba es la etiqueta del campo estructurado", 'class="qmc-veredicto"' in html and ">Cubre</div>" in html)
+    caso("P02: el veredicto arriba es la etiqueta del campo estructurado", 'class="qmc-veredicto"' in html and ">Cubre con límites</div>" in html)
     p02 = json.loads((RAIZ / "pruebas" / "salidas" / "P02.json").read_text(encoding="utf-8"))
     if p02.get("podrian_aplicar"):
         caso("P02: 'podrían aplicar' aparte y como posibilidad",
@@ -172,7 +172,7 @@ def main() -> int:
     t = textos(at)
     html = "\n".join(m.value for m in at.markdown)
     caso("P01: responde sin errores", not at.exception, str(at.exception))
-    caso("P01: veredicto, B4 y citas", ">Cubre</div>" in html and any("B4" in w.body for w in at.warning)
+    caso("P01: veredicto, B4 y citas", ">Cubre con límites</div>" in html and any("B4" in w.body for w in at.warning)
          and "Citas de tu póliza" in t)
 
     # Qué hacer ahora: sin modelo (maqueta) muestra las cláusulas del aviso del siniestro, sin inventar pasos
