@@ -1,0 +1,245 @@
+{
+  "modo": "completo",
+  "pregunta": "Tuve un accidente en el viaje y necesito que le avisen a mi esposa en Lima, ¿Rimac puede pasarle el mensaje?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "si",
+  "etiqueta_veredicto": "Cubre",
+  "razonamiento": "Tu accidente en el viaje es un evento de los que la póliza atiende, y el pasaje de transmisión de mensajes urgentes dice que la compañía transmite mensajes urgentes relativos a esos eventos a las personas que indiques. No dice cómo se hace ni si el aviso tiene un plazo, así que debes confirmarlo con la central.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza dice que la compañía transmite mensajes urgentes y justificados relativos a los eventos que cubre, a las personas que tú indiques en el momento. Para hacerlo, comunícate con la Central de Asistencia usando el número que figura en tu póliza. Los pasajes no dicen más detalles sobre cómo se transmite el mensaje.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "La compañía transmite mensajes urgentes y justificados relativos a los eventos cubiertos por las prestaciones, a las personas que indiques al surgir la necesidad.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Para usar la póliza debes contactar la Central de Asistencia, cuyo número figura en la póliza.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+      "pagina": 8,
+      "paginas": [
+        8
+      ],
+      "texto_literal": "La COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0062",
+      "posicion": [
+        38,
+        293
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+      "pagina": 12,
+      "paginas": [
+        12
+      ],
+      "texto_literal": "Dándose la necesidad de utilizar esta póliza, el ASEGURADO tendrá que contactar la Central de Asistencia de la COMPAÑÍA, mediante el número de teléfono que se indica en la Póliza.",
+      "pasaje": "P3",
+      "trozo_id": "rimac_viajes:0098",
+      "posicion": [
+        39,
+        218
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+    "Cláusula Adicional de Asistencia Domiciliaria › 2. BENEFICIOS ADICIONALES",
+    "Condicionado General de la Póliza › ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+    "Condicionado General de la Póliza › ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.6. En caso de PÉRDIDA DEL EQUIPAJE",
+    "Cláusula Adicional de Asistencia Domiciliaria › 4. PROCEDIMIENTO EN CASO DE SINIESTROS"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0062",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.26 Transmisión de mensajes urgentes\nLa COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0125",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "2. BENEFICIOS ADICIONALES",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "2. BENEFICIOS ADICIONALES\nBajo los alcances de esta cláusula, la COMPAÑÍA otorga los siguientes beneficios adicionales:\n2.1. Datos y Coordinaciones Si durante la vigencia de la Póliza, el ASEGURADO requiere información sobre florerías y/o restaurantes y/o teatros y/o museos y/o cines y/o eventos y/o servicios de ambulancias y/o médicos y/o clínicas y/o centros hospitalarios y/o veterinarias y/o técnicos de artefactos electrodomésticos y/o agencias de Empleados del Hogar y/o agencia de niñeras temporales y/o números de servicios de emergencia, ubicados en todo el Perú, la COMPAÑÍA proporcionará esta información verbalmente por vía telefónica.\nAsimismo, a solicitud del ASEGURADO, coordinará la entrega del producto o servicio requerido, siendo de cargo del ASEGURADO, el costo de dicho producto o servicio requerido."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0098",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        12
+      ],
+      "texto": "25.1 Cómo contactarse con la COMPAÑÍA:\nDándose la necesidad de utilizar esta póliza, el ASEGURADO tendrá que contactar la Central de Asistencia de la COMPAÑÍA, mediante el número de teléfono que se indica en la Póliza. Cuando se trate de un problema de salud, cuya emergencia imposibilite la comunicación previa a la central, el ASEGURADO se encuentra obligado a comunicar el evento dentro de las 24 horas, informando las razones que le impidieron dar el aviso en forma oportuna.\nEn esta llamada el ASEGURADO deberá informar:\na) Su nombre y el número de la póliza;\nb) El lugar y el teléfono donde se encuentra;\nc) El problema y el tipo de información o ayuda necesarios."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0103",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.6. En caso de PÉRDIDA DEL EQUIPAJE",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "25.6 En caso de PÉRDIDA DEL EQUIPAJE\n• Informe comprobante de la pérdida emitida por la Empresa Aérea responsable (PIR-Property Irregularity Report), que señale el peso, en kilogramos del Equipaje extraviado. Ticket original del Equipaje.\n• Recibo de indemnización emitido por el TRANSPORTE PÚBLICO AUTORIZADO.\nEl ASEGURADO o su beneficiario tendrán que presentar todos los documentos descritos con anterioridad en un plazo máximo de 30 (treinta) días después de ocurrido el accidente, dejando a salvo, el derecho del ASEGURADO de acudir a la vía judicial.\nProcedimiento para efectuar consultas y reclamos:\nEn caso de consultas o reclamos puede escribir nos a: reclamos@rimac.com.pe, contactarnos vía telefónica al 411-3000 o a nuestra Central de Asistencia o a través de nuestra Página Web: www.rimac.com, también nos podrá ubicar en nuestra Oficina Principal en la Av. Las Begonias 475 piso 2, San Isidro, Lima."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0128",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "4. PROCEDIMIENTO EN CASO DE SINIESTROS",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        19
+      ],
+      "texto": "4. PROCEDIMIENTO EN CASO DE SINIESTROS\nEn caso de producirse un hecho fortuito amparado de acuerdo con lo estipulado por el numeral 1° de esta cláusula, el ASEGURADO deberá comunicarse con la COMPAÑÍA a los teléfonos detallados en las Condiciones Generales de Seguro."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad."
+      },
+      {
+        "n": 2,
+        "pasaje": "P3",
+        "texto_literal": "Dándose la necesidad de utilizar esta póliza, el ASEGURADO tendrá que contactar la Central de Asistencia de la COMPAÑÍA, mediante el número de teléfono que se indica en la Póliza."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La compañía transmite mensajes urgentes y justificados relativos a los eventos cubiertos por las prestaciones, a las personas que indiques al surgir la necesidad.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Para usar la póliza debes contactar la Central de Asistencia, cuyo número figura en la póliza.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu accidente en el viaje es un evento de los que la póliza atiende, y el pasaje de transmisión de mensajes urgentes dice que la compañía transmite mensajes urgentes relativos a esos eventos a las personas que indiques. No dice cómo se hace ni si el aviso tiene un plazo, así que debes confirmarlo con la central.",
+    "cubre": "si",
+    "respuesta": "Sí, tu póliza dice que la compañía transmite mensajes urgentes y justificados relativos a los eventos que cubre, a las personas que tú indiques en el momento. Para hacerlo, comunícate con la Central de Asistencia usando el número que figura en tu póliza. Los pasajes no dicen más detalles sobre cómo se transmite el mensaje."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 6448,
+        "tokens_salida": 695,
+        "tokens_razonamiento": 0,
+        "segundos": 3.67,
+        "costo_usd": 0.000992
+      }
+    ],
+    "tokens": 7143,
+    "costo_usd": 0.000992,
+    "segundos": 3.67
+  },
+  "prueba": {
+    "id": "C02",
+    "poliza": "rimac_viajes",
+    "origen": "Control: una cobertura sin monto, tope ni requisito que el caso pueda no cumplir",
+    "veredictos_aceptables": [
+      "si"
+    ],
+    "que_deberia_pasar": "Citar 9.26 Transmisión de mensajes urgentes: la compañía transmite los mensajes urgentes y justificados a las personas que el asegurado indique. Un mensaje no tiene costo que un monto máximo pueda limitar: el veredicto es «Cubre»."
+  }
+}

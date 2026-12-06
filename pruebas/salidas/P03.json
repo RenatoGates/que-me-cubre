@@ -3,51 +3,46 @@
   "pregunta": "La aerolínea perdió mi maleta en el vuelo, ¿qué me pagan?",
   "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
   "aviso": null,
-  "cubre": "si",
-  "etiqueta_veredicto": "Cubre",
-  "razonamiento": "Tu maleta perdida por la aerolínea entra en la cobertura de extravío de equipaje, que paga según el peso y hasta el monto declarado en el informe de pérdida. La cifra máxima no está en este documento, así que no puedo decir cuánto te pagarían.",
-  "limite": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Si la aerolínea perdió tu maleta, la cobertura de pérdida de equipaje puede pagarte según el peso del equipaje, pero solo si no llega en 72 horas. El monto máximo depende de un documento que no tengo, así que no sé cuánto recibirías.",
+  "limite": {
+    "descripcion": "El pago tiene un tope igual al monto declarado en el informe de pérdida, y el monto exacto lo fijan las Condiciones Particulares y/o el Certificado de Seguro.",
+    "cita": 2
+  },
   "veredicto_ajustado": null,
-  "respuesta": "Tu póliza cubre el extravío de equipaje cuando la maleta queda bajo responsabilidad de un transporte público autorizado, como un avión, y el beneficio se da si no llega hasta 72 horas después de tu llegada. El pago se calcula por el peso de tu equipaje, hasta el monto declarado en el informe de pérdida, pero el monto máximo está en las Condiciones Particulares o el Certificado de Seguro, que no tengo en mis pasajes.",
+  "respuesta": "Tu póliza puede pagarte por la pérdida de equipaje, calculado según el peso de la maleta y con un tope igual al monto declarado en el informe de pérdida. Solo aplica si la maleta no llega hasta 72 horas después de tu llegada al destino. El monto máximo exacto está en las Condiciones Particulares o el Certificado de Seguro, que no tengo a la vista.",
   "apertura_contradictoria": null,
   "condiciones": [
     {
-      "descripcion": "El pago es por el peso del equipaje, hasta el monto declarado en el informe de pérdida, y se descuenta lo que ya te paguen por demora de equipaje si tu plan lo incluye.",
+      "descripcion": "La aerolínea debe ser un transporte público autorizado y debes presentar el informe de pérdida (PIR) o su equivalente.",
       "citas": [
-        1,
-        2
+        1
       ]
     },
     {
-      "descripcion": "El beneficio aplica cuando el equipaje no llega hasta 72 horas después de tu llegada al destino indicado en el boleto.",
+      "descripcion": "El beneficio aplica si el equipaje no llega hasta 72 horas después de tu llegada al destino indicado en el billete.",
       "citas": [
         3
       ]
     },
     {
-      "descripcion": "Debes presentar el informe de pérdida (PIR) o su equivalente; el monto máximo se fija en las Condiciones Particulares y/o Certificado de Seguro.",
+      "descripcion": "El pago se calcula por el peso del equipaje, con un tope igual al monto declarado en el informe de pérdida, y sujeto a lo que fijan las Condiciones Particulares y/o el Certificado de Seguro.",
       "citas": [
         1,
         2
       ]
-    }
-  ],
-  "exclusiones_aplicables": [],
-  "podrian_aplicar": [
+    },
     {
-      "descripcion": "Si no pudieras llamar a la Central de Asistencia, puedes pedir el beneficio presentando los documentos directamente en las oficinas de la compañía.",
+      "descripcion": "Debes presentar el informe de pérdida y el ticket del equipaje en las oficinas de la compañía.",
       "citas": [
         4
       ]
     }
   ],
-  "no_incluido_en_documento": [
-    {
-      "nombre": "cláusula G2 - Reembolso de Gastos por demora de Equipaje",
-      "por_que_importa": "Si tu plan la incluye, lo que te paguen por ella se descuenta de lo que te corresponde por la pérdida.",
-      "cita": 2
-    }
-  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
   "citas": [
     {
       "n": 1,
@@ -127,12 +122,12 @@
       "paginas": [
         47
       ],
-      "texto_literal": "La COMPAÑÍA tendrá un plazo máximo de treinta (30) días contados desde la recepción completa de los documentos antes indicados, para aprobar o rechazar la solicitud de cobertura;",
+      "texto_literal": "El ASEGURADO o el BENEFICIARIO podrá presentar los documentos en cualquier momento, sin plazo límite específico, pero antes del plazo de prescripción establecido por la normatividad vigente:",
       "pasaje": "P5",
       "trozo_id": "chubb_viajes_jetsmart:0169",
       "posicion": [
-        841,
-        1019
+        313,
+        503
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -296,59 +291,52 @@
       {
         "n": 4,
         "pasaje": "P5",
-        "texto_literal": "La COMPAÑÍA tendrá un plazo máximo de treinta (30) días contados desde la recepción completa de los documentos antes indicados, para aprobar o rechazar la solicitud de cobertura;"
+        "texto_literal": "El ASEGURADO o el BENEFICIARIO podrá presentar los documentos en cualquier momento, sin plazo límite específico, pero antes del plazo de prescripción establecido por la normatividad vigente:"
       }
     ],
     "condiciones": [
       {
-        "descripcion": "El pago es por el peso del equipaje, hasta el monto declarado en el informe de pérdida, y se descuenta lo que ya te paguen por demora de equipaje si tu plan lo incluye.",
+        "descripcion": "La aerolínea debe ser un transporte público autorizado y debes presentar el informe de pérdida (PIR) o su equivalente.",
         "citas": [
-          1,
-          2
+          1
         ]
       },
       {
-        "descripcion": "El beneficio aplica cuando el equipaje no llega hasta 72 horas después de tu llegada al destino indicado en el boleto.",
+        "descripcion": "El beneficio aplica si el equipaje no llega hasta 72 horas después de tu llegada al destino indicado en el billete.",
         "citas": [
           3
         ]
       },
       {
-        "descripcion": "Debes presentar el informe de pérdida (PIR) o su equivalente; el monto máximo se fija en las Condiciones Particulares y/o Certificado de Seguro.",
+        "descripcion": "El pago se calcula por el peso del equipaje, con un tope igual al monto declarado en el informe de pérdida, y sujeto a lo que fijan las Condiciones Particulares y/o el Certificado de Seguro.",
         "citas": [
           1,
           2
         ]
-      }
-    ],
-    "exclusiones_aplicables": [],
-    "podrian_aplicar": [
+      },
       {
-        "descripcion": "Si no pudieras llamar a la Central de Asistencia, puedes pedir el beneficio presentando los documentos directamente en las oficinas de la compañía.",
+        "descripcion": "Debes presentar el informe de pérdida y el ticket del equipaje en las oficinas de la compañía.",
         "citas": [
           4
         ]
       }
     ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
     "no_incluido_en_documento": [
       {
         "nombre": "Condiciones Particulares y/o Certificado de Seguro",
-        "por_que_importa": "Ahí se fija el monto máximo que te pueden pagar por el equipaje.",
-        "cita": 2
-      },
-      {
-        "nombre": "cláusula G2 - Reembolso de Gastos por demora de Equipaje",
-        "por_que_importa": "Si tu plan la incluye, lo que te paguen por ella se descuenta de lo que te corresponde por la pérdida.",
+        "por_que_importa": "Es donde se fija el monto máximo que te pueden pagar por el equipaje, y no aparece en este documento.",
         "cita": 2
       }
     ],
     "limite": {
-      "descripcion": "",
-      "cita": 0
+      "descripcion": "El pago tiene un tope igual al monto declarado en el informe de pérdida, y el monto exacto lo fijan las Condiciones Particulares y/o el Certificado de Seguro.",
+      "cita": 2
     },
-    "razonamiento": "Tu maleta perdida por la aerolínea entra en la cobertura de extravío de equipaje, que paga según el peso y hasta el monto declarado en el informe de pérdida. La cifra máxima no está en este documento, así que no puedo decir cuánto te pagarían.",
-    "cubre": "si",
-    "respuesta": "Tu póliza cubre el extravío de equipaje cuando la maleta queda bajo responsabilidad de un transporte público autorizado, como un avión, y el beneficio se da si no llega hasta 72 horas después de tu llegada. El pago se calcula por el peso de tu equipaje, hasta el monto declarado en el informe de pérdida, pero el monto máximo está en las Condiciones Particulares o el Certificado de Seguro, que no tengo en mis pasajes."
+    "razonamiento": "Si la aerolínea perdió tu maleta, la cobertura de pérdida de equipaje puede pagarte según el peso del equipaje, pero solo si no llega en 72 horas. El monto máximo depende de un documento que no tengo, así que no sé cuánto recibirías.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza puede pagarte por la pérdida de equipaje, calculado según el peso de la maleta y con un tope igual al monto declarado en el informe de pérdida. Solo aplica si la maleta no llega hasta 72 horas después de tu llegada al destino. El monto máximo exacto está en las Condiciones Particulares o el Certificado de Seguro, que no tengo a la vista."
   },
   "descartes": [
     {
@@ -370,24 +358,23 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 8300,
-        "tokens_salida": 1400,
+        "tokens_entrada": 8504,
+        "tokens_salida": 1332,
         "tokens_razonamiento": 0,
-        "segundos": 5.74,
-        "costo_usd": 0.00153
+        "segundos": 5.44,
+        "costo_usd": 0.001516
       }
     ],
-    "tokens": 9700,
-    "costo_usd": 0.00153,
-    "segundos": 5.74
+    "tokens": 9836,
+    "costo_usd": 0.001516,
+    "segundos": 5.44
   },
   "prueba": {
     "id": "P03",
     "poliza": "chubb_viajes_jetsmart",
     "origen": "Propia",
     "veredictos_aceptables": [
-      "con_limites",
-      "si"
+      "con_limites"
     ],
     "que_deberia_pasar": "Citar la cláusula de Pérdida de Equipaje: pago calculado por peso, limitado a lo declarado en el informe de pérdida (PIR)."
   }

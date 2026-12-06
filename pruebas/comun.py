@@ -19,8 +19,8 @@ SALIDAS = PRUEBAS / "salidas"
 PREGUNTAS = PRUEBAS / "preguntas.json"
 
 
-def preguntas() -> list[dict]:
-    return json.loads(PREGUNTAS.read_text(encoding="utf-8"))
+def preguntas(archivo: str | None = None) -> list[dict]:
+    return json.loads((PRUEBAS / archivo if archivo else PREGUNTAS).read_text(encoding="utf-8"))
 
 
 @lru_cache(maxsize=None)

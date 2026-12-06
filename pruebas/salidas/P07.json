@@ -5,23 +5,24 @@
   "aviso": null,
   "cubre": "no",
   "etiqueta_veredicto": "No cubre",
-  "razonamiento": "Una operación de nariz por estética es un tratamiento estético y una cirugía plástica electiva, y ambas están excluidas en la cobertura de gastos médicos durante el viaje. La única excepción que mencionan los pasajes es que la cirugía sea consecuencia de una lesión accidental, lo que no es tu caso según lo que contaste.",
+  "razonamiento": "Lo que describes es una operación de nariz por estética, que los pasajes excluyen expresamente como tratamiento estético, cirugía plástica electiva. Solo se cubriría si fuera consecuencia de una lesión accidental, lo que no mencionaste.",
   "limite": null,
   "veredicto_ajustado": null,
-  "respuesta": "No, tu póliza no cubre una operación de nariz por motivos estéticos durante el viaje. Los tratamientos estéticos y la cirugía plástica están excluidos, salvo que la cirugía sea consecuencia de una lesión accidental cubierta.",
+  "respuesta": "No, tu póliza no cubre una operación de nariz por estética. Los pasajes excluyen los tratamientos estéticos y la cirugía plástica, salvo que sea resultado de una lesión accidental. Tampoco cubre los procedimientos electivos.",
   "apertura_contradictoria": null,
   "condiciones": [],
   "exclusiones_aplicables": [
     {
-      "descripcion": "Los tratamientos estéticos están excluidos de la cobertura de gastos médicos durante el viaje.",
+      "descripcion": "La póliza excluye los tratamientos estéticos y la cirugía plástica, salvo que sea resultado de una lesión accidental.",
       "citas": [
-        1
+        1,
+        2
       ]
     },
     {
-      "descripcion": "La cirugía plástica está excluida, salvo que sea consecuencia de una lesión accidental cubierta.",
+      "descripcion": "La póliza excluye los procedimientos electivos, es decir, los que se pueden programar y no son urgentes.",
       "citas": [
-        2
+        3
       ]
     }
   ],
@@ -66,6 +67,29 @@
       "posicion": [
         160,
         241
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "articulo": "Artículo 5° Exclusiones (parte 5 de 5)",
+      "pagina": 18,
+      "paginas": [
+        18
+      ],
+      "texto_literal": "mm)Procedimientos electivos o adelantar tratamientos o procedimientos de larga duración.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0069",
+      "posicion": [
+        1038,
+        1126
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -220,20 +244,26 @@
         "n": 2,
         "pasaje": "P1",
         "texto_literal": "cc)Cirugía reparadora, plástica, excepto como resultado de una lesión accidental."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "mm)Procedimientos electivos o adelantar tratamientos o procedimientos de larga duración."
       }
     ],
     "condiciones": [],
     "exclusiones_aplicables": [
       {
-        "descripcion": "Los tratamientos estéticos están excluidos de la cobertura de gastos médicos durante el viaje.",
+        "descripcion": "La póliza excluye los tratamientos estéticos y la cirugía plástica, salvo que sea resultado de una lesión accidental.",
         "citas": [
-          1
+          1,
+          2
         ]
       },
       {
-        "descripcion": "La cirugía plástica está excluida, salvo que sea consecuencia de una lesión accidental cubierta.",
+        "descripcion": "La póliza excluye los procedimientos electivos, es decir, los que se pueden programar y no son urgentes.",
         "citas": [
-          2
+          3
         ]
       }
     ],
@@ -243,9 +273,9 @@
       "descripcion": "",
       "cita": 0
     },
-    "razonamiento": "Una operación de nariz por estética es un tratamiento estético y una cirugía plástica electiva, y ambas están excluidas en la cobertura de gastos médicos durante el viaje. La única excepción que mencionan los pasajes es que la cirugía sea consecuencia de una lesión accidental, lo que no es tu caso según lo que contaste.",
+    "razonamiento": "Lo que describes es una operación de nariz por estética, que los pasajes excluyen expresamente como tratamiento estético, cirugía plástica electiva. Solo se cubriría si fuera consecuencia de una lesión accidental, lo que no mencionaste.",
     "cubre": "no",
-    "respuesta": "No, tu póliza no cubre una operación de nariz por motivos estéticos durante el viaje. Los tratamientos estéticos y la cirugía plástica están excluidos, salvo que la cirugía sea consecuencia de una lesión accidental cubierta."
+    "respuesta": "No, tu póliza no cubre una operación de nariz por estética. Los pasajes excluyen los tratamientos estéticos y la cirugía plástica, salvo que sea resultado de una lesión accidental. Tampoco cubre los procedimientos electivos."
   },
   "descartes": [],
   "proveedor": {
@@ -261,16 +291,16 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 8077,
-        "tokens_salida": 513,
+        "tokens_entrada": 8301,
+        "tokens_salida": 553,
         "tokens_razonamiento": 0,
-        "segundos": 3.06,
-        "costo_usd": 0.001064
+        "segundos": 2.84,
+        "costo_usd": 0.001107
       }
     ],
-    "tokens": 8590,
-    "costo_usd": 0.001064,
-    "segundos": 3.06
+    "tokens": 8854,
+    "costo_usd": 0.001107,
+    "segundos": 2.84
   },
   "prueba": {
     "id": "P07",

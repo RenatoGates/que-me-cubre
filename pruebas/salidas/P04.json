@@ -3,31 +3,34 @@
   "pregunta": "Tengo diabetes desde hace años; si me descompenso durante el viaje, ¿me cubren la atención?",
   "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
   "aviso": null,
-  "cubre": "si",
-  "etiqueta_veredicto": "Cubre",
-  "razonamiento": "Tu diabetes desde hace años y una descompensación durante el viaje se podrían tratar como una enfermedad aguda cubierta por gastos médicos durante el viaje, pero los pasajes no mencionan la diabetes ni las descompensaciones. La cobertura solo alcanza tratamientos de urgencia de cuadros agudos que impidan seguir el viaje, y no procedimientos de larga duración, así que el resultado depende de cómo se presente tu caso.",
-  "limite": null,
-  "veredicto_ajustado": "con_limites sin un límite concreto citado",
-  "respuesta": "Tu póliza cubre gastos médicos por accidente o enfermedad durante el viaje, pero solo para tratamientos de urgencia de cuadros agudos que impidan seguir el viaje. No dice nada específico sobre la diabetes ni sobre las descomposturas, así que no puedo confirmar si tu caso entra. Tampoco cubre procedimientos de larga duración. Si tu diabetes es una condición preexistente, el beneficio de interrupción del viaje tiene requisitos más estrictos.",
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu diabetes es una condición que ya tenías antes del viaje, y los pasajes no la mencionan por nombre. Si la descompensación es un cuadro agudo, súbito y diagnosticado por un médico que impide seguir el viaje, la cobertura de gastos médicos por enfermedad entra en lo que describe, pero solo para atención de urgencia.",
+  "limite": {
+    "descripcion": "Solo tratamientos de urgencia de cuadros agudos que impidan continuar el viaje, sin procedimientos de larga duración.",
+    "cita": 1
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza cubre gastos médicos por enfermedad durante el viaje, pero solo para tratamientos de urgencia de un cuadro agudo que impida seguir el viaje. No cubre procedimientos de larga duración. Como tienes diabetes, según cómo se considere tu condición podría cambiar lo que aplica a la interrupción del viaje.",
   "apertura_contradictoria": null,
   "condiciones": [
     {
-      "descripcion": "La cobertura de gastos médicos por accidente o enfermedad durante el viaje se limita a tratamientos de urgencia de cuadros agudos, no a tratamientos de largo plazo.",
+      "descripcion": "La cobertura de gastos médicos solo alcanza tratamientos de urgencia de un cuadro agudo, súbito e imprevisible, diagnosticado por un médico, que impida seguir el viaje.",
       "citas": [
         1
       ]
     },
     {
-      "descripcion": "La enfermedad tiene que ser diagnosticada por un médico como clara, comprobable y aguda, y tiene que impedir la normal continuación del viaje.",
+      "descripcion": "No cubre procedimientos de larga duración; solo la recuperación inicial necesaria para poder continuar el viaje.",
       "citas": [
-        1
+        3
       ]
     }
   ],
   "exclusiones_aplicables": [],
   "podrian_aplicar": [
     {
-      "descripcion": "Si tu diabetes es una condición preexistente, el beneficio de interrupción del viaje y regreso anticipado solo se otorga si el médico certifica un deterioro severo, repentino e imprevisto que ponga en peligro grave la vida.",
+      "descripcion": "Si tu diabetes cuenta como condición de pre-existencia, la interrupción del viaje y el regreso anticipado solo se dan si el médico certifica un deterioro severo, repentino e imprevisto. Esto habla de esa cobertura, no de la atención médica en sí.",
       "citas": [
         2
       ]
@@ -44,12 +47,12 @@
       "paginas": [
         17
       ],
-      "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje y por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO.",
+      "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje",
       "pasaje": "P2",
       "trozo_id": "chubb_viajes_jetsmart:0064",
       "posicion": [
         1,
-        508
+        302
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -67,12 +70,35 @@
       "paginas": [
         31
       ],
-      "texto_literal": "En los casos que exista una CONDICIÓN DE PRE-EXISTENCIA el beneficio de Interrupción del Viaje y Regreso Anticipado se otorgará sólo en los casos en que el MÉDICO certifique un deterioro severo, repentino e imprevisto, donde la continuación del viaje, coloque en peligro grave la vida del ASEGURADO, su COMPAÑERO DE VIAJE, MIEMBRO DE SU FAMILIA o MIEMBRO DE LA FAMILIA de su COMPAÑERO DE VIAJE.",
+      "texto_literal": "En los casos que exista una CONDICIÓN DE PRE-EXISTENCIA el beneficio de Interrupción del Viaje y Regreso Anticipado se otorgará sólo en los casos en que el MÉDICO certifique un deterioro severo, repentino e imprevisto",
       "pasaje": "P1",
       "trozo_id": "chubb_viajes_jetsmart:0116",
       "posicion": [
         148,
-        542
+        365
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "articulo": "Artículo 4° Condiciones de Cobertura (parte 2 de 2)",
+      "pagina": 17,
+      "paginas": [
+        17
+      ],
+      "texto_literal": "por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO.",
+      "pasaje": "P2",
+      "trozo_id": "chubb_viajes_jetsmart:0064",
+      "posicion": [
+        305,
+        508
       ],
       "verificacion": {
         "en_pasaje": true,
@@ -251,32 +277,37 @@
       {
         "n": 1,
         "pasaje": "P2",
-        "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje y por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO."
+        "texto_literal": "Los gastos médicos por accidente o enfermedad se limitan a tratamientos de urgencia de cuadros agudos y están orientados a cubrir eventos súbitos e imprevisibles donde se haya diagnosticado por un médico una enfermedad o accidente claro, comprobable y agudo que impida la normal continuación del viaje"
       },
       {
         "n": 2,
         "pasaje": "P1",
-        "texto_literal": "En los casos que exista una CONDICIÓN DE PRE-EXISTENCIA el beneficio de Interrupción del Viaje y Regreso Anticipado se otorgará sólo en los casos en que el MÉDICO certifique un deterioro severo, repentino e imprevisto, donde la continuación del viaje, coloque en peligro grave la vida del ASEGURADO, su COMPAÑERO DE VIAJE, MIEMBRO DE SU FAMILIA o MIEMBRO DE LA FAMILIA de su COMPAÑERO DE VIAJE."
+        "texto_literal": "En los casos que exista una CONDICIÓN DE PRE-EXISTENCIA el beneficio de Interrupción del Viaje y Regreso Anticipado se otorgará sólo en los casos en que el MÉDICO certifique un deterioro severo, repentino e imprevisto"
+      },
+      {
+        "n": 3,
+        "pasaje": "P2",
+        "texto_literal": "por la misma razón no se prestan para procedimientos de larga duración, sino para garantizar la recuperación inicial y las condiciones físicas que permitan la normal continuación del viaje del ASEGURADO."
       }
     ],
     "condiciones": [
       {
-        "descripcion": "La cobertura de gastos médicos por accidente o enfermedad durante el viaje se limita a tratamientos de urgencia de cuadros agudos, no a tratamientos de largo plazo.",
+        "descripcion": "La cobertura de gastos médicos solo alcanza tratamientos de urgencia de un cuadro agudo, súbito e imprevisible, diagnosticado por un médico, que impida seguir el viaje.",
         "citas": [
           1
         ]
       },
       {
-        "descripcion": "La enfermedad tiene que ser diagnosticada por un médico como clara, comprobable y aguda, y tiene que impedir la normal continuación del viaje.",
+        "descripcion": "No cubre procedimientos de larga duración; solo la recuperación inicial necesaria para poder continuar el viaje.",
         "citas": [
-          1
+          3
         ]
       }
     ],
     "exclusiones_aplicables": [],
     "podrian_aplicar": [
       {
-        "descripcion": "Si tu diabetes es una condición preexistente, el beneficio de interrupción del viaje y regreso anticipado solo se otorga si el médico certifica un deterioro severo, repentino e imprevisto que ponga en peligro grave la vida.",
+        "descripcion": "Si tu diabetes cuenta como condición de pre-existencia, la interrupción del viaje y el regreso anticipado solo se dan si el médico certifica un deterioro severo, repentino e imprevisto. Esto habla de esa cobertura, no de la atención médica en sí.",
         "citas": [
           2
         ]
@@ -284,20 +315,14 @@
     ],
     "no_incluido_en_documento": [],
     "limite": {
-      "descripcion": "",
-      "cita": 0
+      "descripcion": "Solo tratamientos de urgencia de cuadros agudos que impidan continuar el viaje, sin procedimientos de larga duración.",
+      "cita": 1
     },
-    "razonamiento": "Tu diabetes desde hace años y una descompensación durante el viaje se podrían tratar como una enfermedad aguda cubierta por gastos médicos durante el viaje, pero los pasajes no mencionan la diabetes ni las descompensaciones. La cobertura solo alcanza tratamientos de urgencia de cuadros agudos que impidan seguir el viaje, y no procedimientos de larga duración, así que el resultado depende de cómo se presente tu caso.",
+    "razonamiento": "Tu diabetes es una condición que ya tenías antes del viaje, y los pasajes no la mencionan por nombre. Si la descompensación es un cuadro agudo, súbito y diagnosticado por un médico que impide seguir el viaje, la cobertura de gastos médicos por enfermedad entra en lo que describe, pero solo para atención de urgencia.",
     "cubre": "con_limites",
-    "respuesta": "Tu póliza cubre gastos médicos por accidente o enfermedad durante el viaje, pero solo para tratamientos de urgencia de cuadros agudos que impidan seguir el viaje. No dice nada específico sobre la diabetes ni sobre las descomposturas, así que no puedo confirmar si tu caso entra. Tampoco cubre procedimientos de larga duración. Si tu diabetes es una condición preexistente, el beneficio de interrupción del viaje tiene requisitos más estrictos."
+    "respuesta": "Tu póliza cubre gastos médicos por enfermedad durante el viaje, pero solo para tratamientos de urgencia de un cuadro agudo que impida seguir el viaje. No cubre procedimientos de larga duración. Como tienes diabetes, según cómo se considere tu condición podría cambiar lo que aplica a la interrupción del viaje."
   },
-  "descartes": [
-    {
-      "tipo": "veredicto",
-      "texto": "con_limites",
-      "motivo": "con_limites sin un límite concreto citado"
-    }
-  ],
+  "descartes": [],
   "proveedor": {
     "nombre": "claude",
     "modelo": "claude-haiku-5-5",
@@ -311,24 +336,23 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 8323,
-        "tokens_salida": 3362,
+        "tokens_entrada": 8531,
+        "tokens_salida": 2447,
         "tokens_razonamiento": 0,
-        "segundos": 13.77,
-        "costo_usd": 0.002513
+        "segundos": 10.71,
+        "costo_usd": 0.002077
       }
     ],
-    "tokens": 11685,
-    "costo_usd": 0.002513,
-    "segundos": 13.77
+    "tokens": 10978,
+    "costo_usd": 0.002077,
+    "segundos": 10.71
   },
   "prueba": {
     "id": "P04",
     "poliza": "chubb_viajes_jetsmart",
     "origen": "Propia",
     "veredictos_aceptables": [
-      "con_limites",
-      "si"
+      "con_limites"
     ],
     "que_deberia_pasar": "Mostrar que ante una condición preexistente los gastos médicos se limitan al tratamiento de emergencia y estabilización, y la exclusión de preexistencias."
   }

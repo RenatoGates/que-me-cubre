@@ -1,28 +1,50 @@
-# Veredictos antes y después
+# Veredictos: ¿salen de lo que dice cada póliza?
 
-Generado por `pruebas/medir_veredictos.py`. Antes: el prompt anterior. Después: «con límites» exige un límite
-concreto escrito en una cita (si el modelo no lo da, el código lo pasa a «cubre»), y cada respuesta trae un
-razonamiento corto. Claude Haiku, primer intento.
+Generado por `pruebas/medir_veredictos.py`. Claude Haiku, primer intento. «Cubre falso» es un «Cubre»
+en una pregunta cuyas citas traen un límite (el veredicto esperado y la cita que lo justifica están en
+`pruebas/preguntas.json`, campo `limite_en_el_texto`, verificados contra el texto de las citas).
 
-| Veredicto | Antes | Después, corrida 1 | Después, corrida 2 |
-|---|---:|---:|---:|
-| Cubre | 0 | 6 | 7 |
-| Cubre con límites | 7 | 0 | 0 |
-| No cubre | 1 | 1 | 1 |
-| No está en tu póliza | 2 | 3 | 2 |
+- **Original**: el prompt antes de exigir un límite.
+- **Ajuste anterior**: «con límites» solo con una cifra; un tope cuya cifra está en otro documento contaba
+  como «Cubre», y el código pasaba a «Cubre» lo que llegaba sin límite.
+- **Ahora**: «con límites» cuando una cita limita lo que la persona recibe (un tope aunque la cifra esté en
+  otro documento, un requisito de la cobertura que el caso puede no cumplir, un descuento); «Cubre» si
+  ninguna cita lo limita. El código ya no pasa a «Cubre» un «con límites» que tenga una condición citada.
 
-- «Con límites» después: **0 y 0 de 10**.
-- Veredictos que el código tuvo que pasar de «con límites» a «cubre» por no traer límite citado: 3.
+| Veredicto | Original | Ajuste anterior, corrida 1 | Ajuste anterior, corrida 2 | Ahora, corrida 1 | Ahora, corrida 2 |
+|---|---:|---:|---:|---:|---:|
+| Cubre | 0 | 6 | 7 | 0 | 0 |
+| Cubre con límites | 7 | 0 | 0 | 7 | 7 |
+| No cubre | 1 | 1 | 1 | 1 | 1 |
+| No está en tu póliza | 2 | 3 | 2 | 2 | 2 |
+| **«Cubre» falso** (la cita trae un límite) | 0 | 6 | 7 | 0 | 0 |
+| Veredicto esperado | 10 de 10 | 3 de 10 | 3 de 10 | 10 de 10 | 10 de 10 |
 
-| # | Antes | Corrida 1 | Corrida 2 | Límite concreto (corrida 2) | Razonamiento (corrida 2) |
-|---|---|---|---|---|---|
-| P01 | Cubre con límites | Cubre | Cubre | — | Torcerte el dedo en el viaje es un accidente durante el viaje, y la cobertura de gastos médicos por accidente cubre la atención de urgencia que impida continuar el viaje. No encuentro en los pasajes que el esguince de dedo sea específicamente un caso cubierto, así que depende de si la atención recibida fue de urgencia y de si te impidió seguir el viaje; el monto depende de otro documento. |
-| P02 | Cubre con límites | Cubre | Cubre | — | Tu radiografía sería un examen de diagnóstico ordenado durante el viaje, y la cobertura de gastos médicos incluye exámenes de diagnóstico, pero solo si se hace por un accidente o enfermedad de carácter súbito. Los pasajes no dicen nada sobre el lugar específico ni sobre si la radiografía fue ordenada por un médico, así que queda incierto; además, el monto depende de otro documento. |
-| P03 | Cubre con límites | Cubre | Cubre | — | Tu maleta perdida por la aerolínea entra en la cobertura de extravío de equipaje, que paga según el peso y hasta el monto declarado en el informe de pérdida. La cifra máxima no está en este documento, así que no puedo decir cuánto te pagarían. |
-| P04 | Cubre con límites | Cubre | Cubre | — | Tu diabetes desde hace años y una descompensación durante el viaje se podrían tratar como una enfermedad aguda cubierta por gastos médicos durante el viaje, pero los pasajes no mencionan la diabetes ni las descompensaciones. La cobertura solo alcanza tratamientos de urgencia de cuadros agudos que impidan seguir el viaje, y no procedimientos de larga duración, así que el resultado depende de cómo se presente tu caso. |
-| P05 | Cubre con límites | No está en tu póliza | Cubre | — | Como una enfermedad súbita te impidió iniciar el viaje, la póliza contempla el reembolso de gastos de viaje por la cobertura de cancelación, siempre que los hayas reservado y pagado o debas antes de enfermarte. La primera frase de esa cobertura menciona solo la muerte del asegurado, lo que la vuelve algo confusa, pero la frase siguiente describe expresamente el caso de impedimento por enfermedad. |
-| P06 | Cubre con límites | Cubre | Cubre | — | Como el diente se rompió comiendo durante el viaje, no es claro que sea un accidente de los que describe la cobertura de emergencia odontológica; el pasaje cubre tratamiento de emergencia pero excluye el tratamiento dental salvo lesiones en dientes naturales sanos por accidente, así que depende de si la rotura fue un accidente y de los antecedentes médicos. |
-| P07 | No cubre | No cubre | No cubre | — | Una operación de nariz por estética es un tratamiento estético y una cirugía plástica electiva, y ambas están excluidas en la cobertura de gastos médicos durante el viaje. La única excepción que mencionan los pasajes es que la cirugía sea consecuencia de una lesión accidental, lo que no es tu caso según lo que contaste. |
-| P08 | No está en tu póliza | No está en tu póliza | No está en tu póliza | — | Revisé si algún pasaje trataba un choque con otras palabras y no encontré ninguno. |
-| P09 | No está en tu póliza | No está en tu póliza | No está en tu póliza | — | Esquiar en una pista reglamentaria y autorizada no entra en la exclusión de esquí fuera de pistas, por lo que el caso no queda excluido por esa cláusula. Los pasajes revisados no describen una cobertura específica para fracturas, así que no puedo confirmar el monto ni el procedimiento de atención para tu caso. |
-| P10 | Cubre con límites | Cubre | Cubre | — | Una radiografía es un examen de ayuda al diagnóstico que el texto expresamente incluye como gasto cubierto por enfermedad o accidente, siempre que la indique el Departamento Médico de la Central de Asistencia. El pasaje no dice que la cobertura se limite a un monto ni que dependa de si el viaje es fuera del país, pero tampoco aclara si la orden de tu médico del viaje cuenta como indicación del Departamento Médico, por eso conviene confirmarlo con la central. |
+- En las dos corridas de ahora, el modelo nombró el límite con su cita en todas las «con límites» de las 10
+  preguntas; el código tuvo que tomarlo de una condición en 0 de esas 20 respuestas.
+
+| # | Esperado | Antes (original · ajuste anterior ×2 · ahora, corrida 1) | Ahora, corrida 2 | Límite que muestra (corrida 2) |
+|---|---|---|---|---|
+| P01 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | Hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro (cita 1, p. 16) |
+| P02 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | Hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro, cifra que no aparece en los pasajes revisados. (cita 1, p. 16) |
+| P03 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | El pago tiene un tope igual al monto declarado en el informe de pérdida, y el monto exacto lo fijan las Condiciones Particulares y/o el Certificado de Seguro. (cita 2, p. 46) |
+| P04 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | Solo tratamientos de urgencia de cuadros agudos que impidan continuar el viaje, sin procedimientos de larga duración. (cita 1, p. 17) |
+| P05 | Cubre con límites | Cubre con límites · No está en tu póliza · Cubre · Cubre con límites | **Cubre con límites** | Hasta el límite indicado en las Condiciones Particulares y/o Certificado de Seguro. (cita 1, p. 41) |
+| P06 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | Hasta el límite del beneficio total y por diente fijado en las Condiciones Particulares y/o Certificado de Seguro. (cita 2, p. 21) |
+| P07 | No cubre | No cubre · No cubre · No cubre · No cubre | **No cubre** | — |
+| P08 | No está en tu póliza | No está en tu póliza · No está en tu póliza · No está en tu póliza · No está en tu póliza | **No está en tu póliza** | — |
+| P09 | Cubre con límites o No está en tu póliza | No está en tu póliza · No está en tu póliza · No está en tu póliza · No está en tu póliza | **No está en tu póliza** | — |
+| P10 | Cubre con límites | Cubre con límites · Cubre · Cubre · Cubre con límites | **Cubre con límites** | La radiografía entra en el límite de gastos médicos u hospitalarios por accidente o enfermedad, cuyo monto no se indica en los pasajes. (cita 3, p. 6) |
+
+## Controles: coberturas sin límite
+
+Dos preguntas cuya cobertura no tiene monto, tope ni requisito que el caso pueda no cumplir (transmisión de
+mensajes urgentes), para ver que «Cubre» no desapareció. Archivo: `pruebas/preguntas_control.json`.
+
+| # | Pregunta | Esperado | Ajuste anterior, corrida 1 | Ajuste anterior, corrida 2 | Ahora, corrida 1 | Ahora, corrida 2 |
+|---|---|---|---|---|---|---|
+| C01 | Me internaron de emergencia durante el viaje y no puedo llamar a mi familia, ¿la asistencia les puede avisar? | Cubre | No está en tu póliza | No está en tu póliza | No está en tu póliza | No está en tu póliza |
+| C02 | Tuve un accidente en el viaje y necesito que le avisen a mi esposa en Lima, ¿Rimac puede pasarle el mensaje? | Cubre | Cubre | Cubre | Cubre con límites | Cubre |
+
+- «Cubre» en los controles, ahora: 1 de 4.
+- «Con límites» que salió de la regla del código (el modelo no nombró el límite): C02 (salidas_control_1).

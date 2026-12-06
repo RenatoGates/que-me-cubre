@@ -320,15 +320,22 @@ def _validar(crudo: dict, pasajes: list[Pasaje], poliza: Poliza, ausentes: list[
 
     cubre, respuesta = crudo["cubre"], crudo["respuesta"].strip()
     degradado, apertura, ajuste = False, None, None
-    # "Cubre con límites" exige un límite concreto escrito en una cita verificada. Sin él, el
-    # veredicto es "cubre": las condiciones generales ya están en "condiciones".
+    # "Cubre con límites" va con un límite escrito en una cita verificada. Si el modelo no lo
+    # nombra bien, el límite sale de la primera condición o exclusión citada: un "cubre" de más
+    # es peor que un "con límites" de más, así que solo se pasa a "cubre" si no hay ninguna.
     pedido = crudo.get("limite") or {}
     cita_limite = renumerar.get(pedido.get("cita") or 0)
-    limite = ({"descripcion": sin_referencias_ajenas(pedido.get("descripcion", "").strip(), "limite"), "cita": cita_limite}
-              if cubre == "con_limites" and cita_limite and pedido.get("descripcion", "").strip() else None)
-    if cubre == "con_limites" and (limite is None or not limite["descripcion"]):
-        cubre, limite, ajuste = "si", None, "con_limites sin un límite concreto citado"
-        descartes.append({"tipo": "veredicto", "texto": "con_limites", "motivo": ajuste})
+    descripcion_limite = sin_referencias_ajenas((pedido.get("descripcion") or "").strip(), "limite")
+    limite = ({"descripcion": descripcion_limite, "cita": cita_limite}
+              if cubre == "con_limites" and cita_limite and descripcion_limite else None)
+    if cubre == "con_limites" and limite is None:
+        respaldo = next(iter(condiciones + exclusiones), None)
+        if respaldo:
+            limite = {"descripcion": respaldo["descripcion"], "cita": respaldo["citas"][0]}
+            ajuste = "límite tomado de la primera condición citada"
+        else:
+            cubre, ajuste = "si", "con_limites sin ningún límite ni condición citada"
+            descartes.append({"tipo": "veredicto", "texto": "con_limites", "motivo": ajuste})
     razonamiento = sin_referencias_ajenas((crudo.get("razonamiento") or "").strip(), "razonamiento")
     if cubre == "fuera_de_alcance":
         respuesta, citas, razonamiento, limite = FUERA_DE_ALCANCE, [], "", None

@@ -164,8 +164,9 @@ En [Google Cloud Console](https://console.cloud.google.com/), gratis y sin domin
 1. Crea un proyecto.
 2. *Google Auth Platform > Branding*: nombre de la app «¿Qué Cubre?», tu correo de soporte y,
    como enlace de la política de privacidad, https://renatogates.github.io/que-me-cubre/privacidad/
-   (la página que GitHub Pages publica desde `docs/`; se genera de [`docs/privacidad.md`](docs/privacidad.md)
-   con `python pruebas/generar_privacidad.py`).
+   y, como enlace de las condiciones del servicio, https://renatogates.github.io/que-me-cubre/terminos/
+   (las páginas que GitHub Pages publica desde `docs/`; se generan de [`docs/privacidad.md`](docs/privacidad.md)
+   y [`docs/terminos.md`](docs/terminos.md) con `python pruebas/generar_paginas.py`).
 3. *Audience*: tipo **External**. Mientras esté en «Testing» solo entran los correos que
    agregues como usuarios de prueba (hasta 100); para abrirla a todos, «Publish app». Con
    solo los alcances básicos no hace falta la verificación de Google.
@@ -227,7 +228,7 @@ En la rama `fase-4-correcciones`.
 
 | Cambio | Resultado medido | Archivo |
 |---|---|---|
-| Veredicto | Sale del campo estructurado. «Cubre con límites» exige un límite concreto escrito en una cita; si el modelo no lo da, el código lo pasa a «Cubre». En las 10 preguntas, «con límites» pasó de 7 a 0 (dos corridas); veredicto aceptable en 10 de 10 en la corrida grabada | [`pruebas/veredictos.md`](pruebas/veredictos.md), [`ai/respuesta.py`](ai/respuesta.py) (`_validar`) |
+| Veredicto | Sale del campo estructurado. «Cubre con límites» cuando una cita limita lo que la persona recibe (un tope, también si la cifra está en otro documento; un requisito que su caso puede no cumplir; un deducible o descuento) y el límite se muestra con su cita; «Cubre» solo si ninguna cita lo limita. El código no pasa a «Cubre» un «con límites» que tenga una condición citada. En las 10 preguntas, «Cubre» falso: 7 con el ajuste anterior, 0 ahora (dos corridas); en 2 controles sin límite, «Cubre» salió 1 de 4 veces | [`pruebas/veredictos.md`](pruebas/veredictos.md), [`ai/respuesta.py`](ai/respuesta.py) (`_validar`) | [`pruebas/veredictos.md`](pruebas/veredictos.md), [`ai/respuesta.py`](ai/respuesta.py) (`_validar`) |
 | Respuesta corta | Arriba, el veredicto y su razonamiento (1 o 2 frases que van de los hechos al veredicto); la explicación, las condiciones y las citas, plegadas | [`movil/lib/resultado.dart`](movil/lib/resultado.dart), [`app/app.py`](app/app.py) |
 | Memoria de la conversación | Cada pregunta ve los 3 turnos anteriores de la misma póliza. Con ellos, la segunda respuesta nombra «tu tobillo doblado»; sin ellos, no. Cuesta 617 tokens más con 3 turnos: USD 0,000062 por consulta (4,4 %) | [`pruebas/conversacion.md`](pruebas/conversacion.md), [`ai/prompts.py`](ai/prompts.py) |
 | Lo que no cuenta como consulta | «Qué hacer ahora» sobre una respuesta ya dada (firmada por el servidor) y volver a abrir el historial | [`backend/main.py`](backend/main.py), [`pruebas/probar_fase4.py`](pruebas/probar_fase4.py) |
@@ -237,7 +238,8 @@ En la rama `fase-4-correcciones`.
 | Historial | Pestaña propia: las respuestas de la sesión y las de cada póliza guardada, completas y con sus citas, sin costo | [`movil/lib/pantalla_historial.dart`](movil/lib/pantalla_historial.dart) |
 | Inicio | Sin «prueba con un ejemplo» (las pólizas de muestra dicen «Usa un condicionado público»); el ejemplo «me robaron las maletas en el aeropuerto, ¿me cubre?» se ve en el campo sin tocarlo; el campo se vacía al enviar; al volver del PDF no se abre el teclado; «Mientras más detalles des, mejor te puedo responder.» junto a «Tu pregunta»; el descargo, al final y en letra grande | [`movil/lib/pantalla_poliza.dart`](movil/lib/pantalla_poliza.dart) |
 | Tableta | En vertical (800×1280) y horizontal (1280×800): sin desbordes, la columna de texto no pasa de 760 puntos | [`movil/test/diseno_test.dart`](movil/test/diseno_test.dart) |
-| Política de privacidad | Página de GitHub Pages en `/privacidad/` (la vieja `/privacidad.html` redirige), generada del .md: índice con saltos, 10 secciones numeradas, fecha de actualización arriba, responsable y correo al final, paleta clara y ancho de lectura; se revisó en 1280×800 y en celular (375 px, sin desborde) | [`pruebas/generar_privacidad.py`](pruebas/generar_privacidad.py), [`docs/privacidad/index.html`](docs/privacidad/index.html) |
+| Política de privacidad | Página de GitHub Pages en `/privacidad/` (la vieja `/privacidad.html` redirige), generada del .md: índice con saltos, 10 secciones numeradas, fecha de actualización arriba, responsable y correo al final, paleta clara y ancho de lectura; se revisó en 1280×800 y en celular (375 px, sin desborde) | [`pruebas/generar_paginas.py`](pruebas/generar_paginas.py), [`docs/privacidad/index.html`](docs/privacidad/index.html) |
+| Términos y condiciones | Página nueva en `/terminos/` con el mismo diseño y 12 secciones (la limitación de responsabilidad, destacada); enlazada desde la política, el inicio de la página, «Mi cuenta» en la app y el pie de la web. El backend manda su URL (`QMC_TERMINOS_URL`) | [`docs/terminos.md`](docs/terminos.md), [`docs/terminos/index.html`](docs/terminos/index.html) |
 
 Capturas en la tableta (Galaxy Tab S7 FE, vertical) con la paleta clara, contra un backend local con
 respuestas grabadas: [inicio](docs/capturas/correcciones/tableta_inicio.jpg),

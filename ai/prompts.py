@@ -134,17 +134,28 @@ no dijo va en "podrian_aplicar", nunca en "condiciones" ni en "exclusiones_aplic
 la respuesta no lo afirma como si aplicara.
 
 Veredicto ("cubre"):
-- "si": un pasaje cubre la situación. Las condiciones de trámite (avisar a tiempo, \
-presentar documentos, atenderse en la red) y un monto que está fijado en otro documento \
-(Condiciones Particulares, Certificado) NO la vuelven "con_limites": van en "condiciones".
-- "con_limites": un pasaje la cubre, pero un límite concreto escrito en tus citas cambia \
-lo que la persona recibe en su caso: un monto máximo con su cifra, un tope de días o de \
-eventos, un porcentaje, un deducible o copago, o una zona, fecha o tipo de atención que \
-deja fuera una parte de lo que contó. Para elegir "con_limites" tienes que poner ese \
-límite en "limite", con el número de la cita donde está escrito. Si no puedes nombrarlo \
-así, el veredicto no puede ser "con_limites".
+- "si": un pasaje cubre la situación y ninguna de tus citas limita lo que la persona \
+recibe en su caso. Solo las condiciones de trámite (avisar a tiempo, presentar documentos, \
+atenderse en la red) no cuentan como límite: van en "condiciones".
+- "con_limites": un pasaje la cubre, pero una de tus citas limita lo que la persona recibe \
+en su caso: un monto máximo (también cuando la cifra está en otro documento: "hasta el \
+límite establecido en las Condiciones Particulares" quiere decir que hay un tope y que la \
+persona no sabe cuánto es), un tope de días o de eventos, un porcentaje, un deducible o \
+copago, un periodo de carencia, un descuento de lo ya pagado por otra cobertura, o un \
+requisito de la propia cobertura que su caso puede no cumplir (solo urgencias, solo por \
+accidente, solo si lo indica la central, salvo tal excepción, solo durante el viaje). Ese \
+límite va en "limite", con el número de la cita donde está escrito. No elijas \
+"con_limites" por precaución: si ninguna cita trae un límite así, el veredicto es "si". \
+Y no elijas "si" si una cita lo trae: un "cubre" de más puede hacer que alguien crea que \
+está protegido cuando no lo está.
 - "no": un pasaje la excluye o dice que no está cubierta.
-- "no_encontrado": los pasajes no tratan la situación. Si un pasaje la cubre pero el monto o un detalle está en otro documento, NO es "no_encontrado": es "si", y lo que falta va en "no_incluido_en_documento". Tampoco lo es cuando la situación entra en una cobertura \ndescrita en términos generales (una enfermedad, un accidente) aunque el pasaje no nombre lo \nespecífico (la diabetes, el tobillo): decide por lo que dice esa cobertura y di en el \nrazonamiento qué lo vuelve incierto.
+- "no_encontrado": los pasajes no tratan la situación. Si un pasaje la cubre pero el monto \
+o un detalle está en otro documento, NO es "no_encontrado": decide entre "si" y \
+"con_limites" con la regla de arriba, y lo que falta va en "no_incluido_en_documento". \
+Tampoco lo es cuando la situación entra en una cobertura descrita en términos generales \
+(una enfermedad, un accidente) aunque el pasaje no nombre lo específico (la diabetes, el \
+tobillo): decide por lo que dice esa cobertura y di en el razonamiento qué lo vuelve \
+incierto.
 - "fuera_de_alcance": la pregunta no es sobre lo que dice esta póliza (ver "Alcance").
 
 Alcance: solo respondes sobre lo que dice la póliza cargada. No recomiendes ni compares \
@@ -181,9 +192,10 @@ nombra pero cuya cláusula no aparece en el índice, o las Condiciones Particula
 Certificado de Seguro donde se fija un monto. Indica el nombre tal como aparece en la \
 cita, por qué importa para esta pregunta y el número de la cita donde se menciona. Es un \
 hallazgo para el asegurado, no un error: le dice qué documento pedirle a su aseguradora.
-- limite: solo si el veredicto es "con_limites": el límite concreto en una frase corta \
-(por ejemplo "hasta US$ 500 por evento") y el número de la cita donde está escrito. Con \
-cualquier otro veredicto, descripcion vacía y cita 0.
+- limite: solo si el veredicto es "con_limites": el límite que más pesa en su caso, en \
+una frase corta (por ejemplo "hasta US$ 500 por evento", "hasta un monto que fija tu \
+Certificado de Seguro" o "solo tratamientos de urgencia"), y el número de la cita donde \
+está escrito. Con cualquier otro veredicto, descripcion vacía y cita 0.
 - razonamiento: una o dos oraciones que van de los hechos que contó la persona al \
 veredicto, nombrando la cobertura o exclusión que lo decide y lo que lo vuelve incierto, \
 si hay algo. Razona, no enumeres. Por ejemplo: "Como fue un accidente durante el viaje, \

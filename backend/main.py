@@ -51,6 +51,7 @@ from backend.limites import LIMA, Limites, clave_dispositivo, clave_ip  # noqa: 
 
 VERSION = "1.4.0"
 POLITICA = config("QMC_POLITICA_URL") or "https://renatogates.github.io/que-me-cubre/privacidad/"
+TERMINOS = config("QMC_TERMINOS_URL") or "https://renatogates.github.io/que-me-cubre/terminos/"
 MAX_ARCHIVOS = 6
 MAX_BYTES = 20 * 1024 * 1024  # por archivo
 MultiPartParser.spool_max_size = MAX_BYTES + 1
@@ -249,7 +250,7 @@ def configuracion_app() -> dict:
     de Play. Nada de esto es secreto."""
     return {"api": "v1", "version_minima": int(config("QMC_APP_VERSION_MINIMA", "1") or 1),
             "google_server_client_id": (acceso_google.clientes() or [None])[0], "producto": pagos.PRODUCTO,
-            "politica_privacidad": POLITICA, "cuentas_disponibles": guardado.hay_llave()}
+            "politica_privacidad": POLITICA, "terminos": TERMINOS, "cuentas_disponibles": guardado.hay_llave()}
 
 
 @api.get("/info")
@@ -273,6 +274,7 @@ def info() -> dict:
         "cuentas_disponibles": guardado.hay_llave(),
         "google_disponible": acceso_google.disponible(),
         "politica_privacidad": POLITICA,
+        "terminos": TERMINOS,
         "sin_modelo_por_tope": lim.tope_global_alcanzado(),
     }
 
@@ -725,8 +727,9 @@ def datos_de_cuenta(cuenta: dict) -> dict:
 
 @api.get("/cuenta/avisos")
 def avisos_de_cuenta() -> dict:
-    """Lo que el cliente muestra al crear una cuenta: la casilla (sin marcar) y el enlace a la política."""
-    return {"consentimiento": CONSENTIMIENTO, "politica_privacidad": POLITICA, "disponible": guardado.hay_llave(),
+    """Lo que el cliente muestra al crear una cuenta: la casilla (sin marcar) y los enlaces a la política
+    y a los términos."""
+    return {"consentimiento": CONSENTIMIENTO, "politica_privacidad": POLITICA, "terminos": TERMINOS, "disponible": guardado.hay_llave(),
             "google_disponible": acceso_google.disponible()}
 
 

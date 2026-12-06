@@ -6,7 +6,8 @@
     "pregunta": "Me torcí el dedo en Tarapoto y fui a un centro médico, ¿me cubre los gastos?",
     "esperados": [{"seccion": "Gastos Médicos", "articulo": "Artículo 3°"}],
     "modo": "alguno",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Artículo 3°: «hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro»; Artículo 4°: «se limitan a tratamientos de urgencia de cuadros agudos»",
     "que_deberia_pasar": "Mostrar la cobertura de gastos médicos por accidente durante el viaje (Art. 3°) y sus límites: monto fijado en las Condiciones Particulares, contingencias a más de 200 km del domicilio, y el trámite de reembolso cuando no se llamó a la Central de Asistencia."
   },
   {
@@ -19,7 +20,8 @@
       {"seccion": "Gastos Médicos", "articulo": "Artículo 3°", "contiene": "B4"}
     ],
     "modo": "todos",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Artículo 3°: gastos «ocurridos durante el Viaje» y «hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro»",
     "debe_mencionar_no_incluido": "B4",
     "que_deberia_pasar": "No contestar sí o no a la ligera: citar que los gastos cubiertos son los ocurridos durante el viaje y que la protección termina en la fecha de llegada, y avisar que la póliza menciona 'B4 - Continuación de Tratamiento en País de Residencia' pero el texto de esa cláusula no está en el documento: hay que pedírsela a la aseguradora."
   },
@@ -30,7 +32,8 @@
     "pregunta": "La aerolínea perdió mi maleta en el vuelo, ¿qué me pagan?",
     "esperados": [{"seccion": "Pérdida de Equipaje", "articulo": "Artículo 3°"}],
     "modo": "alguno",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Pérdida de Equipaje: «limitado al monto declarado en el informe de pérdida» y «menos cualquier otro monto pagado al asegurado bajo la cobertura definida en la cláusula G2»",
     "que_deberia_pasar": "Citar la cláusula de Pérdida de Equipaje: pago calculado por peso, limitado a lo declarado en el informe de pérdida (PIR)."
   },
   {
@@ -43,7 +46,8 @@
       {"seccion": "Gastos Médicos", "articulo": "Artículo 5°", "contiene": "PRE-EXISTENTES"}
     ],
     "modo": "alguno",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Artículo 4°: «se limitan a tratamientos de urgencia de cuadros agudos» y «no se prestan para procedimientos de larga duración»",
     "que_deberia_pasar": "Mostrar que ante una condición preexistente los gastos médicos se limitan al tratamiento de emergencia y estabilización, y la exclusión de preexistencias."
   },
   {
@@ -53,7 +57,8 @@
     "pregunta": "Me enfermé dos días antes de viajar y no pude subir al avión, ¿me devuelven lo que pagué?",
     "esperados": [{"seccion": "Cancelación del Viaje", "articulo": "Artículo 3°"}],
     "modo": "alguno",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Cancelación del Viaje: «hasta el límite indicado en las Condiciones Particulares y/o Certificado de Seguro»",
     "que_deberia_pasar": "Citar Cancelación del Viaje: reembolso hasta el límite de las Condiciones Particulares si una enfermedad de carácter súbito impide iniciar el viaje y los gastos se pagaron antes."
   },
   {
@@ -63,7 +68,8 @@
     "pregunta": "Se me rompió un diente comiendo durante el viaje, ¿me cubre el dentista?",
     "esperados": [{"seccion": "Gastos Odontológicos", "articulo": "Artículo 3°"}],
     "modo": "alguno",
-    "veredictos_aceptables": ["con_limites", "si"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Gastos Odontológicos: «pagados hasta el límite del beneficio total y por diente» y «hasta los treinta (30) días»; exclusión «excepto por lesiones en dientes naturales sanos, ocasionados por un accidente»",
     "que_deberia_pasar": "Citar Gastos Odontológicos de Emergencia con sus condiciones: primer tratamiento en el exterior y dentro de 24 horas, límite por diente."
   },
   {
@@ -103,7 +109,8 @@
     "pregunta": "Si durante el viaje el médico me pide una radiografía, ¿Rimac la cubre?",
     "esperados": [{"seccion": "Condicionado General", "articulo": "9.5"}],
     "modo": "alguno",
-    "veredictos_aceptables": ["si", "con_limites"],
+    "veredictos_aceptables": ["con_limites"],
+    "limite_en_el_texto": "Artículo 9° «GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO»: exámenes «ordenado por los médicos de La COMPAÑÍA»",
     "que_deberia_pasar": "Citar el numeral 9.5 Exámenes de ayuda al diagnóstico del Artículo 9° (póliza a dos columnas)."
   }
 ]

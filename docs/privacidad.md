@@ -18,6 +18,8 @@ el repositorio del proyecto: <https://github.com/RenatoGates/que-me-cubre/issues
 no escribas ahí datos personales).
 
 Es una herramienta informativa. La decisión final sobre una cobertura la toma tu aseguradora.
+Las condiciones de uso, incluido lo que la app no garantiza, están en los
+[términos y condiciones](https://renatogates.github.io/que-me-cubre/terminos/).
 
 ## 2. Qué datos recogemos y cuáles no
 

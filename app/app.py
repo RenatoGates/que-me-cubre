@@ -34,6 +34,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 POLIZA_TARAPOTO = "chubb_viajes_jetsmart"
+TERMINOS = "https://renatogates.github.io/que-me-cubre/terminos/"  # si el backend todavía no manda la suya
 COLORES = {  # fondo, texto, borde: la paleta clara de la app (contrastes en pruebas/medir_contraste.py)
     "si": ("#FFFFFF", "#1E7A4D", "#1E7A4D"),
     "con_limites": ("#FFFFFF", "#A36200", "#A36200"),
@@ -1064,7 +1065,8 @@ def pie_de_privacidad() -> None:
               "Para responder, tu pregunta y los fragmentos de tu póliza que encontré se envían a servicios de inteligencia "
               "artificial que no los usan para entrenar; quiénes son, en la política."]
     st.markdown(f'<div class="qmc-pie">{html.escape(" ".join(partes))} '
-                f'<a href="{html.escape(i["politica_privacidad"])}" target="_blank">Política de privacidad</a></div>',
+                f'<a href="{html.escape(i["politica_privacidad"])}" target="_blank">Política de privacidad</a> · '
+                f'<a href="{html.escape(i.get("terminos", TERMINOS))}" target="_blank">Términos y condiciones</a></div>',
                 unsafe_allow_html=True)
 
 

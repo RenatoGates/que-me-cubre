@@ -5,40 +5,16 @@
   "aviso": null,
   "cubre": "no_encontrado",
   "etiqueta_veredicto": "No está en tu póliza",
-  "razonamiento": "Revisé si algún pasaje trataba un choque con otras palabras y no encontré ninguno.",
+  "razonamiento": "",
   "limite": null,
   "veredicto_ajustado": null,
-  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de gastos médicos, odontológicos y farmacéuticos durante el viaje, cancelaciones, pérdida de equipaje y traslados, y ninguno habla de daños a un vehículo alquilado ni de su reparación.",
+  "respuesta": "No encontré esto en tu póliza.",
   "apertura_contradictoria": null,
   "condiciones": [],
   "exclusiones_aplicables": [],
   "podrian_aplicar": [],
   "no_incluido_en_documento": [],
-  "citas": [
-    {
-      "n": 1,
-      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
-      "seccion": "Resumen Informativo",
-      "articulo": "INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Riesgos Cubiertos",
-      "pagina": 2,
-      "paginas": [
-        2
-      ],
-      "texto_literal": "Pérdida de equipaje y reembolso por retraso Pérdida de equipaje Reembolso de Gastos por Demora de Equipaje",
-      "pasaje": "P2",
-      "trozo_id": "chubb_viajes_jetsmart:0008",
-      "posicion": [
-        836,
-        942
-      ],
-      "verificacion": {
-        "en_pasaje": true,
-        "puntuacion_final_ignorada": null,
-        "pdfplumber": true,
-        "pypdf": true
-      }
-    }
-  ],
+  "citas": [],
   "veredicto_degradado": false,
   "mencionadas_ausentes": [
     {
@@ -205,13 +181,7 @@
   },
   "busqueda": "emb_pregunta",
   "modelo_crudo": {
-    "citas": [
-      {
-        "n": 1,
-        "pasaje": "P2",
-        "texto_literal": "Pérdida de equipaje y reembolso por retraso Pérdida de equipaje Reembolso de Gastos por Demora de Equipaje"
-      }
-    ],
+    "citas": [],
     "condiciones": [],
     "exclusiones_aplicables": [],
     "podrian_aplicar": [],
@@ -220,15 +190,21 @@
       "descripcion": "",
       "cita": 0
     },
-    "razonamiento": "Los pasajes revisados tratan de gastos médicos, odontológicos, farmacéuticos, cancelación de viaje, pérdida de equipaje, repatriación y asistencias durante el viaje, pero ninguno menciona daños a un vehículo alquilado ni la reparación de un auto en un choque. Revisé si algún pasaje trataba un choque con otras palabras y no encontré ninguno.",
+    "razonamiento": "Los pasajes revisados tratan de desmembramiento, gastos médicos, odontológicos y farmacéuticos, asistencias de viaje, repatriación, cancelación de viaje, pérdida de equipaje y demora de equipaje, y no mencionan daños a un vehículo alquilado ni su reparación, ni con otras palabras.",
     "cubre": "no_encontrado",
-    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de gastos médicos, odontológicos y farmacéuticos durante el viaje, cancelaciones, pérdida de equipaje y traslados, y ninguno habla de daños a un vehículo alquilado ni de su reparación."
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de gastos médicos, odontológicos y farmacéuticos durante el viaje, asistencias de viaje, repatriación, cancelación de viaje y equipaje, y no mencionan daños a un vehículo que alquilaste."
   },
   "descartes": [
     {
       "tipo": "texto",
       "campo": "razonamiento",
-      "texto": "Los pasajes revisados tratan de gastos médicos, odontológicos, farmacéuticos, cancelación de viaje, pérdida de equipaje, repatriación y asistencias durante el viaje, pero ninguno menciona daños a un vehículo alquilado ni la reparación de un auto en un choque.",
+      "texto": "Los pasajes revisados tratan de desmembramiento, gastos médicos, odontológicos y farmacéuticos, asistencias de viaje, repatriación, cancelación de viaje, pérdida de equipaje y demora de equipaje, y no mencionan daños a un vehículo alquilado ni su reparación, ni con otras palabras.",
+      "motivo": "nombra cancel viaj, perd equipaj, que no está en las citas verificadas"
+    },
+    {
+      "tipo": "texto",
+      "campo": "respuesta",
+      "texto": "Los pasajes revisados tratan de gastos médicos, odontológicos y farmacéuticos durante el viaje, asistencias de viaje, repatriación, cancelación de viaje y equipaje, y no mencionan daños a un vehículo que alquilaste.",
       "motivo": "nombra cancel viaj, que no está en las citas verificadas"
     }
   ],
@@ -245,16 +221,16 @@
       {
         "proveedor": "claude",
         "modelo": "claude-haiku-5-5",
-        "tokens_entrada": 8232,
-        "tokens_salida": 417,
+        "tokens_entrada": 8448,
+        "tokens_salida": 321,
         "tokens_razonamiento": 0,
-        "segundos": 2.76,
-        "costo_usd": 0.001032
+        "segundos": 2.23,
+        "costo_usd": 0.001005
       }
     ],
-    "tokens": 8649,
-    "costo_usd": 0.001032,
-    "segundos": 2.76
+    "tokens": 8769,
+    "costo_usd": 0.001005,
+    "segundos": 2.23
   },
   "prueba": {
     "id": "P08",

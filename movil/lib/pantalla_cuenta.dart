@@ -47,7 +47,7 @@ class PantallaCuenta extends StatelessWidget {
                     const _ZonaBorrado(),
                   ],
                   const SizedBox(height: 16),
-                  _Privacidad(politica: e.politica),
+                  _Privacidad(politica: e.politica, terminos: e.terminos),
                 ],
               ),
             ),
@@ -59,19 +59,31 @@ class PantallaCuenta extends StatelessWidget {
 }
 
 class _Privacidad extends StatelessWidget {
-  const _Privacidad({required this.politica});
+  const _Privacidad({required this.politica, required this.terminos});
   final String politica;
+  final String terminos;
 
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       const Text(Textos.privacidadCorta, style: TextStyle(color: Paleta.textoSecundario, fontSize: 13.5)),
-      TextButton.icon(
-        style: TextButton.styleFrom(padding: EdgeInsets.zero, alignment: Alignment.centerLeft),
-        onPressed: () => launchUrl(Uri.parse(politica), mode: LaunchMode.externalApplication),
-        icon: const Icon(Icons.privacy_tip_outlined),
-        label: const Text('Política de privacidad'),
+      Wrap(
+        spacing: 20,
+        children: [
+          TextButton.icon(
+            style: TextButton.styleFrom(padding: EdgeInsets.zero, alignment: Alignment.centerLeft),
+            onPressed: () => launchUrl(Uri.parse(politica), mode: LaunchMode.externalApplication),
+            icon: const Icon(Icons.privacy_tip_outlined),
+            label: const Text('Política de privacidad'),
+          ),
+          TextButton.icon(
+            style: TextButton.styleFrom(padding: EdgeInsets.zero, alignment: Alignment.centerLeft),
+            onPressed: () => launchUrl(Uri.parse(terminos), mode: LaunchMode.externalApplication),
+            icon: const Icon(Icons.description_outlined),
+            label: const Text('Términos y condiciones'),
+          ),
+        ],
       ),
     ],
   );
