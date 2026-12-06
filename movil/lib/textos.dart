@@ -14,6 +14,11 @@ class Textos {
       'texto en la mano. No es asesoría legal ni de seguros, puede equivocarse, y no reemplaza lo que diga tu aseguradora.';
 
   static const botonPremium = 'Desbloquear funciones premium';
+  /// En la pantalla de subida: el condicionado general y las condiciones particulares o el
+  /// certificado son dos documentos distintos, y los montos suelen estar en el segundo.
+  static const dosDocumentos =
+      'Elige juntos el condicionado general y tus condiciones particulares o certificado: cuentan como una sola póliza y con '
+      'los dos te puedo decir los montos.';
   static const masDetalles = 'Mientras más detalles des, mejor te puedo responder.';
   static const ejemploPregunta = 'Escribe o dicta tu pregunta. Por ejemplo: me robaron las maletas en el aeropuerto, ¿me cubre?';
   static const funcionesPremium = [

@@ -36,12 +36,12 @@ import streamlit.components.v1 as components
 POLIZA_TARAPOTO = "chubb_viajes_jetsmart"
 TERMINOS = "https://renatogates.github.io/que-me-cubre/terminos/"  # si el backend todavía no manda la suya
 COLORES = {  # fondo, texto, borde: la paleta clara de la app (contrastes en pruebas/medir_contraste.py)
-    "si": ("#FFFFFF", "#1E7A4D", "#1E7A4D"),
-    "con_limites": ("#FFFFFF", "#A36200", "#A36200"),
-    "no": ("#FFFFFF", "#C0392B", "#C0392B"),  # el rojo, solo para «no cubre»
-    "no_encontrado": ("#FFFFFF", "#7A6E62", "#7A6E62"),
-    "fuera_de_alcance": ("#FFFFFF", "#7A6E62", "#7A6E62"),
-    None: ("#FFFFFF", "#7A6E62", "#7A6E62"),
+    "si": ("#FFFFFF", "#0F7B5A", "#0F7B5A"),
+    "con_limites": ("#FFFFFF", "#9A5C00", "#9A5C00"),
+    "no": ("#FFFFFF", "#C2185B", "#C2185B"),  # el rosado fuerte, solo para «no cubre»
+    "no_encontrado": ("#FFFFFF", "#59627E", "#59627E"),
+    "fuera_de_alcance": ("#FFFFFF", "#59627E", "#59627E"),
+    None: ("#FFFFFF", "#59627E", "#59627E"),
 }
 
 st.set_page_config(page_title="¿Qué Cubre?", page_icon="🛡️", layout="centered")
@@ -52,16 +52,16 @@ st.markdown(
                     border: 2px solid; display: inline-block; margin: .2rem 0 .8rem 0;}
     .qmc-pasaje {font-size: .92rem; line-height: 1.5; white-space: normal;}
     .qmc-razon {font-size: 1.12rem; line-height: 1.55; margin: 0 0 .5rem 0;}
-    .qmc-limite {color: #A36200; font-weight: 700; margin: 0 0 .5rem 0;}
-    .qmc-pasaje mark {background: #F6E3B4; color: #2E2620; padding: 0 .1em; border-radius: .15em;}
-    .qmc-cita {border-left: 4px solid #2D6BE5; background: #F3EDE4; color: #2E2620; padding: .5rem .8rem .5rem .9rem; margin: .3rem 0 .6rem 0;
+    .qmc-limite {color: #9A5C00; font-weight: 700; margin: 0 0 .5rem 0;}
+    .qmc-pasaje mark {background: #F6E3B4; color: #121C4A; padding: 0 .1em; border-radius: .15em;}
+    .qmc-cita {border-left: 4px solid #1434A4; background: #EEF3FF; color: #121C4A; padding: .5rem .8rem .5rem .9rem; margin: .3rem 0 .6rem 0;
                font-size: 1rem; line-height: 1.55;}
     /* Streamlit dibuja st.caption al 60 % de opacidad: sobre el fondo azul claro del tema queda en
        4,2:1, bajo el 4,5:1 de WCAG AA. Ahí van la página y la verificación de cada cita. */
     [data-testid="stCaptionContainer"] {opacity: .75;}
 
     /* Encabezado fijo de Streamlit con el mismo degradado que la banda, íconos en blanco */
-    header[data-testid="stHeader"] {background: #2D6BE5;}
+    header[data-testid="stHeader"] {background: #0A1A6B;}
     header[data-testid="stHeader"] button, header[data-testid="stHeader"] a,
     header[data-testid="stHeader"] span, header[data-testid="stHeader"] svg {color: #FFFFFF; fill: #FFFFFF;}
     [data-testid="stDecoration"] {display: none;}
@@ -73,43 +73,43 @@ st.markdown(
     /* el fondo sube por debajo del encabezado fijo para que banda y encabezado se vean como una sola pieza */
     .qmc-banda::before {content: ""; position: absolute; z-index: -1; top: -6rem; bottom: 0; left: 50%;
                         width: 100vw; transform: translateX(-50%);
-                        background: #2D6BE5;}
+                        background: linear-gradient(90deg, #0A1A6B, #1434A4);}
     [data-testid="stMarkdownContainer"] p.qmc-titulo {color: #FFFFFF; font-size: clamp(2rem, 7vw, 2.75rem) !important;
                  font-weight: 700; line-height: 1.15; margin: 0 0 .45rem 0;}
-    /* Blanco pleno sobre el azul primario: 4,83:1 */
+    /* Blanco pleno sobre el degradé marino: 10,3:1 o más */
     [data-testid="stMarkdownContainer"] p.qmc-bajada {color: #FFFFFF; font-size: 19px !important;
                  font-weight: 700; line-height: 1.4; margin: 0;}
 
     /* Tarjetas blancas: el contenido (y el texto de las cláusulas) siempre sobre blanco */
-    div[class*="st-key-tarjeta_"] {background: #FFFFFF; border-radius: 12px; padding: 1.25rem 1.25rem 1rem;
-                                   border: 1px solid rgba(46, 38, 32, .05);
-                                   box-shadow: 0 1px 2px rgba(46, 38, 32, .05), 0 4px 14px rgba(46, 38, 32, .06);}
+    div[class*="st-key-tarjeta_"] {background: #FFFFFF; border-radius: 18px; padding: 1.25rem 1.25rem 1rem;
+                                   border: 1px solid rgba(10, 26, 107, .05);
+                                   box-shadow: 0 1px 2px rgba(10, 26, 107, .05), 0 4px 14px rgba(10, 26, 107, .06);}
 
     /* Ejemplos: chicos, tipo enlace */
     /* Cuenta: tarjetas de póliza guardada y una zona de borrado que no se confunde con el resto */
-    div[class*="st-key-poliza_g_"] {background: #FBF7F2; border: 1px solid #E8DFD4; border-radius: 12px; padding: 1rem 1rem .6rem;}
-    div.st-key-zona_borrado {background: #FFFFFF; border: 1.5px solid #A36200; border-radius: 12px; padding: 1rem 1rem .8rem;
+    div[class*="st-key-poliza_g_"] {background: #EEF2F8; border: 1px solid #DCE3EF; border-radius: 12px; padding: 1rem 1rem .6rem;}
+    div.st-key-zona_borrado {background: #FFFFFF; border: 1.5px solid #9A5C00; border-radius: 12px; padding: 1rem 1rem .8rem;
                              margin-top: 1.2rem;}
     div[class*="st-key-borrar_c_"] button, div[class*="st-key-borrar_p_"] button, div[class*="st-key-borrar_si_"] button {
-        border: 1.5px solid #2E2620; color: #2E2620; background: #FFFFFF;}
+        border: 1.5px solid #121C4A; color: #121C4A; background: #FFFFFF;}
     div[class*="st-key-borrar_c_"] button:hover, div[class*="st-key-borrar_p_"] button:hover,
-    div[class*="st-key-borrar_si_"] button:hover {background: #2E2620; color: #FFFFFF; border-color: #2E2620;}
+    div[class*="st-key-borrar_si_"] button:hover {background: #121C4A; color: #FFFFFF; border-color: #121C4A;}
     div[class*="st-key-borrar_"] button:hover p {color: #FFFFFF;}
-    div.st-key-borrar_cuenta button {background: #2E2620; color: #FFFFFF; border: 0;}
-    .qmc-plan {display: inline-block; padding: .15rem .6rem; border-radius: 999px; background: #FFFFFF; color: #2D6BE5; border: 1px solid #2D6BE5;
+    div.st-key-borrar_cuenta button {background: #121C4A; color: #FFFFFF; border: 0;}
+    .qmc-plan {display: inline-block; padding: .15rem .6rem; border-radius: 999px; background: #FFFFFF; color: #1434A4; border: 1px solid #1434A4;
                font-weight: 700; font-size: .85rem;}
-    .qmc-vence {display: inline-block; padding: .05rem .5rem; border-radius: 999px; background: #FFFFFF; color: #A36200; border: 1px solid #A36200;
+    .qmc-vence {display: inline-block; padding: .05rem .5rem; border-radius: 999px; background: #FFFFFF; color: #9A5C00; border: 1px solid #9A5C00;
                 font-size: .8rem; white-space: nowrap;}
-    .qmc-bloqueo {display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #F3EDE4; color: #2E2620;
+    .qmc-bloqueo {display: inline-block; padding: .2rem .65rem; border-radius: 999px; background: #E3F5FC; color: #121C4A;
                   font-size: .88rem;}
     /* Pie de privacidad: discreto, pero con contraste suficiente para leerse */
-    .qmc-pie {margin-top: 2rem; padding-top: .8rem; border-top: 1px solid rgba(46, 38, 32, .12); font-size: .82rem;
-              line-height: 1.5; color: #2E2620;}
-    .qmc-pie a {color: #2D6BE5; font-weight: 600;}
+    .qmc-pie {margin-top: 2rem; padding-top: .8rem; border-top: 1px solid rgba(10, 26, 107, .12); font-size: .82rem;
+              line-height: 1.5; color: #121C4A;}
+    .qmc-pie a {color: #1434A4; font-weight: 600;}
     div.st-key-olvide button {padding: 0; min-height: 0;}
-    div.st-key-olvide button p {font-size: .9rem; color: #2D6BE5; text-decoration: underline; text-underline-offset: 2px;}
+    div.st-key-olvide button p {font-size: .9rem; color: #1434A4; text-decoration: underline; text-underline-offset: 2px;}
     div[class*="st-key-tarapoto_"] button {padding: 0; min-height: 0; justify-content: flex-start;}
-    div[class*="st-key-tarapoto_"] button p {font-size: .92rem; color: #2D6BE5; text-align: left;
+    div[class*="st-key-tarapoto_"] button p {font-size: .92rem; color: #1434A4; text-align: left;
                                               text-decoration: underline; text-underline-offset: 2px;}
 
     /* Cómo funciona: tres pasos debajo del título */
@@ -117,8 +117,8 @@ st.markdown(
                                                        margin: .1rem 0 .4rem 0; padding: 0;}
     ol.qmc-pasos li {flex: 1; display: flex; align-items: center; gap: .6rem; margin: 0; padding: .6rem .8rem;
                      background: #FFFFFF; border-radius: 12px; font-size: .95rem; line-height: 1.35;
-                     box-shadow: 0 1px 2px rgba(46, 38, 32, .05), 0 4px 14px rgba(46, 38, 32, .06);}
-    ol.qmc-pasos li span {flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #2D6BE5;
+                     box-shadow: 0 1px 2px rgba(10, 26, 107, .05), 0 4px 14px rgba(10, 26, 107, .06);}
+    ol.qmc-pasos li span {flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #1434A4;
                           color: #FFFFFF; font-weight: 700; font-size: .9rem; display: inline-flex;
                           align-items: center; justify-content: center;}
 
@@ -707,14 +707,21 @@ def pantalla_cuenta() -> None:
             salir_de_todo()
 
         with st.container(key="zona_borrado"):
-            st.markdown("##### Borrar mi cuenta y todo")
+            st.markdown("##### Borrar mi cuenta")
+            st.markdown(
+                "Se borra para siempre, al instante:\n"
+                "- Tu cuenta: tu correo y tu acceso.\n"
+                "- Tus pólizas guardadas y todas sus consultas.\n"
+                "- Tu plan premium y las consultas pagadas que te queden.\n\n"
+                "Tus recibos de compra siguen en Google Play. Nosotros no guardamos ninguna copia."
+            )
             con_clave = cuenta.get("acceso") != "google"
             with st.form("form_borrado", border=False):
                 clave = st.text_input("Tu contraseña", type="password", key="confirmar_clave") if con_clave else ""
-                seguro = st.checkbox("Entiendo que se borra todo y no se puede deshacer", value=False, key="confirmar_seguro")
-                enviado = st.form_submit_button("Borrar mi cuenta y todo", key="borrar_cuenta")
+                seguro = st.checkbox("Entiendo que no se puede deshacer", value=False, key="confirmar_seguro")
+                enviado = st.form_submit_button("Borrar mi cuenta", key="borrar_cuenta")
             if enviado and not (seguro and (clave or not con_clave)):
-                st.error("Para borrar todo escribe tu contraseña y marca la casilla." if con_clave else "Marca la casilla para borrar todo.")
+                st.error("Para borrar tu cuenta escribe tu contraseña y marca la casilla." if con_clave else "Marca la casilla para borrar tu cuenta.")
             elif enviado:
                 try:
                     api("DELETE", "/cuenta", json={"clave": clave})

@@ -6,9 +6,6 @@ import 'package:url_launcher/url_launcher.dart';
 import 'api.dart';
 import 'comun.dart';
 import 'compras.dart';
-import 'estado.dart';
-import 'pantalla_historial.dart';
-import 'resultado.dart';
 import 'tema.dart';
 import 'textos.dart';
 
@@ -31,7 +28,7 @@ class PantallaCuenta extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Semantics(header: true, child: Text('Mi cuenta', style: Theme.of(context).textTheme.headlineMedium)),
+                  const Cabecera(etiqueta: 'Tu cuenta', titulo: 'Mi cuenta', destacado: 'Tu acceso, tu plan y tus datos.'),
                   const SizedBox(height: 16),
                   if (!e.cuentasDisponibles)
                     const Tarjeta(child: Aviso('Las cuentas todavía no están disponibles.'))
@@ -39,10 +36,6 @@ class PantallaCuenta extends StatelessWidget {
                     const _Acceso()
                   else ...[
                     _Resumen(compras: compras),
-                    const SizedBox(height: 16),
-                    const _Guardadas(),
-                    const SizedBox(height: 16),
-                    const _PagasDoble(),
                     const SizedBox(height: 16),
                     const _ZonaBorrado(),
                   ],
@@ -203,16 +196,22 @@ class _AccesoState extends State<_Acceso> {
           ),
           const SizedBox(height: 16),
           if (e.config['google_server_client_id'] != null) ...[
-            FilledButton.icon(
+            OutlinedButton.icon(
               onPressed: _ocupado
                   ? null
                   : () => _hacer(() async {
                       final listo = await e.entrarConGoogle();
                       if (!listo && mounted) setState(() => _pideCasillaGoogle = true);
                     }),
-              icon: const Icon(Icons.account_circle_rounded),
-              label: const Text('Entrar con Google'),
-              style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
+              icon: const LogoGoogle(),
+              label: const Text('Continuar con Google'),
+              style: OutlinedButton.styleFrom(
+                minimumSize: const Size.fromHeight(56),
+                foregroundColor: Paleta.texto,
+                backgroundColor: Paleta.superficie,
+                side: const BorderSide(color: Paleta.googleBorde, width: 1.4),
+                textStyle: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+              ),
             ),
             const SizedBox(height: 14),
             const Row(
@@ -296,10 +295,10 @@ class _ResumenState extends State<_Resumen> {
         children: [
           Row(
             children: [
-              const CircleAvatar(
+              CircleAvatar(
                 radius: 24,
-                backgroundColor: Paleta.fondo,
-                child: Icon(Icons.person_rounded, color: Paleta.accion),
+                backgroundColor: Paleta.cianSuave,
+                child: c['acceso'] == 'google' ? const LogoGoogle(tamano: 24) : const Icon(Icons.mail_outline_rounded, color: Paleta.accion),
               ),
               const SizedBox(width: 14),
               Expanded(
@@ -310,15 +309,9 @@ class _ResumenState extends State<_Resumen> {
                     const SizedBox(height: 4),
                     Row(
                       children: [
-                        ExcludeSemantics(
-                          child: Icon(
-                            e.premium ? Icons.workspace_premium_rounded : Icons.person_outline,
-                            size: 18,
-                            color: e.premium ? Paleta.parcial : Paleta.textoSecundario,
-                          ),
-                        ),
-                        const SizedBox(width: 4),
-                        Text(e.premium ? 'Premium' : 'Plan gratuito', style: const TextStyle(color: Paleta.textoSecundario)),
+                        e.premium
+                            ? const Pildora('PREMIUM', fondo: Paleta.amarillo, color: Paleta.texto)
+                            : const Text('Plan gratuito', style: TextStyle(color: Paleta.textoSecundario)),
                       ],
                     ),
                   ],
@@ -367,213 +360,6 @@ class _ResumenState extends State<_Resumen> {
   }
 }
 
-class _Guardadas extends StatelessWidget {
-  const _Guardadas();
-
-  @override
-  Widget build(BuildContext context) {
-    final e = EstadoScope.of(context);
-    return Tarjeta(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Titulo('Tus pólizas guardadas', icono: Icons.bookmarks_rounded),
-          const SizedBox(height: 12),
-          if (e.guardadas.isEmpty)
-            const Text(
-              'Ninguna todavía. Sube tu PDF en «Tu póliza» y toca «Guardar en mi cuenta».',
-              style: TextStyle(color: Paleta.textoSecundario),
-            ),
-          for (final g in e.guardadas) _TarjetaGuardada(g),
-        ],
-      ),
-    );
-  }
-}
-
-class _TarjetaGuardada extends StatefulWidget {
-  const _TarjetaGuardada(this.g);
-  final Mapa g;
-
-  @override
-  State<_TarjetaGuardada> createState() => _TarjetaGuardadaState();
-}
-
-class _TarjetaGuardadaState extends State<_TarjetaGuardada> {
-  List<Mapa>? _historial;
-
-  Future<void> _cargar() async {
-    final r = await EstadoScope.of(context).api.get('/polizas/${widget.g['poliza_id']}/consultas');
-    if (mounted) setState(() => _historial = [for (final x in r['consultas'] as List) Map<String, dynamic>.from(x as Map)]);
-  }
-
-  Future<void> _borrarPoliza() async {
-    final e = EstadoScope.of(context);
-    final si = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        backgroundColor: Paleta.superficie,
-        title: const Text('¿Borrar esta póliza?'),
-        content: const Text('Se borra con sus consultas y no se puede deshacer.'),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('Conservarla')),
-          FilledButton(
-            style: FilledButton.styleFrom(backgroundColor: Paleta.texto),
-            onPressed: () => Navigator.pop(context, true),
-            child: const Text('Sí, borrarla'),
-          ),
-        ],
-      ),
-    );
-    if (si != true) return;
-    await e.api.delete('/polizas/${widget.g['poliza_id']}');
-    await e.olvidarPdfLocal('${widget.g['poliza_id']}');
-    if (e.poliza?.id == widget.g['poliza_id']) e.elegir(null);
-    await e.refrescarCuenta();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final g = widget.g;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
-      child: Material(
-        color: Paleta.fondo,
-        clipBehavior: Clip.antiAlias,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: Paleta.borde),
-        ),
-        child: Theme(
-          data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-          child: ExpansionTile(
-            iconColor: Paleta.accion,
-            collapsedIconColor: Paleta.accion,
-            onExpansionChanged: (abierto) => abierto && _historial == null ? _cargar() : null,
-            title: Text('${g['nombre']}', style: const TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: Padding(
-              padding: const EdgeInsets.only(top: 6),
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: g['borrado_automatico'] == null
-                    ? const Text('No se borra sola', style: TextStyle(color: Paleta.textoSecundario))
-                    : InsigniaBorrado('${g['borrado_automatico']}'),
-              ),
-            ),
-            childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-            children: [
-              if (_historial == null) const Cargando('Cargando tus consultas…'),
-              if (_historial != null && _historial!.isEmpty)
-                const Text('Sin consultas todavía.', style: TextStyle(color: Paleta.textoSecundario)),
-              for (final c in _historial ?? <Mapa>[])
-                ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  onTap: () => abrirRespuesta(context, c, polizaGuardada(widget.g)),
-                  title: Text('${c['pregunta']}', style: const TextStyle(fontWeight: FontWeight.w600)),
-                  subtitle: Text(
-                    [
-                      for (final s in (c['respuestas'] as List? ?? [c])) '${(s as Map)['etiqueta_veredicto'] ?? 'Sin veredicto'}',
-                    ].join(' · '),
-                    style: const TextStyle(color: Paleta.textoSecundario),
-                  ),
-                  trailing: IconButton(
-                    tooltip: 'Borrar esta consulta',
-                    icon: const Icon(Icons.delete_outline, color: Paleta.textoSecundario),
-                    onPressed: () async {
-                      await EstadoScope.of(context).api.delete('/consultas/${c['consulta_id']}');
-                      if (mounted) _cargar();
-                    },
-                  ),
-                ),
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton.icon(
-                  style: TextButton.styleFrom(foregroundColor: Paleta.texto),
-                  onPressed: () => _borrarPoliza().catchError((Object err) {
-                    if (context.mounted) mostrarError(context, err);
-                  }),
-                  icon: const Icon(Icons.delete_forever_outlined),
-                  label: const Text('Borrar esta póliza'),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _PagasDoble extends StatefulWidget {
-  const _PagasDoble();
-
-  @override
-  State<_PagasDoble> createState() => _PagasDobleState();
-}
-
-class _PagasDobleState extends State<_PagasDoble> {
-  final Set<String> _elegidas = {};
-  bool _cargando = false;
-  Mapa? _r;
-
-  @override
-  Widget build(BuildContext context) {
-    final e = EstadoScope.of(context);
-    final permitido = (e.cuenta?['funciones'] as Map?)?['superposiciones'] == true;
-    return Tarjeta(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Titulo('¿Pagas doble?', icono: Icons.compare_arrows_rounded),
-          const SizedBox(height: 6),
-          const Text('Coberturas que se repiten entre tus pólizas.', style: TextStyle(color: Paleta.textoSecundario)),
-          const SizedBox(height: 12),
-          if (!permitido)
-            Bloqueada(texto: '${Textos.botonPremium} para comparar tus pólizas')
-          else if (e.guardadas.length < 2)
-            const Text('Guarda al menos dos pólizas para compararlas.', style: TextStyle(color: Paleta.textoSecundario))
-          else ...[
-            for (final g in e.guardadas)
-              CheckboxListTile(
-                contentPadding: EdgeInsets.zero,
-                value: _elegidas.contains(g['poliza_id']),
-                title: Text('${g['nombre']}'),
-                onChanged: (v) => setState(() => v == true ? _elegidas.add('${g['poliza_id']}') : _elegidas.remove(g['poliza_id'])),
-              ),
-            FilledButton(
-              onPressed: _elegidas.length < 2 || _cargando
-                  ? null
-                  : () async {
-                      setState(() => _cargando = true);
-                      try {
-                        final r = await e.api.post('/superposiciones', {'poliza_ids': _elegidas.toList()});
-                        setState(() => _r = Map<String, dynamic>.from(r as Map));
-                      } catch (err) {
-                        if (context.mounted) mostrarError(context, err);
-                      } finally {
-                        if (mounted) setState(() => _cargando = false);
-                      }
-                    },
-              child: const Text('Comparar'),
-            ),
-            if (_cargando) const Cargando('Comparando tus pólizas…'),
-            if (_r != null) ...[
-              const SizedBox(height: 12),
-              Aviso('${_r!['aviso']}'),
-              Lista('Coincidencias', [
-                for (final p in (_r!['pares'] as List))
-                  '${p['a']['poliza']}: ${p['a']['cobertura']} y ${p['b']['poliza']}: ${p['b']['cobertura']}. ${p['por_que']}',
-              ]),
-              const SizedBox(height: 12),
-              const DescargoRespuesta(),
-            ],
-          ],
-        ],
-      ),
-    );
-  }
-}
-
 class _ZonaBorrado extends StatefulWidget {
   const _ZonaBorrado();
 
@@ -600,7 +386,27 @@ class _ZonaBorradoState extends State<_ZonaBorrado> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Titulo('Borrar mi cuenta y todo', icono: Icons.delete_forever_rounded),
+          const Titulo('Borrar mi cuenta', icono: Icons.delete_forever_rounded),
+          const SizedBox(height: 10),
+          const Text('Se borra para siempre, al instante:', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          for (final (icono, texto) in [
+            (Icons.alternate_email_rounded, 'Tu cuenta: tu correo y tu acceso.'),
+            (Icons.bookmarks_rounded, 'Tus pólizas guardadas y todas sus consultas.'),
+            (Icons.workspace_premium_rounded, 'Tu plan premium y las consultas pagadas que te queden.'),
+            (Icons.phone_android_rounded, 'En este teléfono: tu historial y las copias de tus PDF.'),
+          ])
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: Row(children: [
+                ExcludeSemantics(child: Icon(icono, size: 18, color: Paleta.textoSecundario)),
+                const SizedBox(width: 10),
+                Expanded(child: Text(texto)),
+              ]),
+            ),
+          const SizedBox(height: 4),
+          const Text('Tus recibos de compra siguen en Google Play. Nosotros no guardamos ninguna copia.',
+              style: TextStyle(color: Paleta.textoSecundario, fontSize: 13.5)),
           const SizedBox(height: 12),
           if (conClave)
             TextField(
@@ -612,7 +418,7 @@ class _ZonaBorradoState extends State<_ZonaBorrado> {
             contentPadding: EdgeInsets.zero,
             controlAffinity: ListTileControlAffinity.leading,
             value: _seguro,
-            title: const Text('Entiendo que se borra todo y no se puede deshacer'),
+            title: const Text('Entiendo que no se puede deshacer'),
             onChanged: (v) => setState(() => _seguro = v ?? false),
           ),
           FilledButton(
@@ -627,13 +433,13 @@ class _ZonaBorradoState extends State<_ZonaBorrado> {
               try {
                 await e.borrarCuenta(_clave.text);
                 if (context.mounted) {
-                  ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Tu cuenta y todo lo guardado se borraron.')));
+                  ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Tu cuenta, tus pólizas, tus consultas y tu historial se borraron.')));
                 }
               } catch (err) {
                 if (context.mounted) mostrarError(context, err);
               }
             },
-            child: const Text('Borrar mi cuenta y todo'),
+            child: const Text('Borrar mi cuenta'),
           ),
         ],
       ),

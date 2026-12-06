@@ -9,20 +9,20 @@ gatherUsageStats = false
 maxUploadSize = 20
 
 [theme]
-# La paleta clara de ¿Qué Cubre? (la misma de la app de Android): fondo crema, tarjetas blancas,
-# azul como acción. Contrastes medidos en pruebas/medir_contraste.py.
+# La paleta clara de ¿Qué Cubre? (la misma de la app de Android): fondo azul grisáceo, tarjetas blancas,
+# azul rey como acción y banda marina. Contrastes medidos en pruebas/medir_contraste.py.
 base = "light"
-primaryColor = "#2D6BE5"
-backgroundColor = "#FBF7F2"
+primaryColor = "#1434A4"
+backgroundColor = "#EEF2F8"
 secondaryBackgroundColor = "#FFFFFF"
-textColor = "#2E2620"
+textColor = "#121C4A"
 font = "sans serif"
 # Con el fondo secundario blanco, las cajas de texto y los selectores sobre las tarjetas blancas
 # necesitan un borde para verse.
 showWidgetBorder = true
-borderColor = "#E8DFD4"
-# El aviso amarillo (bloque de B4, red de seguridad, aviso del mapa): el ámbar de «con límites» un poco más
-# oscuro, porque el fondo amarillo del aviso lo dejaba en 4,36:1 (pruebas/medir_contraste.py).
+borderColor = "#DCE3EF"
+# El aviso amarillo (bloque de B4, red de seguridad, aviso del mapa): el mismo ámbar de «con límites»,
+# 4,5:1 o más sobre el fondo del aviso (pruebas/medir_contraste.py).
 yellowTextColor = "#9A5C00"
 
 [client]

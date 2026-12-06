@@ -6,6 +6,7 @@ import 'api.dart';
 import 'comun.dart';
 import 'estado.dart';
 import 'pantalla_historial.dart';
+import 'polizas_guardadas.dart';
 import 'resultado.dart';
 import 'tema.dart';
 import 'textos.dart';
@@ -81,7 +82,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
 
   Future<void> _preguntar({List<Map<String, String>>? aclaraciones}) async {
     final texto = (aclaraciones != null ? _resultado!['pregunta'] : _pregunta.text).toString().trim();
-    if (e.poliza == null) return mostrarError(context, ErrorApi('Primero sube tu PDF o elige un ejemplo.'));
+    if (e.poliza == null) return mostrarError(context, ErrorApi('Primero sube el PDF de tu póliza o elige una guardada.'));
     if (texto.length < 3) return mostrarError(context, ErrorApi('Escribe tu pregunta.'));
     if (_escuchando) await _voz.stop();
     setState(() => _preguntando = true);
@@ -128,12 +129,22 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
     final ancho = MediaQuery.sizeOf(context).width;
     final columnas = ancho > 900;
     final conResultado = !_preguntando && _resultado != null && _resultadoDe == p?.id;
+    void elegirGuardada(PolizaActual g) {
+      estado.elegir(g);
+      _limpiarResultado();
+    }
+
     final izquierda = <Widget>[
-      const _Encabezado(),
+      const Cabecera(etiqueta: 'Tu póliza', titulo: Textos.nombre, subtitulo: 'Pregunta en tus palabras.',
+          destacado: 'Te respondo con la cláusula exacta y su página.', conLogo: true),
       const SizedBox(height: 16),
       _tarjetaPoliza(estado),
       const SizedBox(height: 16),
       _tarjetaPregunta(estado),
+      const SizedBox(height: 16),
+      TarjetaGuardadas(alElegir: elegirGuardada),
+      const SizedBox(height: 16),
+      const PagasDoble(),
     ];
     final derecha = <Widget>[
       if (_preguntando) const Tarjeta(child: Cargando('Buscando en tu póliza y verificando cada cita…')),
@@ -151,12 +162,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
         }),
       ],
       if (p != null) ...[const SizedBox(height: 16), const _Radiografia()],
-      if (!_preguntando && _resultado == null) ...[
-        const SizedBox(height: 16),
-        const _ComoFunciona(),
-        const SizedBox(height: 16),
-        _Ideas(alElegir: (q) => setState(() => _pregunta.text = q)),
-      ],
+      if (!_preguntando && _resultado == null) ...[const SizedBox(height: 16), const _ComoFunciona()],
     ];
     if (!columnas) {
       return SafeArea(
@@ -198,7 +204,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
         else if (p != null)
           Container(
             padding: const EdgeInsets.all(14),
-            decoration: BoxDecoration(color: Paleta.fondo, borderRadius: BorderRadius.circular(14), border: Border.all(color: Paleta.accion)),
+            decoration: BoxDecoration(color: Paleta.cianSuave, borderRadius: BorderRadius.circular(14), border: Border.all(color: Paleta.accion, width: 1.4)),
             child: Row(children: [
               ExcludeSemantics(child: Icon(p.esEjemplo ? Icons.menu_book_rounded : Icons.picture_as_pdf_rounded, color: Paleta.accion, size: 30)),
               const SizedBox(width: 12),
@@ -227,38 +233,12 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
             label: const Text('Subir el PDF de mi póliza'),
             style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
           ),
-          const SizedBox(height: 8),
-          const Text('Si viene en varios archivos, elígelos juntos. Necesita texto seleccionable.',
-              style: TextStyle(color: Paleta.textoSecundario, fontSize: 13.5)),
-          if (estado.guardadas.isNotEmpty) ...[
-            const SizedBox(height: 16),
-            const Text('Tus pólizas guardadas', style: TextStyle(fontWeight: FontWeight.w700)),
-            const SizedBox(height: 8),
-            for (final g in estado.guardadas)
-              _OpcionPoliza(
-                icono: Icons.bookmark_rounded,
-                titulo: '${g['nombre']}',
-                fecha: g['borrado_automatico'] as String?,
-                alTocar: () {
-                  estado.elegir(polizaGuardada(g));
-                  _limpiarResultado();
-                },
-              ),
-          ],
-          const SizedBox(height: 16),
-          const Text('¿No tienes una a mano? Usa un condicionado público', style: TextStyle(fontWeight: FontWeight.w700)),
-          const SizedBox(height: 8),
-          for (final f in estado.ejemplos)
-            _OpcionPoliza(
-              icono: Icons.menu_book_rounded,
-              titulo: '${f['aseguradora']}',
-              subtitulo: '${f['producto']}',
-              alTocar: () {
-                estado.elegir(PolizaActual(id: '${f['poliza_id']}', nombre: '${f['aseguradora']} · ${f['producto']}', tipo: 'ejemplo',
-                    documento: '${f['poliza_id']}'));
-                _limpiarResultado();
-              },
-            ),
+          const SizedBox(height: 10),
+          const Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            ExcludeSemantics(child: Padding(padding: EdgeInsets.only(top: 2), child: Icon(Icons.layers_rounded, size: 18, color: Paleta.accion))),
+            SizedBox(width: 8),
+            Expanded(child: Text(Textos.dosDocumentos, style: TextStyle(color: Paleta.textoSecundario, fontSize: 13.5))),
+          ]),
         ],
       ]),
     );
@@ -352,28 +332,6 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
   }
 }
 
-class _Encabezado extends StatelessWidget {
-  const _Encabezado();
-
-  @override
-  Widget build(BuildContext context) => Tarjeta(
-        child: Row(children: [
-          ClipRRect(
-            borderRadius: BorderRadius.circular(16),
-            child: Image.asset('assets/icono_512.png', width: 64, height: 64, semanticLabel: 'Logo de ¿Qué Cubre?'),
-          ),
-          const SizedBox(width: 16),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Semantics(header: true, child: Text(Textos.nombre, style: Theme.of(context).textTheme.headlineMedium)),
-              const Text('Pregunta en tus palabras. Te respondo con la cláusula exacta y su página.',
-                  style: TextStyle(color: Paleta.textoSecundario, fontSize: 15)),
-            ]),
-          ),
-        ]),
-      );
-}
-
 /// El descargo de la pantalla de inicio: al final, en letra grande.
 class _DescargoInicio extends StatelessWidget {
   const _DescargoInicio();
@@ -429,7 +387,7 @@ class _ComoFunciona extends StatelessWidget {
           const Titulo('Cómo funciona', icono: Icons.auto_awesome_rounded),
           const SizedBox(height: 14),
           for (final (i, icono, texto) in [
-            (1, Icons.upload_file_rounded, 'Sube el PDF de tu póliza o elige un ejemplo.'),
+            (1, Icons.upload_file_rounded, 'Sube el PDF de tu póliza: el condicionado y, si las tienes, tus condiciones particulares.'),
             (2, Icons.record_voice_over_rounded, 'Pregunta escribiendo o hablando, en tus palabras.'),
             (3, Icons.format_quote_rounded, 'Te respondo con la cláusula exacta, su artículo y su página, verificada en tu PDF.'),
             (4, Icons.local_hospital_rounded, 'Encuentra clínicas y hospitales cerca de ti en «Cerca de ti».'),
@@ -440,7 +398,7 @@ class _ComoFunciona extends StatelessWidget {
                 Container(
                   width: 44,
                   height: 44,
-                  decoration: BoxDecoration(color: Paleta.fondo, borderRadius: BorderRadius.circular(14), border: Border.all(color: Paleta.accion)),
+                  decoration: BoxDecoration(color: Paleta.cianSuave, borderRadius: BorderRadius.circular(14)),
                   child: ExcludeSemantics(child: Icon(icono, color: Paleta.accion)),
                 ),
                 const SizedBox(width: 14),
@@ -448,75 +406,6 @@ class _ComoFunciona extends StatelessWidget {
               ]),
             ),
         ]),
-      );
-}
-
-/// Ideas de preguntas, para quien no sabe por dónde empezar. Tocar una la pone en el campo.
-class _Ideas extends StatelessWidget {
-  const _Ideas({required this.alElegir});
-  final ValueChanged<String> alElegir;
-
-  static const _ideas = [
-    (Icons.luggage_rounded, 'Se perdió mi maleta en el vuelo, ¿me cubre?'),
-    (Icons.healing_rounded, 'Me caí y fui a emergencias, ¿me cubre la atención?'),
-    (Icons.flight_takeoff_rounded, 'Cancelaron mi vuelo, ¿me devuelven algo?'),
-    (Icons.medication_rounded, '¿Cubre las medicinas que me recetaron?'),
-    (Icons.event_busy_rounded, '¿Cuánto tiempo tengo para avisar a la aseguradora?'),
-  ];
-
-  @override
-  Widget build(BuildContext context) => Tarjeta(
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Titulo('Ideas para preguntar', icono: Icons.lightbulb_rounded),
-          const SizedBox(height: 12),
-          Wrap(spacing: 10, runSpacing: 10, children: [
-            for (final (icono, texto) in _ideas)
-              ActionChip(
-                avatar: Icon(icono, size: 18, color: Paleta.accion),
-                label: Text(texto),
-                onPressed: () => alElegir(texto),
-                tooltip: 'Usar esta pregunta',
-              ),
-          ]),
-        ]),
-      );
-}
-
-class _OpcionPoliza extends StatelessWidget {
-  const _OpcionPoliza({required this.icono, required this.titulo, this.subtitulo, this.fecha, required this.alTocar});
-  final IconData icono;
-  final String titulo;
-  final String? subtitulo;
-  final String? fecha;
-  final VoidCallback alTocar;
-
-  @override
-  Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(bottom: 8),
-        child: Material(
-          color: Paleta.fondo,
-          borderRadius: BorderRadius.circular(14),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(14),
-            onTap: alTocar,
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-              decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: Paleta.borde)),
-              child: Row(children: [
-                ExcludeSemantics(child: Icon(icono, color: Paleta.accion)),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(titulo, style: const TextStyle(fontWeight: FontWeight.w600)),
-                    if (subtitulo != null) Text(subtitulo!, style: const TextStyle(color: Paleta.textoSecundario, fontSize: 13.5)),
-                    if (fecha != null) Padding(padding: const EdgeInsets.only(top: 4), child: InsigniaBorrado(fecha!)),
-                  ]),
-                ),
-                const ExcludeSemantics(child: Icon(Icons.chevron_right, color: Paleta.textoSecundario)),
-              ]),
-            ),
-          ),
-        ),
       );
 }
 

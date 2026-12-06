@@ -1,0 +1,12 @@
+{
+  "dataset": "Farmacias y boticas de OpenStreetMap (amenity=pharmacy, healthcare=pharmacy)",
+  "publica": "Colaboradores de OpenStreetMap, por la API de Overpass",
+  "pagina": "https://www.openstreetmap.org/copyright",
+  "consulta": "[out:json][timeout:170];area[\"ISO3166-1\"=\"PE\"][admin_level=2]->.pe;(nwr[\"amenity\"=\"pharmacy\"](area.pe);nwr[\"healthcare\"=\"pharmacy\"](area.pe););out center tags;",
+  "sha256_original": "6d20300b1fca4d011d780cfc2eb1eca565fca67bdc941cc1ffb5a7dd33bf842f",
+  "corte": "2026-12-06",
+  "licencia": "ODbL 1.0 (Open Database License)",
+  "elementos_original": 4480,
+  "farmacias": 4413,
+  "sin_nombre": 528
+}

@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
@@ -98,7 +99,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(tester.takeException(), isNull);
     expect(find.textContaining('Elige tu departamento y distrito'), findsOneWidget);
-    expect(find.text('Usar mi ubicación'), findsOneWidget);
+    expect(find.text('Clínicas cerca de mí'), findsOneWidget);
+    expect(find.text('Farmacias cerca de mí'), findsOneWidget);
+    expect(find.textContaining('Otros establecimientos'), findsNothing);
     expect(find.text('Buscar un distrito'), findsOneWidget);
     expect(find.textContaining('Tarapoto'), findsNothing);
   });
@@ -110,6 +113,19 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Tarapoto'), findsOneWidget);
     expect(sinTildes('San Martín'), 'san martin');
+  });
+
+  test('el mapa dibuja un solo alfiler por sitio, aunque el registro lo tenga dos veces', () {
+    final rp = Lugar('CLINICA RICARDO PALMA', '', const LatLng(-12.090368, -77.018137), internamiento: true);
+    final rpSa = Lugar('Clínica Ricardo Palma S.A.', '', const LatLng(-12.090400, -77.018200), internamiento: true);
+    final laser = Lugar('LASER VISION CENTER', '', const LatLng(-12.090558, -77.018334), internamiento: true);
+    final lejos = Lugar('OFTALMOSALUD', '', const LatLng(-12.090265, -77.016834), internamiento: true);
+    final sitios = unoPorSitio([rp, rpSa, laser, lejos]);
+    expect(sitios.length, 2);
+    expect(sitios.first.nombres, ['CLINICA RICARDO PALMA', 'LASER VISION CENTER']);
+    expect(sitios.first.etiqueta, 'CLINICA RICARDO PALMA y 1 más en el mismo lugar');
+    expect(mismoNombre('CLINICA RICARDO PALMA SA', 'Clínica Ricardo Palma'), isTrue);
+    expect(mismoNombre('Clínica San Borja', 'Clínica Internacional'), isFalse);
   });
 
   testWidgets('historial vacío: lo dice con texto', (tester) async {

@@ -145,6 +145,11 @@ def main_() -> int:
              (len(departamentos), len(distritos), mapa.get("total")))
         caso("mapa: sin coordenadas sale como null, no como NaN",
              mapa["sin_coordenadas"] == sum(1 for e in mapa["establecimientos"] if e["lat"] is None))
+        fs = api.get("/mapa/farmacias").json()
+        caso("mapa: farmacias de OpenStreetMap, [nombre, lat, lon] dentro del Perú, con su fuente y su aviso",
+             len(fs["farmacias"]) > 1000 and fs["fuente"]["nombre"] == "OpenStreetMap" and "OpenStreetMap" in fs["aviso"]
+             and all(len(f) == 3 and -18.6 <= f[1] <= 0.2 and -81.6 <= f[2] <= -68.4 for f in fs["farmacias"]),
+             len(fs.get("farmacias", [])))
 
     print(f"\n{'Todo bien' if not FALLAS else f'{len(FALLAS)} fallas'}.")
     return 1 if FALLAS else 0

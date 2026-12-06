@@ -42,7 +42,7 @@ from pydantic import BaseModel, Field  # noqa: E402
 from starlette.formparsers import MultiPartParser  # noqa: E402
 
 from ai import consulta as flujo  # noqa: E402
-from ai import clinicas, embeddings, pasos, radiografia, renipress, subida  # noqa: E402
+from ai import clinicas, embeddings, farmacias, pasos, radiografia, renipress, subida  # noqa: E402
 from ai.llm import ErrorLLM, LimiteAlcanzado, ProveedorNoDisponible, config, obtener_proveedor  # noqa: E402
 from ai.recuperacion import metodo_efectivo  # noqa: E402
 from ai.respuesta import Poliza, responder  # noqa: E402
@@ -892,6 +892,19 @@ def mapa_con_internamiento() -> dict:
     qué distrito está la persona, sin enviar la ubicación a nadie."""
     return {"aviso": "Son establecimientos registrados en SUSALUD, no la red de tu aseguradora.",
             "fuente": renipress.fuente(), "establecimientos": _con_internamiento()}
+
+
+@lru_cache(maxsize=1)
+def _farmacias() -> list:
+    return farmacias.cargar()
+
+
+@api.get("/mapa/farmacias")
+def mapa_farmacias() -> dict:
+    """Farmacias y boticas de todo el país según OpenStreetMap: [nombre o null, lat, lon]. Como
+    con los hospitales, el cliente calcula las cercanas sin enviar la ubicación a nadie."""
+    return {"aviso": "Son las farmacias que figuran en OpenStreetMap: puede faltar alguna o haber cerrado.",
+            "fuente": farmacias.fuente(), "farmacias": _farmacias()}
 
 
 @lru_cache(maxsize=1)

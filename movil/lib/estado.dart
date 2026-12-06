@@ -184,6 +184,7 @@ class Estado extends ChangeNotifier {
     if (_googleListo) await GoogleSignIn.instance.signOut();
     await _olvidarSesion();
     await _olvidarLoDeLaCuenta();
+    await borrarHistorial(); // «Borrar mi cuenta» también borra el historial de este teléfono
     notifyListeners();
   }
 
@@ -313,14 +314,12 @@ class Estado extends ChangeNotifier {
     }
   }
 
-  /// Al abrir la app, vuelve a la póliza que estaba elegida si todavía se puede usar sin volver a
-  /// subirla: un condicionado público o una póliza guardada en la cuenta.
+  /// Al abrir la app, vuelve a la póliza que estaba elegida si es una guardada en la cuenta (las
+  /// subidas sin guardar, el servidor ya las olvidó).
   void _volverALaUltima() {
     final u = _ultima;
     if (u == null || poliza != null) return;
-    if (u.esEjemplo && ejemplos.any((f) => '${f['poliza_id']}' == u.id)) {
-      poliza = u;
-    } else if (u.tipo == 'guardada') {
+    if (u.tipo == 'guardada') {
       final g = guardadas.where((g) => '${g['poliza_id']}' == u.id);
       if (g.isNotEmpty) poliza = polizaGuardada(g.first);
     }
