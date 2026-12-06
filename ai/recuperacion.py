@@ -39,7 +39,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from ai import embeddings
+from ai import embeddings, sinonimos
 from ai.indice import Indice, tokens
 from ai.llm import config
 from ai.troceado import Trozo
@@ -48,7 +48,10 @@ K_RRF = 60
 PESO_PREGUNTA = 0.5  # la pregunta coloquial trae palabras que confunden ("dedo" -> desmembramiento)
 PESO_TITULO = 0.0  # ranking por títulos frente al del texto (0 = apagado; ver arriba)
 FACTOR_CLAUSULA = 2.0  # puntaje de los pasajes de la cláusula elegida; fijado antes de medir
-METODOS = ("bm25_pregunta", "bm25_variantes", "emb_pregunta", "emb_variantes", "hibrido_variantes")
+METODOS = ("bm25_pregunta", "bm25_variantes", "emb_pregunta", "emb_variantes", "hibrido_variantes", "hibrido_pregunta")
+# Híbrido con la pregunta: BM25 con la pregunta más los sinónimos de póliza (ai/sinonimos.py) y
+# embeddings con la pregunta tal cual, fusionados con RRF a igual peso. Fijado antes de medir.
+PESO_BM25_HIBRIDO = 1.0
 METODO_SIN_EMBEDDINGS = "bm25_variantes"
 # Medido en pruebas/recuperacion.md: con 5 pasajes, los embeddings con la pregunta tal cual
 # traen el artículo esperado en 7 de 9 preguntas; BM25 con variantes, en 5 de 9.
@@ -158,6 +161,9 @@ def rankear(
     if metodo == "emb_pregunta":
         orden = _rankings_embeddings(indice, [(pregunta, 1.0)])[0][0]
         return [(int(i), 1.0 / (r + 1)) for r, i in enumerate(orden)]
+    if metodo == "hibrido_pregunta":
+        bm25 = (_ranking_bm25(indice, sinonimos.expandir(pregunta)), None, PESO_BM25_HIBRIDO)
+        return _ordenar(_rrf([bm25, *_rankings_embeddings(indice, [(pregunta, 1.0)])], n))
 
     consultas = [(v, 1.0) for v in variantes]
     consultas += [(t, 1.0) for t in titulos or []]
@@ -238,7 +244,8 @@ def recuperar(
     except embeddings.ErrorEmbeddings as e:  # la búsqueda no se cae por la API de embeddings
         log.warning("recuperacion: %s; se busca con BM25", e)
         respaldo = METODO_SIN_EMBEDDINGS if variantes else "bm25_pregunta"
-        ranking = top_k(indice, pregunta, variantes, terminos, respaldo, k, titulos, peso_titulo, clausulas, factor_clausula)
+        consulta = sinonimos.expandir(pregunta) if metodo == "hibrido_pregunta" else pregunta
+        ranking = top_k(indice, consulta, variantes, terminos, respaldo, k, titulos, peso_titulo, clausulas, factor_clausula)
     elegidos: list[tuple[int, float, int]] = [(i, p, r + 1) for r, (i, p) in enumerate(ranking)]
     presentes = {i for i, _, _ in elegidos}
     total = sum(len(indice.trozos[i].texto) for i in presentes)

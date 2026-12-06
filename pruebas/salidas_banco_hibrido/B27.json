@@ -1,0 +1,234 @@
+{
+  "modo": "completo",
+  "pregunta": "Perdí mi pasaporte en Roma, ¿el seguro me paga el trámite del pasaporte nuevo?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Perdiste tu pasaporte durante un viaje, y la póliza dice expresamente que no cubre los costos de reemplazar documentos personales extraviados. Lo único que ofrece es asesoría sobre los procedimientos a seguir, sin hacerse cargo de los trámites.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No, tu póliza no paga el trámite del pasaporte nuevo. Dice que la compañía no se hace cargo de los gastos o costos del reemplazo de documentos personales extraviados o robados. Sí ofrece asesoría sobre los procedimientos que debes seguir, pero no realizar los trámites por ti.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "La póliza no paga los gastos o costos de reemplazar documentos personales perdidos o robados, como el pasaporte.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        404,
+        561
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        52,
+        230
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.22. Localización de equipaje",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.13. Repatriación de restos",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0065",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.29 Asistencia por extravío y/o robo de documentos\nLa COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito. Dicho asesoramiento no comprenderá en ningún caso la realización de aquellos trámites personales que el ASEGURADO debiere realizar con motivo de robo y/o extravío ocurrido. La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0060",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.24 Interrupción de viaje por catástrofe\nEn caso de incendio, explosión, inundación o robo con daños y violencia en el domicilio del ASEGURADO, mientras éste se encuentre de viaje, si no hubiese ninguna persona que pueda hacerse cargo de la situación y si su pasaje original de regreso no le permitiera el cambio gratuito de fecha, La COMPAÑÍA tomará a su cargo la diferencia que correspondiese o el costo de un nuevo pasaje en clase turista desde el lugar en que el ASEGURADO se encuentre hasta su lugar de residencia. Esta Asistencia deberá acreditarse mediante la presentación en las oficinas de la COMPAÑÍA del original de la denuncia policial correspondiente, dentro de las veinticuatro horas (24) siguientes de producido el suceso y/o desde la fecha en que el ASEGURADO llegue a su lugar de residencia habitual."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0058",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.22. Localización de equipaje",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.22 Localización de equipaje\n- Si durante el transcurso de un viaje y durante la vigen cia del contrato, se produjera el extravío del equipaje depositado en la aerolínea, siempre que se trate de una aerolínea regular, LA COMPAÑÍA se compromete a realizar las gestiones necesarias ante la línea aérea, con el fin de localizar el equipaje extraviado. Para acceder a este beneficio, el ASEGURADO deberá comunicarse y seguir las instrucciones del operador para completar el formulario proporcionado por la aerolínea P.I.R.\n(Property Irregularity Report). LA COMPAÑÍA no se comprometerá a la localización efectiva del equipaje, sino únicamente a la realización de las gestiones comerciales ante la aerolínea para obtener la información sobre el destino del equipaje extraviado, y en caso de localizarlo gestionar el retorno al domicilio que el ASEGURADO indique."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0048",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.13. Repatriación de restos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        7
+      ],
+      "texto": "9.13 Repatriación de restos\nEn caso de fallecimiento del ASEGURADO a consecuencia de un accidente o enfermedad, no excluida en este contrato, y durante el transcurso del viaje, la COMPAÑÍA se hará cargo del traslado de sus restos mortales, incluida su repatriación sanitaria o cremación, si así lo dispusiera la legislación vigente del país donde se produjo el deceso, a la ciudad de residencia habitual, siempre que el fallecimiento del ASEGURADO sea notificado dentro de las veinticuatro (24) horas siguientes a su ocurrencia. La COMPAÑÍA determinará a las personas –naturales o jurídicas- a fin que brinden los servicios idóneos y el medio de transporte para el traslado. Los gastos de féretro definitivo, trámites funerarios, traslados en el país de residencia e inhumación no estarán a cargo de La COMPAÑÍA.\nLa COMPAÑÍA quedará eximida de cubrir el presente beneficio en caso que el fallecimiento del ASEGURADO se origine por suicidio o por enfermedades preexistentes o crónicas."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0055",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        7,
+        8
+      ],
+      "texto": "9.19 Gastos por demora de equipaje por más de setenta\ny dos (72) horas (a nombre del ASEGURADO en vuelo de línea aérea regular) Si el equipaje del ASEGURADO no fuera localizado dentro de las setenta y dos (72) horas contadas a partir del momento de recibir el reclamo realizado por el ASEGURADO ante la aerolínea comercial, LA COMPAÑÍA reconocerá al ASEGURADO los gastos en que incurra por demora en la entrega de equipaje en el vuelo de una aerolínea comercial, contra la presentación de los documentos originales de compra, hasta el monto establecido en el Plan de Beneficio. Los gastos a reconocer se limitarán a aquellos correspondientes a la compra por parte del ASEGURADO de elementos de primera necesidad como aseo y vestido previamente autorizados, para lo cual el ASEGURADO deberá comunicarse al momento de su arribo o dentro de las seis (06) horas siguientes a la llegada de su vuelo con LA COMPAÑÍA, debiendo tramitar inmediatamente el Property Irregularity Report (P.I.R.) que le suministra la Aerolínea.\nLA COMPAÑÍA no reconocerá reclamaciones presentadas en días posteriores a la fecha de ocurrencia del evento."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "hibrido_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "La póliza no paga los gastos o costos de reemplazar documentos personales perdidos o robados, como el pasaporte.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Perdiste tu pasaporte durante un viaje, y la póliza dice expresamente que no cubre los costos de reemplazar documentos personales extraviados. Lo único que ofrece es asesoría sobre los procedimientos a seguir, sin hacerse cargo de los trámites.",
+    "cubre": "no",
+    "respuesta": "No, tu póliza no paga el trámite del pasaporte nuevo. Dice que la compañía no se hace cargo de los gastos o costos del reemplazo de documentos personales extraviados o robados. Sí ofrece asesoría sobre los procedimientos que debes seguir, pero no realizar los trámites por ti."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7194,
+        "tokens_salida": 555,
+        "tokens_razonamiento": 0,
+        "segundos": 2.84,
+        "costo_usd": 0.000997
+      }
+    ],
+    "tokens": 7749,
+    "costo_usd": 0.000997,
+    "segundos": 2.84
+  },
+  "prueba": {
+    "id": "B27",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Art. 9°, 9.29 Asistencia por extravío y/o robo de documentos: solo asesoría; la compañía no se hace cargo de los gastos de reemplazo de documentos personales."
+  }
+}

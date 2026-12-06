@@ -1,0 +1,344 @@
+{
+  "modo": "completo",
+  "pregunta": "Se me subió la presión en Roma y fui a que me la controlen, ¿me cubren esa consulta?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Fuiste a que te controlaran la presión, y la póliza excluye expresamente los controles de tensión arterial y la hipertensión arterial, así que esa consulta no está cubierta. Además, si fue un chequeo de rutina, también queda excluido; no se sabe si tenías un diagnóstico previo, lo que no ha sido informado.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza excluye expresamente los controles de tensión arterial y la hipertensión arterial, así que esa consulta no está cubierta. También quedan excluidos los chequeos de rutina o preventivos. Revisa las exclusiones de tu póliza para ver si alguna más aplica a tu caso.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Los controles de tensión arterial y la hipertensión arterial están excluidos.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Los chequeos o exámenes de rutina o preventivos, aunque no estén relacionados con una enfermedad diagnosticada, no están cubiertos.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la visita de control no fue previa y expresamente autorizada por el Departamento Médico de la aseguradora, podría no estar cubierta como visita médica de control.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 6 de 8)",
+      "pagina": 14,
+      "paginas": [
+        14
+      ],
+      "texto_literal": "Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0043",
+      "posicion": [
+        2,
+        162
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 6 de 8)",
+      "pagina": 15,
+      "paginas": [
+        15
+      ],
+      "texto_literal": "Chequeos o exámenes de rutina y/o preventivos Los chequeos o exámenes médicos de rutina, incluso aquellos que no sean relacionados con una enfermedad diagnosticada y comprobada, así como aquellos que no sean consecuencia directa de una enfermedad o accidente objeto del servicio.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0043",
+      "posicion": [
+        859,
+        1138
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 6 de 8)",
+      "pagina": 14,
+      "paginas": [
+        14
+      ],
+      "texto_literal": "Visitas médicas no autorizadas Las visitas médicas de control, chequeos y tratamientos prolongados, que no sean previa y expresamente autorizadas por el Departamento Médico la aseguradora.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0043",
+      "posicion": [
+        165,
+        353
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "PARTE B. COBERTURAS",
+      "articulo": "2. COBERTURAS BÁSICAS",
+      "pagina": 10,
+      "paginas": [
+        10
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0027",
+      "posicion": [
+        215,
+        239
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        214,
+        235
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE C. EXCLUSIONES › 1. EXCLUSIONES GENERALES",
+    "PARTE B. COBERTURAS › 2. COBERTURAS BÁSICAS",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+    "PARTE A. TÉRMINOS Y DEFINICIONES › Texto completo de la sección",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 6. Canales de orientación sobre el procedimiento de solicitud de cobertura del"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0043",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        6,
+        8
+      ],
+      "paginas": [
+        14,
+        15
+      ],
+      "texto": "• Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia.\n• Visitas médicas no autorizadas Las visitas médicas de control, chequeos y tratamientos prolongados, que no sean previa y expresamente autorizadas por el Departamento Médico la aseguradora.\n• Prótesis y similares Gastos de prótesis odontológicas, audífonos, anteojos, lentes de contacto y prótesis funcionales de competición; como así también los gastos ocasionados por rotura, desgaste o mantenimiento de prótesis, órtesis, síntesis o ayudas mecánicas que resulten necesarios por el paso del tiempo o por algún motivo no accidental.\n• Tratamientos Los tratamientos odontológicos, oftalmológicos u otorrinolaringológicos, salvo la atención de urgencia descrita en estas Condiciones Generales.\n• Chequeos o exámenes de rutina y/o preventivos Los chequeos o exámenes médicos de rutina, incluso aquellos que no sean relacionados con una enfermedad diagnosticada y comprobada, así como aquellos que no sean consecuencia directa de una enfermedad o accidente objeto del servicio. Exámenes médicos escolares o universitarios. Aplicación de vacunas."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0027",
+      "seccion": "PARTE B. COBERTURAS",
+      "articulo": "2. COBERTURAS BÁSICAS",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        10
+      ],
+      "texto": "2. COBERTURAS BÁSICAS\nEl seguro cubre los daños personales y materiales que pueda sufrir el ASEGURADO con ocasión del viaje en el lugar declarado, hasta el límite de la suma asegurada contratada especificada en las Condiciones Particulares.\nLas coberturas básicas son las siguientes:"
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0009",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        2,
+        3
+      ],
+      "texto": "1. Coberturas Básicas\nLas coberturas básicas del seguro son las siguientes:\n• Muerte Accidental.\n• Pérdida de equipaje.\nLa cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro.\nCoberturas y/o beneficios adicionales (según se contrate)\n• Gastos y asistencias médicos por accidente y/o enfermedad no preexistente\n• Dolencias preexistentes y dolencias crónicas\n• Gastos odontológicos de urgencia\n• Medicamentos por atención ambulatoria y hospitalización\n• Acompañamiento de menores y/o mayores\n• Traslado de un familiar\n• Estancia de un familiar\n• Alojamiento de la persona que acompañará al asegurado en caso de hospitalización cuando viaja solo\n• Demora en la entrega del equipaje\n• Cancelación de viaje\n• Reembolso de gastos por vuelo demorado o cancelado\n• Cubrir diferencia de tarifa por viaje de regreso retrasado o anticipado\n• Reemplazo del ejecutivo\n• Robo de computador portátil\n• Robo en cajero automático\n• Protección de compras\n• Asistencia por responsabilidad en un accidente\n• Anticipo de fondos para fianzas\n• Repatriación o traslados funerarios\n• Servicios de asistencia en viajes\n• Viajes en el extranjero El detalle de las coberturas se encuentra señalado en el acápite 2 de la parte B de las Condiciones Generales de la Póliza."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0021",
+      "seccion": "PARTE A. TÉRMINOS Y DEFINICIONES",
+      "articulo": "Texto completo de la sección",
+      "parte": [
+        1,
+        5
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "PARTE A. TÉRMINOS Y DEFINICIONES\nA todos los fines interpretativos, se deja expresa constancia que en las presentes \"Instrucciones de utilización de los servicios PACIFICO SEGUROS\" y en las \"Condiciones Generales de los servicios PACIFICO SEGUROS\" se entiende por:\n• Accidente: Suceso imprevisto, súbito, violento y externo que altera el transcurso normal o previsto de las cosas, especialmente el que causa daños a una persona o cosa.\n• Central Operativa: La oficina que coordina la prestación de los servicios requeridos por el Titular con motivo de su asistencia\n• Circunstancias Excepcionales: Todas aquellas situaciones extraordinarias, de presentación infrecuente, indicadas en las presentes Condiciones Generales.\n• Congénito: Presente o existente desde el nacimiento.\n• Crónico: Todo proceso patológico continuo y persistente en el tiempo, mayor de 30 días de duración.\n• Departamento Médico: Grupo de profesionales de la salud que, prestando servicios de supervisión, control y/o coordinación para PACIFICO SEGUROS, intervienen y deciden en todos aquellos asuntos y/o prestaciones brindadas o a brindarse en virtud de las presentes Condiciones Generales y que están directa o indirectamente relacionados con temas médicos."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0019",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 6. Canales de orientación sobre el procedimiento de solicitud de cobertura del",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        6,
+        7
+      ],
+      "texto": "6. Canales de orientación sobre el procedimiento de solicitud de cobertura del\nseguro:\nEn caso de tener dudas sobre el procedimiento de solicitud de cobertura del presente seguro usted podrá realizar cualquier consulta directamente a PACÍFICO SEGUROS al teléfono (01) 513 5000 o a través de la aplicación Mi Espacio Pacífico.\nSEGURO DE VIAJES PACIFICO"
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0038",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        1,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "1. EXCLUSIONES GENERALES\n• Enfermedades crónicas y/o preexistentes:\nQuedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes.\nCuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional. PACIFICO SEGUROS no tomará a su cargo exámenes o internaciones tendientes a evaluar la condición médica de las enfermedades preexistentes y/o para descartar su relación con la afección que motiva la asistencia.\nSe deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "hibrido_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Chequeos o exámenes de rutina y/o preventivos Los chequeos o exámenes médicos de rutina, incluso aquellos que no sean relacionados con una enfermedad diagnosticada y comprobada, así como aquellos que no sean consecuencia directa de una enfermedad o accidente objeto del servicio."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "Visitas médicas no autorizadas Las visitas médicas de control, chequeos y tratamientos prolongados, que no sean previa y expresamente autorizadas por el Departamento Médico la aseguradora."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Los controles de tensión arterial y la hipertensión arterial están excluidos.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Los chequeos o exámenes de rutina o preventivos, aunque no estén relacionados con una enfermedad diagnosticada, no están cubiertos.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la visita de control no fue previa y expresamente autorizada por el Departamento Médico de la aseguradora, podría no estar cubierta como visita médica de control.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Fuiste a que te controlaran la presión, y la póliza excluye expresamente los controles de tensión arterial y la hipertensión arterial, así que esa consulta no está cubierta. Además, si fue un chequeo de rutina, también queda excluido; no se sabe si tenías un diagnóstico previo, lo que no ha sido informado.",
+    "cubre": "no",
+    "respuesta": "Tu póliza excluye expresamente los controles de tensión arterial y la hipertensión arterial, así que esa consulta no está cubierta. También quedan excluidos los chequeos de rutina o preventivos. Revisa las exclusiones de tu póliza para ver si alguna más aplica a tu caso."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7689,
+        "tokens_salida": 816,
+        "tokens_razonamiento": 0,
+        "segundos": 5.51,
+        "costo_usd": 0.001177
+      }
+    ],
+    "tokens": 8505,
+    "costo_usd": 0.001177,
+    "segundos": 5.51
+  },
+  "prueba": {
+    "id": "B21",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Parte C, Exclusiones generales, Tensión arterial: excluye los controles de tensión arterial y la hipertensión y sus consecuencias (salvo el ADD ON de preexistencia)."
+  }
+}

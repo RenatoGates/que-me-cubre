@@ -1,0 +1,379 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi mamá falleció en Lima cuando yo estaba de viaje en Cancún y tuve que regresar antes, ¿me devuelven las noches de hotel que ya había pagado y no usé?",
+  "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu mamá es un miembro de tu familia y su muerte aparece como una de las razones por las que la póliza reembolsa gastos pagados por adelantado cuando el asegurado debe regresar antes. La póliza cubre solo lo no reembolsable y descuenta el crédito del pasaje de regreso no usado. Además, el beneficio exige que la muerte sea por accidente o enfermedad repentina, y tu mensaje no dice la causa.",
+  "limite": {
+    "descripcion": "Solo se reembolsa lo no reembolsable pagado por adelantado, menos el crédito del pasaje de regreso no utilizado.",
+    "cita": 1
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza puede reembolsar lo pagado por adelantado al hotel que no usaste, pero solo la parte que no es reembolsable, y se descuenta el crédito del pasaje de regreso que no utilizaste. Para pedirlo necesitas presentar el Certificado de Defunción de tu mamá y una carta explicativa. El beneficio aplica si la muerte fue por accidente o enfermedad repentina, algo que la póliza exige.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "Se reembolsa solo lo pagado por adelantado al hotel o al transporte que no se devuelve y no es reembolsable, descontando el valor del crédito del pasaje de regreso que no usaste.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Aplica si la muerte de un miembro de tu familia es por accidente o enfermedad repentina.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Debes presentar el Certificado de Defunción de tu mamá.",
+      "citas": [
+        3
+      ]
+    },
+    {
+      "descripcion": "Debes presentar una carta explicativa con las razones de la interrupción y el resultado que obtuviste con la empresa con la que contrataste el viaje sobre la devolución de los valores pagados o adeudados.",
+      "citas": [
+        4
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la muerte de tu mamá no fue por accidente ni por enfermedad repentina, este beneficio no aplicaría. El texto no dice qué pasó con la causa de la muerte en tu caso.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 3 de 7)",
+      "pagina": 31,
+      "paginas": [
+        31
+      ],
+      "texto_literal": "Se reembolsará o coordinará el pago de los gastos por servicios no devueltos y no reembolsables pagados anticipadamente al hotel y/o el pasaje de TRANSPORTE PÚBLICO AUTORIZADO, menos el valor del crédito aplicado por el pasaje de regreso no utilizado, en caso que el ASEGURADO quede imposibilitado de concluir el viaje debido a alguna de las siguientes circunstancias:",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0114",
+      "posicion": [
+        66,
+        434
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 3 de 7)",
+      "pagina": 31,
+      "paginas": [
+        31
+      ],
+      "texto_literal": "Muerte o internación hospitalaria por más de cinco (5) días por accidente o Enfermedad Repentina de un MIEMBRO DE SU FAMILIA.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0114",
+      "posicion": [
+        699,
+        824
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 6 de 7)",
+      "pagina": 31,
+      "paginas": [
+        31
+      ],
+      "texto_literal": "En caso de fallecimiento del ASEGURADO o MIEMBRO DE SU FAMILIA; se deberá presentar el Certificado de Defunción correspondiente.",
+      "pasaje": "P2",
+      "trozo_id": "chubb_viajes_jetsmart:0117",
+      "posicion": [
+        467,
+        595
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 6 de 7)",
+      "pagina": 31,
+      "paginas": [
+        31
+      ],
+      "texto_literal": "Cualquier solicitud de cobertura de este beneficio debe ir acompañada de una carta explicativa con las razones de la interrupción y el resultado que obtuvo junto a la empresa con la cual el ASEGURADO celebró el contrato de viaje, en la devolución de los valores pagados o adeudados",
+      "pasaje": "P2",
+      "trozo_id": "chubb_viajes_jetsmart:0117",
+      "posicion": [
+        1,
+        282
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 1 de 7)",
+      "pagina": 30,
+      "paginas": [
+        30
+      ],
+      "pasaje": "P5",
+      "trozo_id": "chubb_viajes_jetsmart:0112",
+      "posicion": [
+        197,
+        221
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias (parte 1 de 7)",
+      "pagina": 30,
+      "paginas": [
+        30
+      ],
+      "pasaje": "P5",
+      "trozo_id": "chubb_viajes_jetsmart:0112",
+      "posicion": [
+        226,
+        247
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores › Artículo 3° Asistencias",
+    "Resumen Informativo › INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Riesgos Cubiertos"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "chubb_viajes_jetsmart:0114",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias",
+      "parte": [
+        3,
+        7
+      ],
+      "paginas": [
+        31
+      ],
+      "texto": "- Interrupción del viaje y regreso anticipado – cobertura amplia: Se reembolsará o coordinará el pago de los gastos por servicios no devueltos y no reembolsables pagados anticipadamente al hotel y/o el pasaje de TRANSPORTE PÚBLICO AUTORIZADO, menos el valor del crédito aplicado por el pasaje de regreso no utilizado, en caso que el ASEGURADO quede imposibilitado de concluir el viaje debido a alguna de las siguientes circunstancias:\n• Muerte o enfermedad grave del ASEGURADO, que tenga carácter de urgencia y que motive la internación o inhiba la de ambulación, generando un estado de postración en el ASEGURADO y por lo tanto imposibilite la iniciación y/o prosecución del viaje del ASEGURADO.\n• Muerte o internación hospitalaria por más de cinco (5) días por accidente o Enfermedad Repentina de un MIEMBRO DE SU FAMILIA.\n• Cuando el ASEGURADO recibiese notificación fehaciente para comparecer ante la justicia, debiendo haber recibido dicha notificación con posterioridad al inicio del Viaje.\n• Cuando el ASEGURADO haya sido declarado en cuarentena por autoridad sanitaria competente con posterioridad al inicio del viaje.\n• Por incendio o robo en la residencia habitual del ASEGURADO, ocurrido mientras el ASEGURADO se encuentre en el viaje."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "chubb_viajes_jetsmart:0117",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias",
+      "parte": [
+        6,
+        7
+      ],
+      "paginas": [
+        31,
+        32
+      ],
+      "texto": "•Cualquier solicitud de cobertura de este beneficio debe ir acompañada de una carta explicativa con las razones de la interrupción y el resultado que obtuvo junto a la empresa con la cual el ASEGURADO celebró el contrato de viaje, en la devolución de los valores pagados o adeudadosEl ASEGURADO deberá presentar los documentos médicos que acrediten la identidad del ASEGURADO, o MIEMBRO DE SU FAMILIA, en donde se demuestre la veracidad de la enfermedad o accidente. En caso de fallecimiento del ASEGURADO o MIEMBRO DE SU FAMILIA; se deberá presentar el Certificado de Defunción correspondiente.\n•¿Denuncia policial del robo del lugar de residencia o domicilio y/o reporte de bomberos en caso de incendio, si fuera el caso.\n- Retorno de menores: El otorgamiento de un pasaje aéreo, clase económica, de ida y vuelta para que una persona adulta, designada por la familia del ASEGURADO, pueda acompañar al (a los) menor (es) de regreso al domicilio, desde que haya sido previamente solicitado a la CENTRAL DE ASISTENCIA y autorizado por LA COMPAÑÍA.\nCondiciones:\n•Esta asistencia se aplica solamente cuando el ASEGURADO esté acompañado de menor(es) hasta dieciséis (16) años de edad y debido a ACCIDENTE, enfermedad grave, o fallecimiento del ASEGURADO, dicho(s) menor(es) se quede(n) sin compañía de una persona adulta.\nExclusiones:"
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "chubb_viajes_jetsmart:0008",
+      "seccion": "Resumen Informativo",
+      "articulo": "INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Riesgos Cubiertos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        2
+      ],
+      "texto": "INFORMACIÓN DE LA PÓLIZA DE SEGURO 1.Riesgos Cubiertos\nAccidentes Personales Muerte Accidental:\nDesmembramiento Accidental Reembolso médico y ortodoncista por accidente o enfermedad Gastos médicos por accidente y/o enfermedad durante el viaje Gastos odontológicos de Emergencia durante el viaje Gastos Farmacéuticos durante el viaje Reembolso de gastos de hotel y gastos de acompañante Recuperación en hotel durante el viaje Acompañante en caso de hospitalización prolongada durante el viaje Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje Repatriación Traslado de Restos Mortales (Repatriación funeraria) Repatriación en Vida – Traslado Médico por Emergencia Cancelaciones, interrupción, regreso anticipado del menor Cancelación de viaje Interrupción de viaje y regreso anticipado Retorno de menores Pérdida de equipaje y reembolso por retraso Pérdida de equipaje Reembolso de Gastos por Demora de Equipaje"
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "chubb_viajes_jetsmart:0116",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias",
+      "parte": [
+        5,
+        7
+      ],
+      "paginas": [
+        31
+      ],
+      "texto": "•Para efectos de este beneficio las ENFERMEDADES DE CARÁCTER SÚBITO deberán manifestarse o ser contraídas a partir de la fecha de inicio del viaje. En los casos que exista una CONDICIÓN DE PRE-EXISTENCIA el beneficio de Interrupción del Viaje y Regreso Anticipado se otorgará sólo en los casos en que el MÉDICO certifique un deterioro severo, repentino e imprevisto, donde la continuación del viaje, coloque en peligro grave la vida del ASEGURADO, su COMPAÑERO DE VIAJE, MIEMBRO DE SU FAMILIA o MIEMBRO DE LA FAMILIA de su COMPAÑERO DE VIAJE.\n•El ASEGURADO debe entregar a la COMPAÑÍA los originales extendidos a nombre del ASEGURADO de los recibos, boletas y facturas cuando corresponda, copia de los contratos de viaje, pasajes, vouchers de hotelería u otros documentos que acrediten el gasto incurrido y su cancelación o interrupción; como asimismo, en su caso, los que acrediten el pago o el reembolso de una parte de ellos, por las instituciones o entidades referidos en el número anterior."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "chubb_viajes_jetsmart:0112",
+      "seccion": "Cláusula Adicional: Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "articulo": "Artículo 3° Asistencias",
+      "parte": [
+        1,
+        7
+      ],
+      "paginas": [
+        30
+      ],
+      "texto": "Artículo 3° Asistencias\n- Recuperación en hotel durante el viaje: El pago o reembolso de las estadías diarias del hotel al ASEGURADO, limitado al valor por día y al número de días indicados en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, en caso de que el equipo MÉDICO del establecimiento donde se encuentre el ASEGURADO y el MÉDICO determinen la necesidad de prorrogar el periodo de estadía del ASEGURADO por convalecencia, después que fue dado de alta del HOSPITAL, debido a ACCIDENTE o ENFERMEDAD. Estos gastos deberán ser previamente autorizados por LA COMPAÑÍA.\nLA COMPAÑÍA no será responsable del pago o reembolso de los gastos que sean responsabilidad de terceros o que estén ya incluidos en el costo del viaje.\nEsta cobertura comienza a regir siempre que el ASEGURADO haya estado hospitalizado al menos el número de días indicados en las Condiciones Particulares y/o Certificado de Seguro, según corresponda."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "hibrido_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Se reembolsará o coordinará el pago de los gastos por servicios no devueltos y no reembolsables pagados anticipadamente al hotel y/o el pasaje de TRANSPORTE PÚBLICO AUTORIZADO, menos el valor del crédito aplicado por el pasaje de regreso no utilizado, en caso que el ASEGURADO quede imposibilitado de concluir el viaje debido a alguna de las siguientes circunstancias:"
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Muerte o internación hospitalaria por más de cinco (5) días por accidente o Enfermedad Repentina de un MIEMBRO DE SU FAMILIA."
+      },
+      {
+        "n": 3,
+        "pasaje": "P2",
+        "texto_literal": "En caso de fallecimiento del ASEGURADO o MIEMBRO DE SU FAMILIA; se deberá presentar el Certificado de Defunción correspondiente."
+      },
+      {
+        "n": 4,
+        "pasaje": "P2",
+        "texto_literal": "Cualquier solicitud de cobertura de este beneficio debe ir acompañada de una carta explicativa con las razones de la interrupción y el resultado que obtuvo junto a la empresa con la cual el ASEGURADO celebró el contrato de viaje, en la devolución de los valores pagados o adeudados"
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "Se reembolsa solo lo pagado por adelantado al hotel o al transporte que no se devuelve y no es reembolsable, descontando el valor del crédito del pasaje de regreso que no usaste.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Aplica si la muerte de un miembro de tu familia es por accidente o enfermedad repentina.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Debes presentar el Certificado de Defunción de tu mamá.",
+        "citas": [
+          3
+        ]
+      },
+      {
+        "descripcion": "Debes presentar una carta explicativa con las razones de la interrupción y el resultado que obtuviste con la empresa con la que contrataste el viaje sobre la devolución de los valores pagados o adeudados.",
+        "citas": [
+          4
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la muerte de tu mamá no fue por accidente ni por enfermedad repentina, este beneficio no aplicaría. El texto no dice qué pasó con la causa de la muerte en tu caso.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "Solo se reembolsa lo no reembolsable pagado por adelantado, menos el crédito del pasaje de regreso no utilizado.",
+      "cita": 1
+    },
+    "razonamiento": "Tu mamá es un miembro de tu familia y su muerte aparece como una de las razones por las que la póliza reembolsa gastos pagados por adelantado cuando el asegurado debe regresar antes. La póliza cubre solo lo no reembolsable y descuenta el crédito del pasaje de regreso no usado. Además, el beneficio exige que la muerte sea por accidente o enfermedad repentina, y tu mensaje no dice la causa.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza puede reembolsar lo pagado por adelantado al hotel que no usaste, pero solo la parte que no es reembolsable, y se descuenta el crédito del pasaje de regreso que no utilizaste. Para pedirlo necesitas presentar el Certificado de Defunción de tu mamá y una carta explicativa. El beneficio aplica si la muerte fue por accidente o enfermedad repentina, algo que la póliza exige."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8452,
+        "tokens_salida": 3722,
+        "tokens_razonamiento": 0,
+        "segundos": 15.5,
+        "costo_usd": 0.002706
+      }
+    ],
+    "tokens": 12174,
+    "costo_usd": 0.002706,
+    "segundos": 15.5
+  },
+  "prueba": {
+    "id": "B02",
+    "poliza": "chubb_viajes_jetsmart",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Asistencia de Viajes Adicionales, Art. 3°, Interrupción del viaje y regreso anticipado: reembolsa hotel no reembolsable por muerte de un miembro de la familia, acreditada con certificados; pago sujeto al límite de las Condiciones Particulares."
+  }
+}

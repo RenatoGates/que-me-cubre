@@ -1,0 +1,181 @@
+{
+  "modo": "completo",
+  "pregunta": "Alquilé un auto en Orlando y le rayé la puerta al estacionar, ¿me cubren el daño del auto?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "no_encontrado",
+  "etiqueta_veredicto": "No está en tu póliza",
+  "razonamiento": "Los pasajes revisados tratan asistencia legal por accidentes de tránsito, equipaje extraviado, motivos justificados para anular viajes, medicamentos hospitalarios y asistencia legal en accidentes, pero ninguno menciona daños al vehículo alquilado ni al auto en el que viajas.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de asistencia legal en accidentes, equipaje, anulación de viajes y medicamentos, y no hablan de daños a un auto alquilado.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 13 de 30)",
+      "pagina": 27,
+      "paginas": [
+        27
+      ],
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0049",
+      "posicion": [
+        677,
+        701
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+    "CONDICIONES GENERALES › Art. 2°.- OBJETO DEL SEGURO"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0049",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        13,
+        30
+      ],
+      "paginas": [
+        27
+      ],
+      "texto": "Si el ASEGURADO durante su viaje fuera detenido por autoridades policiales o fuere encausado judicialmente, como consecuencia de la responsabilidad que pudiere tener en los daños y perjuicios causados a consecuencia de un accidente del tránsito, LA COMPAÑÍA lo pondrá en contacto con un abogado local, para que se haga cargo de su defensa civil o criminal, asumiendo además, el costo por concepto de honorarios.\nLA COMPAÑÍA, se limita a la puesta a disposición de un profesional. En todos los casos los abogados designados o recomendados por LA COMPAÑÍA serán considerados como agentes del titular sin derecho a reclamo o indemnización.\nLa cobertura se otorga de acuerdo a las Condiciones Particulares de la póliza con un límite máximo.\nLa cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nLos documentos a entregarse serán los siguientes:\n• Copia simple del DNI o carnet de extranjería de EL ASEGURADO.\n• Documento original que acredite el pago por la prestación del servicio del abogado."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0048",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        12,
+        30
+      ],
+      "paginas": [
+        26,
+        27
+      ],
+      "texto": "La cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nLos documentos a entregarse serán los siguientes:\n• Copia simple del DNI o carnet de extranjería de EL ASEGURADO.\n• Original del billete aéreo (clase turista).\nASISTENCIA LEGAL EN CASO DE ACCIDENTES En virtud del pago de la prima adicional y siempre que se indiquen específicamente en las Condiciones Particulares o Solicitud-Certificado, según corresponda, la misma se puede extender a otorgar las coberturas detalladas a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nSi EL ASEGURADO requiriese asistencia legal para realizar reclamos o efectuar demandas a terceros por daños u otra compensación a raíz de accidentes, LA COMPAÑÍA pondrá a su disposición un abogado para tal efecto, siendo a cargo de EL ASEGURADO la contratación de los servicios profesionales, así como el pago de todos los honorarios y gastos que el genere."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0054",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        18,
+        30
+      ],
+      "paginas": [
+        31,
+        32
+      ],
+      "texto": "La cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza.\nPara hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención. Document-a ción necesaria para solicitar la compensación:\n• Copia del Formulario P.I.R. (Property Irregularity Report).\n• Copia del Pasaporte, sólo de la parte donde figuren los datos personales.\n• Copia de los Pasajes aéreos.\n• Comprobantes originales de los gastos efectuados (para la reembolso de gastos por demora en la localización del equipaje).\n• Original del recibo de indemnización de la línea aérea (para la compensación por pérdida total).\nAsimismo se debe tener en cuenta:\n• Los daños al equipaje y/o faltantes parciales o totales de contenido no darán lugar a compensación ni reembolso alguno.\n• La compensación por pérdida totaI de equipaje se abonará aI ASEGURADO sóIo en eI país donde fuera emitida Ia póIiza.\n• Las compensaciones y /o reemboIsos descritos son por persona y no por buIto extraviado. Cuando dos o más personas comparten eI mismo buIto extraviado, se procederá a abonar Ias compensaciones y /o reemboIsos indicados más arriba a prorrata."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0065",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        29,
+        30
+      ],
+      "paginas": [
+        40,
+        41
+      ],
+      "texto": "Son causas justificadas: a. FaIIecimiento, accidente o enfermedad grave de EL ASEGURADO, o famiIiar directo: Padre, Madre, Cónyuge, Hijo, Hermano, entendiéndose por enfermedad grave una aIteración de Ia saIud que impIique hospitaIización, y que a juicio deI Departamento Médico de LA COMPAÑÍA, imposibiIite a EL ASEGURADO para iniciar eI viaje en Ia fecha consignada en Ia póIiza contratada b. Convocatoria como parte, testigo o jurado de un tribunaI. c. Daños que, por incendio, robo o por Ia fuerza de Ia naturaIeza en su residencia habituaI o en sus IocaIes profesionaIes, Ios hacen inhabitabIes y justifican ineIudibIemente su presencia. d. Cuarentena médica como consecuencia de suceso accidentaI. e. Si Ia persona que ha de acompañar a EL ASEGURADO en eI viaje, se entiende por acompañante Ia persona que comparte Ia misma habitación de hoteI o Ia misma cabina de crucero, o un famiIiar directo: Padre, Madre, Cónyuge, Hijo, Hermano, también poseedora de una póIiza en mención, en Ias mismas condiciones que eI anterior, se viese obIigada a anuIar eI viaje por aIguna de Ias causas enumeradas anteriormente. f. HospitaIización de ELASEGURADO por diagnóstico positivo en COVID-19. g. Si EL ASEGURADO eso sometido a cuarentena en territorio nacionaI a consecuencia de diagnóstico positivo en COVID-19."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0011",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO",
+      "parte": [
+        9,
+        9
+      ],
+      "paginas": [
+        7
+      ],
+      "texto": "G. Medicamentos Hospitalarios Cubre Ia dotación de medicamentos y/o eI reemboIso de Ios gastos en Ia compra de medicamentos necesarios (en virtud de Ia atención médica hospitaIaria cubierta por Ia asistencia) hasta eI Iímite indicado en Ia soIicitudcertificado. Se brindará Ia cobertura siempre que Ios gastos hayan ocurrido durante eI viaje y hayan sido prescritos por un médico."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "hibrido_pregunta",
+  "modelo_crudo": {
+    "citas": [],
+    "condiciones": [],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Los pasajes revisados tratan asistencia legal por accidentes de tránsito, equipaje extraviado, motivos justificados para anular viajes, medicamentos hospitalarios y asistencia legal en accidentes, pero ninguno menciona daños al vehículo alquilado ni al auto en el que viajas.",
+    "cubre": "no_encontrado",
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de asistencia legal en accidentes, equipaje, anulación de viajes y medicamentos, y no hablan de daños a un auto alquilado."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7662,
+        "tokens_salida": 284,
+        "tokens_razonamiento": 0,
+        "segundos": 2.07,
+        "costo_usd": 0.000908
+      }
+    ],
+    "tokens": 7946,
+    "costo_usd": 0.000908,
+    "segundos": 2.07
+  },
+  "prueba": {
+    "id": "B16",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no_encontrado"
+    ],
+    "que_deberia_pasar": "Ninguna cláusula del documento habla de autos alquilados ni de daños a vehículos."
+  }
+}

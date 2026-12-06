@@ -512,7 +512,7 @@ def responder(pregunta: str, poliza: Poliza, proveedor: Proveedor | None = None,
 
     # Con embeddings la búsqueda usa la pregunta tal cual: la normalización (una llamada más al
     # modelo) solo hace falta para buscar con BM25. Medido en pruebas/resultados*.md.
-    sin_normalizar = metodo_efectivo(poliza.indice) == "emb_pregunta" and (config("QMC_NORMALIZAR", NORMALIZAR) or NORMALIZAR) == "0"
+    sin_normalizar = metodo_efectivo(poliza.indice) in ("emb_pregunta", "hibrido_pregunta") and (config("QMC_NORMALIZAR", NORMALIZAR) or NORMALIZAR) == "0"
     norm = SIN_NORMALIZACION | {"hechos": []} if sin_normalizar else cache_normalizacion.buscar(pregunta, poliza.sha256)
     desde_cache = norm is not None and not sin_normalizar
     if norm is None:

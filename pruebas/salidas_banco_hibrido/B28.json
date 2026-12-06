@@ -1,0 +1,239 @@
+{
+  "modo": "completo",
+  "pregunta": "Me robaron el celular en la calle en Buenos Aires, ¿me cubre?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "no_encontrado",
+  "etiqueta_veredicto": "No está en tu póliza",
+  "razonamiento": "Lo que dice la póliza sobre robos se refiere a documentos personales, boletos aéreos y tarjetas de crédito, y no menciona el robo de un celular. Los pasajes revisados no tratan el robo de un teléfono, así que no puedo confirmar si está cubierto.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan del robo o extravío de documentos, boletos aéreos y tarjetas de crédito, y no mencionan el robo de un celular. Aunque la póliza no lo cubre expresamente, tampoco aparece en los pasajes una exclusión para ese caso.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        52,
+        230
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        404,
+        561
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "1. COBERTURAS (parte 1 de 3)",
+      "pagina": 18,
+      "paginas": [
+        18
+      ],
+      "pasaje": "P4",
+      "trozo_id": "rimac_viajes:0122",
+      "posicion": [
+        200,
+        224
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+    "Cláusula Adicional de Asistencia Domiciliaria › 1. COBERTURAS",
+    "Cláusula Adicional de Asistencia Domiciliaria › 3. EXCLUSIONES"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0065",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.29 Asistencia por extravío y/o robo de documentos\nLa COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito. Dicho asesoramiento no comprenderá en ningún caso la realización de aquellos trámites personales que el ASEGURADO debiere realizar con motivo de robo y/o extravío ocurrido. La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0060",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.24 Interrupción de viaje por catástrofe\nEn caso de incendio, explosión, inundación o robo con daños y violencia en el domicilio del ASEGURADO, mientras éste se encuentre de viaje, si no hubiese ninguna persona que pueda hacerse cargo de la situación y si su pasaje original de regreso no le permitiera el cambio gratuito de fecha, La COMPAÑÍA tomará a su cargo la diferencia que correspondiese o el costo de un nuevo pasaje en clase turista desde el lugar en que el ASEGURADO se encuentre hasta su lugar de residencia. Esta Asistencia deberá acreditarse mediante la presentación en las oficinas de la COMPAÑÍA del original de la denuncia policial correspondiente, dentro de las veinticuatro horas (24) siguientes de producido el suceso y/o desde la fecha en que el ASEGURADO llegue a su lugar de residencia habitual."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0124",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "1. COBERTURAS",
+      "parte": [
+        3,
+        3
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "Esta cobertura de emergencia será ejecutada directamente por un técnico electricista calificado designado por la COMPAÑÍA, y comprende la movilidad y honorarios por mano de obra del técnico, así como los materiales que se requieran.\n1.4. Vidriería Si como consecuencia de un hecho fortuito ocurrido durante la vigencia de la Póliza se produce la rotura de vidrios de las puertas o ventanas o mamparas que forman parte integran te del inmueble que constituye el Lugar del Seguro y que estén ubicadas hacia la calle, y si la rotura de esas puertas o ventanas o mamparas ponen en riesgo la seguridad del inmueble o de cualquier persona, entonces la COMPAÑÍA suministrará la cobertura de vidriería de emergencia con la finalidad de restablecer las condiciones de seguridad existentes al momento de ocurrir el mencionado hecho fortuito.\nEsta cobertura de emergencia será ejecutada directamente por un técnico vidriero calificado designado por la COMPAÑÍA, y comprende la movilidad y honorarios por mano de obra del técnico, así como los materiales."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0122",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "1. COBERTURAS",
+      "parte": [
+        1,
+        3
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "1. COBERTURAS\nSujeto a lo estipulado por todos los términos y condiciones que forman parte de la Póliza, durante toda su vigencia ésta se extiende a cubrir, hasta por los límites especificados en las Condiciones Particulares, los siguientes conceptos:\n1.1. Cerrajería Si como consecuencia de un hecho fortuito ocurrido durante la vigencia de la Póliza, la cerradura de algunas de las puertas del inmueble que constituye Lugar del Seguro queda inoperativa, incluso por pérdida de la llave, la COMPAÑÍA suministrará la cobertura de cerrajería de emergencia con la finalidad de restablecer el acceso y el cierre correcto de la cerradura de la puerta afectada.\nEsta cobertura de emergencia será ejecutada directamente por un técnico calificado designado por la COMPAÑÍA, y comprende la movilidad y honorarios por mano de obra del técnico, así como los materiales que se requieran."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0126",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "3. EXCLUSIONES",
+      "parte": [
+        1,
+        2
+      ],
+      "paginas": [
+        18,
+        19
+      ],
+      "texto": "3. EXCLUSIONES\n3.1. Adicionalmente, esta cláusula no cubre:\n3.1.1. Los servicios o gastos contratados o incurridos directamente por el ASEGURADO, sin haber sido previamente autorizados por la COMPAÑÍA.\nEsta exclusión está dispensada, en caso el ASEGURADO demuestre fehacientemente que, por situación de fuerza mayor, no era posible comunicarse con la COMPAÑÍA.\n3.1.2. Los requerimientos efectuados por hechos o situaciones o circunstancias causadas por:\n3.1.2.1. Lluvia y/o inundación y/o nieve y/o granizo.\n3.1.2.2. Huracán o ciclón o vientos o ventarrones o tempestad o tormenta.\n3.1.2.3. Huaico, deslave, aluvión, deslizamiento, alud, avalancha, derrumbe, hundimiento, subsidencia, o movimiento de tierra.\n3.1.2.4. Terremoto-Maremoto.\n3.1.2.5. Riesgos Políticos Sociales.\n3.2. Excepto exclusivamente por las cerraduras de la puerta principal de acceso al Predio, la cobertura de Cerrajería descrita en el numeral 1.1 de esta cláusula, no cubre la reposición o reemplazo de cerraduras internas. acondicionado y/o radiadores y/o equipos para deshumedecer.\n3.3.1.4. Sistemas hidroneumáticos, bombas hidráulicas.\n3.3.1.5. Lavadoras, secadoras, refrigeradoras, y cualquier aparato electrodoméstico conectado a las tuberías de agua.\n3.3.1.6. Cualquier elemento ajeno a las redes de agua o desagüe del inmueble que figura como Lugar del Seguro.\n3.3.2. Arreglo de defectos en canales y bajantes."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "hibrido_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Lo que dice la póliza sobre robos se refiere a documentos personales, boletos aéreos y tarjetas de crédito, y no menciona el robo de un celular. Los pasajes revisados no tratan el robo de un teléfono, así que no puedo confirmar si está cubierto.",
+    "cubre": "no_encontrado",
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan del robo o extravío de documentos, boletos aéreos y tarjetas de crédito, y no mencionan el robo de un celular. Aunque la póliza no lo cubre expresamente, tampoco aparece en los pasajes una exclusión para ese caso."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7314,
+        "tokens_salida": 506,
+        "tokens_razonamiento": 0,
+        "segundos": 2.67,
+        "costo_usd": 0.000984
+      }
+    ],
+    "tokens": 7820,
+    "costo_usd": 0.000984,
+    "segundos": 2.67
+  },
+  "prueba": {
+    "id": "B28",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no_encontrado"
+    ],
+    "que_deberia_pasar": "Ninguna cláusula cubre el robo de objetos personales en la calle: solo hay asesoría por robo de documentos (9.29) y regreso por robo en el domicilio (9.24)."
+  }
+}
