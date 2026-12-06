@@ -76,7 +76,7 @@ class Estado extends ChangeNotifier {
   bool get conCuenta => cuenta != null;
   bool get premium => cuenta?['plan'] == 'pagado';
   bool get cuentasDisponibles => config['cuentas_disponibles'] == true;
-  String get politica => '${config['politica_privacidad'] ?? 'https://renatogates.github.io/que-me-cubre/privacidad.html'}';
+  String get politica => '${config['politica_privacidad'] ?? 'https://renatogates.github.io/que-me-cubre/privacidad/'}';
   List<Map<String, dynamic>> get guardadas => List<Map<String, dynamic>>.from(cuenta?['polizas'] ?? const []);
 
   Future<void> iniciar() async {

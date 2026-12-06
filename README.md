@@ -16,7 +16,7 @@ Datos con Python. Enunciado: [d2cml-ai/Data-Science-Python#204](https://github.c
 > servidor de quien administra la app, que por lo tanto podría leer ese contenido. Salen hacia
 > terceros el texto de la póliza (a Voyage AI, que calcula los vectores) y tu pregunta con los
 > fragmentos encontrados (a Anthropic, que redacta la respuesta y borra lo recibido dentro de
-> los 30 días). El detalle está en la [política de privacidad](https://renatogates.github.io/que-me-cubre/privacidad.html)
+> los 30 días). El detalle está en la [política de privacidad](https://renatogates.github.io/que-me-cubre/privacidad/)
 > (generada de [`docs/privacidad.md`](docs/privacidad.md)).
 >
 > **Regla de las citas.** Toda cita se verifica contra el texto de la página extraído del PDF con dos extractores independientes al momento de subirlo, o se descarta.
@@ -163,7 +163,7 @@ En [Google Cloud Console](https://console.cloud.google.com/), gratis y sin domin
 
 1. Crea un proyecto.
 2. *Google Auth Platform > Branding*: nombre de la app «¿Qué Cubre?», tu correo de soporte y,
-   como enlace de la política de privacidad, https://renatogates.github.io/que-me-cubre/privacidad.html
+   como enlace de la política de privacidad, https://renatogates.github.io/que-me-cubre/privacidad/
    (la página que GitHub Pages publica desde `docs/`; se genera de [`docs/privacidad.md`](docs/privacidad.md)
    con `python pruebas/generar_privacidad.py`).
 3. *Audience*: tipo **External**. Mientras esté en «Testing» solo entran los correos que
@@ -237,7 +237,7 @@ En la rama `fase-4-correcciones`.
 | Historial | Pestaña propia: las respuestas de la sesión y las de cada póliza guardada, completas y con sus citas, sin costo | [`movil/lib/pantalla_historial.dart`](movil/lib/pantalla_historial.dart) |
 | Inicio | Sin «prueba con un ejemplo» (las pólizas de muestra dicen «Usa un condicionado público»); el ejemplo «me robaron las maletas en el aeropuerto, ¿me cubre?» se ve en el campo sin tocarlo; el campo se vacía al enviar; al volver del PDF no se abre el teclado; «Mientras más detalles des, mejor te puedo responder.» junto a «Tu pregunta»; el descargo, al final y en letra grande | [`movil/lib/pantalla_poliza.dart`](movil/lib/pantalla_poliza.dart) |
 | Tableta | En vertical (800×1280) y horizontal (1280×800): sin desbordes, la columna de texto no pasa de 760 puntos | [`movil/test/diseno_test.dart`](movil/test/diseno_test.dart) |
-| Política de privacidad | Página de GitHub Pages con el diseño de la app, generada del .md | [`pruebas/generar_privacidad.py`](pruebas/generar_privacidad.py), [`docs/privacidad.html`](docs/privacidad.html) |
+| Política de privacidad | Página de GitHub Pages en `/privacidad/` (la vieja `/privacidad.html` redirige), generada del .md: índice con saltos, 10 secciones numeradas, fecha de actualización arriba, responsable y correo al final, paleta clara y ancho de lectura; se revisó en 1280×800 y en celular (375 px, sin desborde) | [`pruebas/generar_privacidad.py`](pruebas/generar_privacidad.py), [`docs/privacidad/index.html`](docs/privacidad/index.html) |
 
 Capturas en la tableta (Galaxy Tab S7 FE, vertical) con la paleta clara, contra un backend local con
 respuestas grabadas: [inicio](docs/capturas/correcciones/tableta_inicio.jpg),

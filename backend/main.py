@@ -50,7 +50,7 @@ from backend import acceso_google, almacen, cache_respuestas, cuentas, guardado,
 from backend.limites import LIMA, Limites, clave_dispositivo, clave_ip  # noqa: E402
 
 VERSION = "1.4.0"
-POLITICA = config("QMC_POLITICA_URL") or "https://renatogates.github.io/que-me-cubre/privacidad.html"
+POLITICA = config("QMC_POLITICA_URL") or "https://renatogates.github.io/que-me-cubre/privacidad/"
 MAX_ARCHIVOS = 6
 MAX_BYTES = 20 * 1024 * 1024  # por archivo
 MultiPartParser.spool_max_size = MAX_BYTES + 1

@@ -109,7 +109,7 @@ def main() -> int:
     t = textos(at)
     pie = [m.value for m in at.markdown if 'class="qmc-pie"' in m.value]
     caso("privacidad en un pie de página, con enlace a la política completa",
-         len(pie) == 1 and "se procesa en memoria y no se guarda" in pie[0] and "privacidad.html" in pie[0]
+         len(pie) == 1 and "se procesa en memoria y no se guarda" in pie[0] and "privacidad/" in pie[0]
          and "Política de privacidad</a>" in pie[0], str(pie)[:300])
     caso("pie: lo que se envía al proveedor y que es informativo",
          "servicios de inteligencia artificial" in pie[0])
