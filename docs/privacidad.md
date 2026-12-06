@@ -1,14 +1,27 @@
 # Política de privacidad de ¿Qué Cubre?
 
-Versión del 20 de noviembre de 2026. Describe lo que la app hace hoy. Si algo cambia, cambia
-este documento antes.
+Última actualización: 06/12/2026
 
-## En una frase
+> Sin cuenta, la app no guarda nada tuyo. Con cuenta, guarda el texto de tu póliza y tus
+> últimas consultas, cifrados, y quien administra la app podría leerlos. Nunca se guarda el
+> archivo PDF.
 
-Sin cuenta, la app no guarda nada tuyo. Con cuenta, guarda el texto de tu póliza y tus
-últimas consultas, cifrados, y quien administra la app podría leerlos.
+## 1. Quiénes somos y cómo contactarnos
 
-## Si usas la app sin cuenta
+¿Qué Cubre? es una app para entender tu póliza de seguro: preguntas en tus palabras y te
+responde con la cláusula exacta de tu documento y su página. Funciona como app de Android y
+como página web. La desarrolla y administra Renato Gates, que es el responsable de tus datos.
+
+Para cualquier pregunta o solicitud sobre tus datos, escribe a
+[renatogates2124@gmail.com](mailto:renatogates2124@gmail.com). También puedes abrir un tema en
+el repositorio del proyecto: <https://github.com/RenatoGates/que-me-cubre/issues> (es público:
+no escribas ahí datos personales).
+
+Es una herramienta informativa. La decisión final sobre una cobertura la toma tu aseguradora.
+
+## 2. Qué datos recogemos y cuáles no
+
+### Si usas la app sin cuenta
 
 - El PDF que subes se procesa en la memoria del servidor. No se escribe en disco ni en
   registros, y se borra de la memoria tras 60 minutos sin uso, cuando lo pides o cuando el
@@ -20,7 +33,7 @@ Sin cuenta, la app no guarda nada tuyo. Con cuenta, guarda el texto de tu póliz
   identificador de tu dispositivo y otro de tu dirección IP, no los valores originales. El de
   la IP cambia cada día.
 
-## Si creas una cuenta
+### Si creas una cuenta
 
 Se guarda, hasta que lo borres:
 
@@ -46,24 +59,78 @@ para abrirlo en la página de cada cita. Comprueba que sea el mismo documento qu
 copia nunca se sube; se borra al borrar esa póliza, al salir de tu cuenta, al borrarla o al
 desinstalar la app.
 
+### Datos sensibles
+
 El texto de una póliza puede traer tu nombre, tu documento de identidad y datos de tu salud,
 y tus preguntas también pueden contarlos. Son datos sensibles según la Ley N.° 29733, Ley de
 Protección de Datos Personales del Perú. Por eso el registro te pide aceptarlo de forma
 expresa, con una casilla que no viene marcada.
 
-### Dónde está y cómo se protege
+### Lo que no recogemos
 
-- Está en una base de datos Postgres del proveedor Neon.
-- Viaja cifrado entre tu dispositivo, el servidor de la app y la base (TLS).
-- El contenido de tus pólizas y de tus consultas se cifra con AES-256 antes de guardarse.
+- La app no tiene publicidad ni mide cómo la usas: no registra pantallas, toques ni eventos.
+  Lo único que se registra son los errores técnicos y las métricas del servicio descritos en la
+  sección 4, sin contenido.
+- Tu ubicación no pasa por el servidor de la app ni se guarda (ver OpenStreetMap en la
+  sección 4).
+- Tus datos de pago: los maneja Google Play.
 
-**La llave de ese cifrado está en el servidor de quien administra la app. Por lo tanto, quien
-administra la app podría leer el contenido de tus pólizas y de tus consultas.** El cifrado
-protege tus datos si alguien accede a la base sin la llave; no los protege de quien tiene la
-llave. No lee ese contenido como parte del funcionamiento de la app, pero técnicamente puede.
+## 3. Para qué los usamos
 
-### Cuánto tiempo
+- **Responder tus preguntas:** buscar en tu póliza los fragmentos que tratan tu situación y
+  redactar la respuesta con sus citas.
+- **Guardar tus pólizas y tu historial**, si tienes cuenta, para que no tengas que subir el
+  PDF cada vez y puedas volver a tus respuestas.
+- **Contar cuántas consultas haces**, para aplicar los límites del plan gratuito y evitar
+  abusos.
+- **Procesar tus compras** y saber qué funciones tienes desbloqueadas.
+- **Encontrar y corregir fallas** de la app, y medir cuánto tarda y cuánto cuesta cada
+  respuesta.
 
+No usamos tus datos para publicidad ni los vendemos.
+
+## 4. Con quién los compartimos
+
+Cada proveedor recibe solo lo necesario para su parte del servicio, con o sin cuenta.
+
+- **Anthropic** (redacta las respuestas): recibe tu pregunta y los fragmentos de la póliza
+  encontrados para redactar la respuesta. Si sigues una conversación, recibe también hasta 3
+  preguntas anteriores de esa conversación con su veredicto y su explicación breve. Según su
+  política, borra lo enviado por su API dentro de los 30 días.
+- **Voyage AI** (búsqueda en tu póliza): al subir una póliza recibe su texto para calcular los
+  vectores de búsqueda, y al preguntar recibe tu pregunta (y, si sigues una conversación, tus
+  preguntas anteriores de esa conversación, para buscar en la póliza con todo lo que contaste).
+- **Google:** si entras con Google, Google sabe que entraste a esta app. Si compras funciones
+  premium, Google Play procesa el pago. Si en la app de Android preguntas hablando, el audio lo
+  transcribe el reconocedor de voz de tu propio Android (normalmente el de Google), según la
+  configuración de tu teléfono; la app recibe solo el texto, que ves y puedes corregir antes de
+  enviarlo.
+- **Firebase Crashlytics, de Google** (errores técnicos de la app de Android): si la app falla,
+  recibe el tipo de error y en qué parte del código ocurrió, con datos del dispositivo (modelo,
+  versión de Android, memoria libre), un identificador de instalación que genera Crashlytics y
+  el inicio y fin de cada sesión de uso, para calcular cuántas sesiones terminan sin fallas.
+  Nunca el texto de tu póliza, tus preguntas, las respuestas ni tu correo: la app no le envía
+  registros, eventos ni datos propios. El proyecto de Firebase tiene Google Analytics
+  activado, pero la app no incluye su componente, así que no le envía datos de uso. Si eso
+  cambia, cambia este documento antes.
+- **Neon** (base de datos): guarda los datos de las cuentas descritos en la sección 2, en una
+  base Postgres. El contenido de tus pólizas y consultas llega ya cifrado.
+- **Render** (servidor de la app): ejecuta el servidor por el que pasan tu PDF, tus preguntas y
+  las respuestas. Los procesa en memoria; no los escribe en disco ni en sus registros.
+- **Streamlit Community Cloud** (página web): si usas la versión web, ejecuta esa página, por
+  la que pasan tu PDF, tus preguntas y las respuestas camino al servidor de la app.
+- **Langfuse** (métricas del servicio): cuánto tarda y cuánto cuesta cada respuesta, qué
+  función se usó y si hubo un error. Nunca el texto de tu póliza, tu pregunta ni la respuesta.
+- **OpenStreetMap** (mapa): si usas el mapa, recibe los pedidos de las imágenes del mapa de la
+  zona que miras. En la web, si concedes tu ubicación, recibe también las coordenadas de la
+  consulta de centros cercanos. En la app de Android, tu ubicación se usa solo en el teléfono
+  para ordenar los centros por distancia.
+
+## 5. Cuánto tiempo los guardamos
+
+- Sin cuenta: el PDF, hasta 60 minutos sin uso en la memoria del servidor; el historial de la
+  app de Android, hasta que la cierras; los códigos para contar consultas, los del día hasta
+  el día siguiente y los del mes hasta que empieza el mes siguiente.
 - En el plan gratuito, la póliza guardada se borra sola a los 14 días de guardarla, con todas
   sus consultas. La app muestra la fecha junto a la póliza. Desde ese día tienes que volver a
   subir el PDF.
@@ -72,7 +139,33 @@ llave. No lee ese contenido como parte del funcionamiento de la app, pero técni
 - La base puede conservar copias de respaldo del proveedor por un tiempo limitado después de
   un borrado.
 
-### Cómo lo borras
+## 6. Cómo están protegidos y quién tiene la llave
+
+- Viajan cifrados entre tu dispositivo, el servidor de la app y la base (TLS).
+- El contenido de tus pólizas y de tus consultas se cifra con AES-256 antes de guardarse.
+- Tu contraseña se guarda transformada (hash scrypt) y no se puede leer.
+
+**La llave de ese cifrado está en el servidor de quien administra la app. Por lo tanto, quien
+administra la app podría leer el contenido de tus pólizas y de tus consultas.** El cifrado
+protege tus datos si alguien accede a la base sin la llave; no los protege de quien tiene la
+llave. No lee ese contenido como parte del funcionamiento de la app, pero técnicamente puede.
+
+## 7. Tus derechos
+
+La Ley N.° 29733 te da derecho a:
+
+- **Acceso:** saber qué datos tuyos se guardan. Los ves en "Mi cuenta".
+- **Rectificación:** corregir los que estén mal.
+- **Cancelación:** pedir que se borren. Lo puedes hacer tú mismo (sección 8).
+- **Oposición:** oponerte a que se usen para algo concreto.
+
+Para ejercerlos, escribe a [renatogates2124@gmail.com](mailto:renatogates2124@gmail.com) desde
+el correo de tu cuenta. Si no te responden como corresponde, puedes reclamar ante la Autoridad
+Nacional de Protección de Datos Personales del Ministerio de Justicia y Derechos Humanos.
+
+## 8. Cómo borrar tu cuenta y todos tus datos
+
+Desde "Mi cuenta", en la app o en la web:
 
 - Una consulta: botón "Borrar" junto a ella.
 - Una póliza guardada, con todo su historial: botón "Borrar esta póliza".
@@ -80,45 +173,23 @@ llave. No lee ese contenido como parte del funcionamiento de la app, pero técni
   los registros de compra y los contadores, y con ellos las consultas pagadas que te queden.
   Es inmediato y no se puede deshacer.
 
-## Lo que sale hacia terceros, con o sin cuenta
+Si ya no puedes entrar a tu cuenta, escribe al correo de la sección 1 y la borramos.
 
-- **Voyage AI:** al subir una póliza recibe su texto para calcular los vectores de búsqueda,
-  y al preguntar recibe tu pregunta (y, si sigues una conversación, tus preguntas anteriores
-  de esa conversación, para buscar en la póliza con todo lo que contaste).
-- **Google:** si entras con Google, Google sabe que entraste a esta app. Si compras funciones
-  premium, Google Play procesa el pago.
-- **Dictado por voz (app de Android):** si preguntas hablando, el audio lo transcribe el
-  reconocedor de voz de tu propio Android (normalmente el de Google), según la configuración de
-  tu teléfono. La app recibe solo el texto, que ves y puedes corregir antes de enviarlo.
-- **Errores técnicos (Firebase Crashlytics, de Google, app de Android):** si la app falla, se
-  envía el tipo de error y en qué parte del código ocurrió, con datos del dispositivo (modelo,
-  versión de Android, memoria libre), un identificador de instalación que genera Crashlytics y
-  el inicio y fin de cada sesión de uso, para calcular cuántas sesiones terminan sin fallas.
-  Nunca el texto de tu póliza, tus preguntas, las respuestas ni tu correo: la app no le envía
-  registros, eventos ni datos propios.
-- **Google Analytics (Firebase):** el proyecto de Firebase de la app lo tiene activado, pero
-  la app no incluye su componente, así que no le envía datos de uso: ni pantallas, ni toques,
-  ni eventos. Si eso cambia, cambia este documento antes.
-- **Métricas del servicio (Langfuse):** cuánto tarda y cuánto cuesta cada respuesta, qué
-  función se usó y si hubo un error. Nunca el texto de tu póliza, tu pregunta ni la respuesta.
-- **Anthropic:** recibe tu pregunta y los fragmentos de la póliza encontrados para redactar
-  la respuesta. Si sigues una conversación, recibe también hasta 3 preguntas anteriores de esa
-  conversación con su veredicto y su explicación breve. Según su política, borra lo enviado por su API dentro de los 30 días.
-- **OpenStreetMap:** si usas el mapa, recibe los pedidos de las imágenes del mapa de la zona
-  que miras. En la web, si concedes tu ubicación, recibe también las coordenadas de la consulta
-  de centros cercanos. En la app de Android, tu ubicación se usa solo en el teléfono para
-  ordenar los centros por distancia. Tu ubicación no pasa por el servidor de la app ni se guarda.
+## 9. Menores de edad
 
-La app no tiene publicidad ni mide cómo la usas: lo único que se registra son los errores
-técnicos y las métricas del servicio descritos arriba, sin contenido.
+¿Qué Cubre? no está pensada para menores de 18 años y no pide la edad. Si eres madre, padre o
+tutor y sabes que un menor creó una cuenta, escribe al correo de la sección 1 y la borramos
+con todos sus datos.
 
-## Tus derechos
+## 10. Cambios a esta política
 
-Puedes acceder a lo guardado desde "Mi cuenta", y borrarlo ahí mismo. Para cualquier otra
-solicitud sobre tus datos (acceso, rectificación, cancelación u oposición), escribe a quien
-administra la app por el repositorio del proyecto:
-<https://github.com/RenatoGates/que-me-cubre/issues>.
+Esta política describe lo que la app hace hoy. Si algo cambia, cambia este documento antes, y
+la fecha de "Última actualización" lo indica. Cada versión anterior queda en el historial del
+repositorio:
+<https://github.com/RenatoGates/que-me-cubre/commits/main/docs/privacidad.md>.
 
-## Lo que esta app no es
+---
 
-Es una herramienta informativa. La decisión final sobre una cobertura la toma tu aseguradora.
+**Responsable:** Renato Gates
+
+**Contacto:** [renatogates2124@gmail.com](mailto:renatogates2124@gmail.com)

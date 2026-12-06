@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de ¿Qué Cubre?</title>
+<meta name="description" content="Qué datos guarda ¿Qué Cubre?, para qué, con quién los comparte, cuánto tiempo y cómo borrarlos.">
+<link rel="canonical" href="https://renatogates.github.io/que-me-cubre/privacidad/">
+<link rel="icon" href="../icono.png">
+<meta name="theme-color" content="#FBF7F2">
+<style>
+:root { --fondo:#FBF7F2; --tarjeta:#FFFFFF; --borde:#E8DFD4; --texto:#2E2620; --secundario:#6E6257;
+        --enlace:#2D6BE5; --cita:#F3EDE4; --ancho:44rem; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--fondo); color: var(--texto);
+       font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--enlace); text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--enlace); outline-offset: 2px; border-radius: 4px; }
+.junto { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.saltar { position: absolute; left: -999px; top: .5rem; background: var(--tarjeta); padding: .5rem 1rem; z-index: 10; }
+.saltar:focus { left: .5rem; }
+
+.barra { position: sticky; top: 0; z-index: 5; background: rgba(251,247,242,.94); backdrop-filter: blur(8px);
+         border-bottom: 1px solid var(--borde); }
+.barra .contenido { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 1.25rem; }
+.marca { display: flex; align-items: center; gap: .65rem; color: var(--texto); text-decoration: none; font-weight: 800; font-size: 1.15rem; }
+.marca img { width: 2.25rem; height: 2.25rem; border-radius: .6rem; }
+.volver { font-weight: 600; white-space: nowrap; text-decoration: none; }
+.volver:hover { text-decoration: underline; }
+
+.contenido { max-width: 72rem; margin: 0 auto; }
+.portada { padding: 2.75rem 1.25rem 1.5rem; }
+.portada .texto { max-width: var(--ancho); }
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.15; margin: 0 0 .75rem; letter-spacing: -.01em; }
+.fecha { display: inline-block; margin: 0 0 1.25rem; padding: .25rem .75rem; border-radius: 999px;
+         background: var(--tarjeta); border: 1px solid var(--borde); color: var(--secundario); font-size: .95rem; font-weight: 600; }
+.resumen { margin: 0; padding: 1rem 1.25rem; background: var(--cita); border-left: 4px solid var(--enlace);
+           border-radius: 0 .75rem .75rem 0; font-size: 1.1rem; }
+
+.cuerpo { display: grid; gap: 2rem; padding: 0 1.25rem 3rem; }
+@media (min-width: 64rem) { .cuerpo { grid-template-columns: 16rem minmax(0, var(--ancho)); gap: 3rem; } }
+.indice { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.1rem 1.25rem; align-self: start; }
+@media (min-width: 64rem) { .indice { position: sticky; top: 5.5rem; max-height: calc(100vh - 7rem); overflow: auto; } }
+.indice h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--secundario); margin: 0 0 .6rem; }
+.indice ol { list-style: none; margin: 0; padding: 0; }
+.indice li { margin: 0; }
+.indice a { display: flex; gap: .55rem; padding: .4rem .5rem; margin: 0 -.5rem; border-radius: .5rem;
+            color: var(--texto); text-decoration: none; line-height: 1.35; font-size: .98rem; }
+.indice a:hover { background: var(--cita); text-decoration: underline; }  /* azul sobre beige no llega a 4,5:1 */
+.indice .n { color: var(--enlace); font-weight: 700; min-width: 1.4rem; }
+
+article { min-width: 0; }
+section { padding: 0 0 1.75rem; margin: 0 0 1.75rem; border-bottom: 1px solid var(--borde); }
+section:last-of-type { border-bottom: 0; }
+section h2 { display: flex; align-items: baseline; gap: .7rem; font-size: 1.45rem; line-height: 1.25; margin: 0 0 1rem; }
+section h2 .n { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: .6rem;
+                background: var(--enlace); color: #FFFFFF; font-size: 1.05rem; transform: translateY(-.1rem); }
+h3 { font-size: 1.12rem; margin: 1.5rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+li { margin: 0 0 .55rem; }
+li::marker { color: var(--enlace); }
+strong { font-weight: 700; }
+.arriba { display: inline-block; margin-top: .25rem; font-size: .92rem; font-weight: 600; text-decoration: none; }
+.arriba:hover { text-decoration: underline; }
+
+.responsable { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.25rem 1.5rem; }
+.responsable p { margin: 0 0 .35rem; }
+.responsable p:last-child { margin: 0; }
+footer { border-top: 1px solid var(--borde); color: var(--secundario); font-size: .95rem; }
+footer .contenido { padding: 1.25rem; }
+
+.tarjetas { list-style: none; padding: 0; display: grid; gap: 1rem; max-width: var(--ancho); }
+.tarjetas a { display: block; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.1rem 1.25rem;
+              text-decoration: none; color: var(--texto); }
+.tarjetas a:hover { border-color: var(--enlace); }
+.tarjetas strong { display: block; color: var(--enlace); font-size: 1.1rem; }
+
+@media (max-width: 40rem) {
+  body { font-size: 1rem; }
+  .portada { padding-top: 1.75rem; }
+  section h2 { font-size: 1.25rem; }
+  .volver .largo { display: none; }
+}
+@media print {
+  .barra, .indice, .arriba, .saltar { display: none; }
+  body { background: #FFFFFF; }
+  .cuerpo { display: block; }
+}
+</style>
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="barra"><div class="contenido">
+<a class="marca" href="../"><img src="../icono.png" alt="" width="36" height="36">¿Qué Cubre?</a>
+<a class="volver" href="../">← <span class="largo">Volver al </span>inicio</a>
+</div></header>
+<main id="principal">
+<div class="contenido portada"><div class="texto">
+<h1>Política de privacidad de <span class="junto">¿Qué Cubre?</span></h1>
+<p class="fecha">Última actualización: <time datetime="2026-12-06">06/12/2026</time></p>
+<p class="resumen">Sin cuenta, la app no guarda nada tuyo. Con cuenta, guarda el texto de tu póliza y tus últimas consultas, cifrados, y quien administra la app podría leerlos. Nunca se guarda el archivo PDF.</p>
+</div></div>
+<div class="contenido cuerpo">
+<nav class="indice" id="indice" aria-labelledby="t-indice">
+<h2 id="t-indice">Contenido</h2>
+<ol>
+<li><a href="#quienes-somos-y-como-contactarnos"><span class="n">1.</span><span>Quiénes somos y cómo contactarnos</span></a></li>
+<li><a href="#que-datos-recogemos-y-cuales-no"><span class="n">2.</span><span>Qué datos recogemos y cuáles no</span></a></li>
+<li><a href="#para-que-los-usamos"><span class="n">3.</span><span>Para qué los usamos</span></a></li>
+<li><a href="#con-quien-los-compartimos"><span class="n">4.</span><span>Con quién los compartimos</span></a></li>
+<li><a href="#cuanto-tiempo-los-guardamos"><span class="n">5.</span><span>Cuánto tiempo los guardamos</span></a></li>
+<li><a href="#como-estan-protegidos-y-quien-tiene-la-llave"><span class="n">6.</span><span>Cómo están protegidos y quién tiene la llave</span></a></li>
+<li><a href="#tus-derechos"><span class="n">7.</span><span>Tus derechos</span></a></li>
+<li><a href="#como-borrar-tu-cuenta-y-todos-tus-datos"><span class="n">8.</span><span>Cómo borrar tu cuenta y todos tus datos</span></a></li>
+<li><a href="#menores-de-edad"><span class="n">9.</span><span>Menores de edad</span></a></li>
+<li><a href="#cambios-a-esta-politica"><span class="n">10.</span><span>Cambios a esta política</span></a></li>
+</ol>
+</nav>
+<article>
+<section id="quienes-somos-y-como-contactarnos" aria-labelledby="t-quienes-somos-y-como-contactarnos">
+<h2 id="t-quienes-somos-y-como-contactarnos"><span class="n">1<span class="sr">.</span></span> Quiénes somos y cómo contactarnos</h2>
+<p>¿Qué Cubre? es una app para entender tu póliza de seguro: preguntas en tus palabras y te responde con la cláusula exacta de tu documento y su página. Funciona como app de Android y como página web. La desarrolla y administra Renato Gates, que es el responsable de tus datos.</p>
+<p>Para cualquier pregunta o solicitud sobre tus datos, escribe a <a href="mailto:renatogates2124@gmail.com">renatogates2124@gmail.com</a>. También puedes abrir un tema en el repositorio del proyecto: <a href="https://github.com/RenatoGates/que-me-cubre/issues">https://github.com/RenatoGates/que-me-cubre/issues</a> (es público: no escribas ahí datos personales).</p>
+<p>Es una herramienta informativa. La decisión final sobre una cobertura la toma tu aseguradora.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="que-datos-recogemos-y-cuales-no" aria-labelledby="t-que-datos-recogemos-y-cuales-no">
+<h2 id="t-que-datos-recogemos-y-cuales-no"><span class="n">2<span class="sr">.</span></span> Qué datos recogemos y cuáles no</h2>
+<h3>Si usas la app sin cuenta</h3>
+<ul><li>El PDF que subes se procesa en la memoria del servidor. No se escribe en disco ni en registros, y se borra de la memoria tras 60 minutos sin uso, cuando lo pides o cuando el servidor se reinicia.</li><li>No se guarda tu pregunta ni la respuesta en el servidor. En la app de Android, las respuestas de la sesión quedan en la memoria del teléfono para que puedas volver a leerlas en "Historial", y se borran al cerrar la app.</li><li>Para contar cuántas consultas haces (3 al día y 10 al mes) se guarda un código derivado del identificador de tu dispositivo y otro de tu dirección IP, no los valores originales. El de la IP cambia cada día.</li></ul>
+<h3>Si creas una cuenta</h3>
+<p>Se guarda, hasta que lo borres:</p>
+<ul><li>Tu correo.</li><li>Si entras con correo y contraseña: tu contraseña, transformada (hash scrypt), que no se puede leer.</li><li>Si entras con Google: el identificador de tu cuenta de Google. La app pide a Google solo tu correo, tu nombre y tu foto (alcances openid, email y profile); el nombre y la foto no se guardan.</li><li>La fecha en que aceptaste esta política.</li><li>Si ya usaste tu radiografía gratis, de qué póliza fue.</li><li>Si compraste consultas: que la cuenta es de pago, cuántas consultas te quedan, de qué pólizas pediste la radiografía y, de cada compra, la fecha, cuántas consultas sumó y un código derivado de su comprobante. Google Play procesa el pago; la app no ve ni guarda tus datos de pago.</li><li>De cada póliza que elijas guardar: su texto partido en fragmentos, los vectores que permiten buscar en ella y el texto de cada página. <strong>No se guarda el archivo PDF.</strong></li><li>Tus últimas 20 consultas por póliza guardada: la pregunta, la respuesta y sus citas.</li></ul>
+<p>En tu teléfono, no en el servidor: si en una póliza guardada tocas "Ver esta cláusula en tu póliza", la app te pide elegir tu PDF una vez y guarda una copia en su almacenamiento privado, para abrirlo en la página de cada cita. Comprueba que sea el mismo documento que guardaste. Esa copia nunca se sube; se borra al borrar esa póliza, al salir de tu cuenta, al borrarla o al desinstalar la app.</p>
+<h3>Datos sensibles</h3>
+<p>El texto de una póliza puede traer tu nombre, tu documento de identidad y datos de tu salud, y tus preguntas también pueden contarlos. Son datos sensibles según la Ley N.° 29733, Ley de Protección de Datos Personales del Perú. Por eso el registro te pide aceptarlo de forma expresa, con una casilla que no viene marcada.</p>
+<h3>Lo que no recogemos</h3>
+<ul><li>La app no tiene publicidad ni mide cómo la usas: no registra pantallas, toques ni eventos. Lo único que se registra son los errores técnicos y las métricas del servicio descritos en la sección 4, sin contenido.</li><li>Tu ubicación no pasa por el servidor de la app ni se guarda (ver OpenStreetMap en la sección 4).</li><li>Tus datos de pago: los maneja Google Play.</li></ul>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="para-que-los-usamos" aria-labelledby="t-para-que-los-usamos">
+<h2 id="t-para-que-los-usamos"><span class="n">3<span class="sr">.</span></span> Para qué los usamos</h2>
+<ul><li><strong>Responder tus preguntas:</strong> buscar en tu póliza los fragmentos que tratan tu situación y redactar la respuesta con sus citas.</li><li><strong>Guardar tus pólizas y tu historial</strong>, si tienes cuenta, para que no tengas que subir el PDF cada vez y puedas volver a tus respuestas.</li><li><strong>Contar cuántas consultas haces</strong>, para aplicar los límites del plan gratuito y evitar abusos.</li><li><strong>Procesar tus compras</strong> y saber qué funciones tienes desbloqueadas.</li><li><strong>Encontrar y corregir fallas</strong> de la app, y medir cuánto tarda y cuánto cuesta cada respuesta.</li></ul>
+<p>No usamos tus datos para publicidad ni los vendemos.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="con-quien-los-compartimos" aria-labelledby="t-con-quien-los-compartimos">
+<h2 id="t-con-quien-los-compartimos"><span class="n">4<span class="sr">.</span></span> Con quién los compartimos</h2>
+<p>Cada proveedor recibe solo lo necesario para su parte del servicio, con o sin cuenta.</p>
+<ul><li><strong>Anthropic</strong> (redacta las respuestas): recibe tu pregunta y los fragmentos de la póliza encontrados para redactar la respuesta. Si sigues una conversación, recibe también hasta 3 preguntas anteriores de esa conversación con su veredicto y su explicación breve. Según su política, borra lo enviado por su API dentro de los 30 días.</li><li><strong>Voyage AI</strong> (búsqueda en tu póliza): al subir una póliza recibe su texto para calcular los vectores de búsqueda, y al preguntar recibe tu pregunta (y, si sigues una conversación, tus preguntas anteriores de esa conversación, para buscar en la póliza con todo lo que contaste).</li><li><strong>Google:</strong> si entras con Google, Google sabe que entraste a esta app. Si compras funciones premium, Google Play procesa el pago. Si en la app de Android preguntas hablando, el audio lo transcribe el reconocedor de voz de tu propio Android (normalmente el de Google), según la configuración de tu teléfono; la app recibe solo el texto, que ves y puedes corregir antes de enviarlo.</li><li><strong>Firebase Crashlytics, de Google</strong> (errores técnicos de la app de Android): si la app falla, recibe el tipo de error y en qué parte del código ocurrió, con datos del dispositivo (modelo, versión de Android, memoria libre), un identificador de instalación que genera Crashlytics y el inicio y fin de cada sesión de uso, para calcular cuántas sesiones terminan sin fallas. Nunca el texto de tu póliza, tus preguntas, las respuestas ni tu correo: la app no le envía registros, eventos ni datos propios. El proyecto de Firebase tiene Google Analytics activado, pero la app no incluye su componente, así que no le envía datos de uso. Si eso cambia, cambia este documento antes.</li><li><strong>Neon</strong> (base de datos): guarda los datos de las cuentas descritos en la sección 2, en una base Postgres. El contenido de tus pólizas y consultas llega ya cifrado.</li><li><strong>Render</strong> (servidor de la app): ejecuta el servidor por el que pasan tu PDF, tus preguntas y las respuestas. Los procesa en memoria; no los escribe en disco ni en sus registros.</li><li><strong>Streamlit Community Cloud</strong> (página web): si usas la versión web, ejecuta esa página, por la que pasan tu PDF, tus preguntas y las respuestas camino al servidor de la app.</li><li><strong>Langfuse</strong> (métricas del servicio): cuánto tarda y cuánto cuesta cada respuesta, qué función se usó y si hubo un error. Nunca el texto de tu póliza, tu pregunta ni la respuesta.</li><li><strong>OpenStreetMap</strong> (mapa): si usas el mapa, recibe los pedidos de las imágenes del mapa de la zona que miras. En la web, si concedes tu ubicación, recibe también las coordenadas de la consulta de centros cercanos. En la app de Android, tu ubicación se usa solo en el teléfono para ordenar los centros por distancia.</li></ul>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="cuanto-tiempo-los-guardamos" aria-labelledby="t-cuanto-tiempo-los-guardamos">
+<h2 id="t-cuanto-tiempo-los-guardamos"><span class="n">5<span class="sr">.</span></span> Cuánto tiempo los guardamos</h2>
+<ul><li>Sin cuenta: el PDF, hasta 60 minutos sin uso en la memoria del servidor; el historial de la app de Android, hasta que la cierras; los códigos para contar consultas, los del día hasta el día siguiente y los del mes hasta que empieza el mes siguiente.</li><li>En el plan gratuito, la póliza guardada se borra sola a los 14 días de guardarla, con todas sus consultas. La app muestra la fecha junto a la póliza. Desde ese día tienes que volver a subir el PDF.</li><li>En el plan de pago, las pólizas guardadas no se borran solas.</li><li>Una cuenta en la que nadie entra durante 12 meses se borra entera.</li><li>La base puede conservar copias de respaldo del proveedor por un tiempo limitado después de un borrado.</li></ul>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="como-estan-protegidos-y-quien-tiene-la-llave" aria-labelledby="t-como-estan-protegidos-y-quien-tiene-la-llave">
+<h2 id="t-como-estan-protegidos-y-quien-tiene-la-llave"><span class="n">6<span class="sr">.</span></span> Cómo están protegidos y quién tiene la llave</h2>
+<ul><li>Viajan cifrados entre tu dispositivo, el servidor de la app y la base (TLS).</li><li>El contenido de tus pólizas y de tus consultas se cifra con AES-256 antes de guardarse.</li><li>Tu contraseña se guarda transformada (hash scrypt) y no se puede leer.</li></ul>
+<p><strong>La llave de ese cifrado está en el servidor de quien administra la app. Por lo tanto, quien administra la app podría leer el contenido de tus pólizas y de tus consultas.</strong> El cifrado protege tus datos si alguien accede a la base sin la llave; no los protege de quien tiene la llave. No lee ese contenido como parte del funcionamiento de la app, pero técnicamente puede.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="tus-derechos" aria-labelledby="t-tus-derechos">
+<h2 id="t-tus-derechos"><span class="n">7<span class="sr">.</span></span> Tus derechos</h2>
+<p>La Ley N.° 29733 te da derecho a:</p>
+<ul><li><strong>Acceso:</strong> saber qué datos tuyos se guardan. Los ves en "Mi cuenta".</li><li><strong>Rectificación:</strong> corregir los que estén mal.</li><li><strong>Cancelación:</strong> pedir que se borren. Lo puedes hacer tú mismo (sección 8).</li><li><strong>Oposición:</strong> oponerte a que se usen para algo concreto.</li></ul>
+<p>Para ejercerlos, escribe a <a href="mailto:renatogates2124@gmail.com">renatogates2124@gmail.com</a> desde el correo de tu cuenta. Si no te responden como corresponde, puedes reclamar ante la Autoridad Nacional de Protección de Datos Personales del Ministerio de Justicia y Derechos Humanos.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="como-borrar-tu-cuenta-y-todos-tus-datos" aria-labelledby="t-como-borrar-tu-cuenta-y-todos-tus-datos">
+<h2 id="t-como-borrar-tu-cuenta-y-todos-tus-datos"><span class="n">8<span class="sr">.</span></span> Cómo borrar tu cuenta y todos tus datos</h2>
+<p>Desde "Mi cuenta", en la app o en la web:</p>
+<ul><li>Una consulta: botón "Borrar" junto a ella.</li><li>Una póliza guardada, con todo su historial: botón "Borrar esta póliza".</li><li>Todo: "Borrar mi cuenta y todo". Borra la cuenta, las pólizas, el historial, las sesiones, los registros de compra y los contadores, y con ellos las consultas pagadas que te queden. Es inmediato y no se puede deshacer.</li></ul>
+<p>Si ya no puedes entrar a tu cuenta, escribe al correo de la sección 1 y la borramos.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="menores-de-edad" aria-labelledby="t-menores-de-edad">
+<h2 id="t-menores-de-edad"><span class="n">9<span class="sr">.</span></span> Menores de edad</h2>
+<p>¿Qué Cubre? no está pensada para menores de 18 años y no pide la edad. Si eres madre, padre o tutor y sabes que un menor creó una cuenta, escribe al correo de la sección 1 y la borramos con todos sus datos.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<section id="cambios-a-esta-politica" aria-labelledby="t-cambios-a-esta-politica">
+<h2 id="t-cambios-a-esta-politica"><span class="n">10<span class="sr">.</span></span> Cambios a esta política</h2>
+<p>Esta política describe lo que la app hace hoy. Si algo cambia, cambia este documento antes, y la fecha de "Última actualización" lo indica. Cada versión anterior queda en el historial del repositorio: <a href="https://github.com/RenatoGates/que-me-cubre/commits/main/docs/privacidad.md">https://github.com/RenatoGates/que-me-cubre/commits/main/docs/privacidad.md</a>.</p>
+<a class="arriba" href="#indice">↑ Volver al índice</a>
+</section>
+<div class="responsable">
+<p><strong>Responsable:</strong> Renato Gates</p>
+<p><strong>Contacto:</strong> <a href="mailto:renatogates2124@gmail.com">renatogates2124@gmail.com</a></p>
+</div>
+</article>
+</div>
+</main>
+<footer><div class="contenido">¿Qué Cubre? · Esta página se genera desde <a href="https://github.com/RenatoGates/que-me-cubre/blob/main/docs/privacidad.md">docs/privacidad.md</a>.</div></footer>
+</body>
+</html>

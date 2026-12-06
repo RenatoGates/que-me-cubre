@@ -5,42 +5,111 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¿Qué Cubre?</title>
 <meta name="description" content="¿Qué Cubre?: entiende tu póliza de seguro con la cláusula exacta.">
-<link rel="icon" href="icono.png">
+<link rel="canonical" href="https://renatogates.github.io/que-me-cubre/">
+<link rel="icon" href="./icono.png">
+<meta name="theme-color" content="#FBF7F2">
 <style>
-:root { --fondo:#FBF7F2; --tarjeta:#FFFFFF; --borde:#E8DFD4; --texto:#2E2620; --secundario:#7A6E62;
-        --primario:#2D6BE5; --cita:#F3EDE4; }
+:root { --fondo:#FBF7F2; --tarjeta:#FFFFFF; --borde:#E8DFD4; --texto:#2E2620; --secundario:#6E6257;
+        --enlace:#2D6BE5; --cita:#F3EDE4; --ancho:44rem; }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body { margin: 0; background: var(--fondo); color: var(--texto);
-       font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-header { background: var(--primario); color: #FFFFFF; padding: 28px 16px; }
-header .ancho { display: flex; gap: 16px; align-items: center; }
-header img { width: 64px; height: 64px; border-radius: 16px; background: #FFFFFF; flex: none; }
-header h1 { margin: 0; font-size: 1.7rem; line-height: 1.2; }
-header p { margin: 4px 0 0; font-weight: 600; }
-.ancho { max-width: 760px; margin: 0 auto; }
-main { padding: 24px 16px 48px; }
-article { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 20px; padding: 8px 28px 24px; }
-h2 { font-size: 1.3rem; margin: 28px 0 8px; }
-h3 { font-size: 1.1rem; margin: 22px 0 6px; }
-p, li { margin: 0 0 10px; }
-ul { padding-left: 1.3rem; margin: 0 0 12px; }
-a { color: var(--primario); font-weight: 600; text-underline-offset: 2px; overflow-wrap: anywhere; }
+       font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--enlace); text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--enlace); outline-offset: 2px; border-radius: 4px; }
+.junto { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.saltar { position: absolute; left: -999px; top: .5rem; background: var(--tarjeta); padding: .5rem 1rem; z-index: 10; }
+.saltar:focus { left: .5rem; }
+
+.barra { position: sticky; top: 0; z-index: 5; background: rgba(251,247,242,.94); backdrop-filter: blur(8px);
+         border-bottom: 1px solid var(--borde); }
+.barra .contenido { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 1.25rem; }
+.marca { display: flex; align-items: center; gap: .65rem; color: var(--texto); text-decoration: none; font-weight: 800; font-size: 1.15rem; }
+.marca img { width: 2.25rem; height: 2.25rem; border-radius: .6rem; }
+.volver { font-weight: 600; white-space: nowrap; text-decoration: none; }
+.volver:hover { text-decoration: underline; }
+
+.contenido { max-width: 72rem; margin: 0 auto; }
+.portada { padding: 2.75rem 1.25rem 1.5rem; }
+.portada .texto { max-width: var(--ancho); }
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.15; margin: 0 0 .75rem; letter-spacing: -.01em; }
+.fecha { display: inline-block; margin: 0 0 1.25rem; padding: .25rem .75rem; border-radius: 999px;
+         background: var(--tarjeta); border: 1px solid var(--borde); color: var(--secundario); font-size: .95rem; font-weight: 600; }
+.resumen { margin: 0; padding: 1rem 1.25rem; background: var(--cita); border-left: 4px solid var(--enlace);
+           border-radius: 0 .75rem .75rem 0; font-size: 1.1rem; }
+
+.cuerpo { display: grid; gap: 2rem; padding: 0 1.25rem 3rem; }
+@media (min-width: 64rem) { .cuerpo { grid-template-columns: 16rem minmax(0, var(--ancho)); gap: 3rem; } }
+.indice { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.1rem 1.25rem; align-self: start; }
+@media (min-width: 64rem) { .indice { position: sticky; top: 5.5rem; max-height: calc(100vh - 7rem); overflow: auto; } }
+.indice h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--secundario); margin: 0 0 .6rem; }
+.indice ol { list-style: none; margin: 0; padding: 0; }
+.indice li { margin: 0; }
+.indice a { display: flex; gap: .55rem; padding: .4rem .5rem; margin: 0 -.5rem; border-radius: .5rem;
+            color: var(--texto); text-decoration: none; line-height: 1.35; font-size: .98rem; }
+.indice a:hover { background: var(--cita); text-decoration: underline; }  /* azul sobre beige no llega a 4,5:1 */
+.indice .n { color: var(--enlace); font-weight: 700; min-width: 1.4rem; }
+
+article { min-width: 0; }
+section { padding: 0 0 1.75rem; margin: 0 0 1.75rem; border-bottom: 1px solid var(--borde); }
+section:last-of-type { border-bottom: 0; }
+section h2 { display: flex; align-items: baseline; gap: .7rem; font-size: 1.45rem; line-height: 1.25; margin: 0 0 1rem; }
+section h2 .n { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: .6rem;
+                background: var(--enlace); color: #FFFFFF; font-size: 1.05rem; transform: translateY(-.1rem); }
+h3 { font-size: 1.12rem; margin: 1.5rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+li { margin: 0 0 .55rem; }
+li::marker { color: var(--enlace); }
 strong { font-weight: 700; }
-article > p:first-of-type { background: var(--cita); border-left: 4px solid var(--primario); padding: 10px 14px; }
-footer { color: var(--secundario); font-size: .95rem; text-align: center; padding: 0 16px 32px; }
-@media (max-width: 520px) { article { padding: 4px 16px 16px; border-radius: 16px; } header h1 { font-size: 1.4rem; } }
+.arriba { display: inline-block; margin-top: .25rem; font-size: .92rem; font-weight: 600; text-decoration: none; }
+.arriba:hover { text-decoration: underline; }
+
+.responsable { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.25rem 1.5rem; }
+.responsable p { margin: 0 0 .35rem; }
+.responsable p:last-child { margin: 0; }
+footer { border-top: 1px solid var(--borde); color: var(--secundario); font-size: .95rem; }
+footer .contenido { padding: 1.25rem; }
+
+.tarjetas { list-style: none; padding: 0; display: grid; gap: 1rem; max-width: var(--ancho); }
+.tarjetas a { display: block; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1rem; padding: 1.1rem 1.25rem;
+              text-decoration: none; color: var(--texto); }
+.tarjetas a:hover { border-color: var(--enlace); }
+.tarjetas strong { display: block; color: var(--enlace); font-size: 1.1rem; }
+
+@media (max-width: 40rem) {
+  body { font-size: 1rem; }
+  .portada { padding-top: 1.75rem; }
+  section h2 { font-size: 1.25rem; }
+  .volver .largo { display: none; }
+}
+@media print {
+  .barra, .indice, .arriba, .saltar { display: none; }
+  body { background: #FFFFFF; }
+  .cuerpo { display: block; }
+}
 </style>
 </head>
 <body>
-<header><div class="ancho"><img src="icono.png" alt=""><div><h1>¿Qué Cubre?</h1>
-<p>Tu póliza, en tus palabras, con la cláusula exacta.</p></div></div></header>
-<main><div class="ancho"><article>
-<h2>¿Qué Cubre?</h2>
-<p>Una app para entender tu póliza de seguro: preguntas en tus palabras y te responde con la cláusula exacta de tu documento y su página.</p>
-<ul><li><a href="privacidad.html">Política de privacidad</a></li>
-<li><a href="https://github.com/RenatoGates/que-me-cubre">Código y documentación</a></li></ul>
-</article></div></main>
-<footer>Generado desde <a href="https://github.com/RenatoGates/que-me-cubre/blob/main/docs/privacidad.md">docs/privacidad.md</a>.</footer>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="barra"><div class="contenido">
+<a class="marca" href="./"><img src="./icono.png" alt="" width="36" height="36">¿Qué Cubre?</a>
+
+</div></header>
+<main id="principal">
+<div class="contenido portada"><div class="texto">
+<h1>¿Qué Cubre?</h1>
+<p class="resumen">Una app para entender tu póliza de seguro: preguntas en tus palabras y te responde con la cláusula
+exacta de tu documento y su página.</p>
+<ul class="tarjetas">
+<li><a href="privacidad/"><strong>Política de privacidad</strong>Qué datos guarda la app, con quién los comparte y cómo borrarlos.</a></li>
+<li><a href="https://github.com/RenatoGates/que-me-cubre"><strong>Código y documentación</strong>El repositorio del proyecto.</a></li>
+</ul>
+</div></div>
+</main>
+<footer><div class="contenido">¿Qué Cubre? · <a href="privacidad/">Política de privacidad</a></div></footer>
 </body>
 </html>
