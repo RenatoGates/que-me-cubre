@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -28,6 +30,14 @@ class PolizaActual {
 
   bool get esEjemplo => tipo == 'ejemplo';
 
+  /// Para guardarla en el teléfono con el historial (sin los bytes del PDF).
+  Map<String, dynamic> aJson() => {'id': id, 'nombre': nombre, 'tipo': tipo, 'documento': documento, 'paginas': paginas,
+        'borrado_automatico': borradoAutomatico, 'archivos': archivos};
+
+  static PolizaActual deJson(Map<String, dynamic> j) => PolizaActual(id: '${j['id']}', nombre: '${j['nombre']}', tipo: '${j['tipo']}',
+      documento: j['documento'] as String?, paginas: j['paginas'] as int?, borradoAutomatico: j['borrado_automatico'] as String?,
+      archivos: List<Map<String, dynamic>>.from(j['archivos'] ?? const []));
+
   /// La conversación es de este documento: si la póliza se vuelve a subir, sigue la misma.
   String get conversacionId => documento ?? id;
 }
@@ -37,7 +47,7 @@ PolizaActual polizaGuardada(Map<String, dynamic> g) => PolizaActual(id: '${g['po
     documento: g['sha256'] as String?, paginas: g['paginas'] as int?, borradoAutomatico: g['borrado_automatico'] as String?,
     archivos: List<Map<String, dynamic>>.from(g['archivos'] ?? const []));
 
-/// Una respuesta de esta sesión: se puede volver a leer completa sin que cueste una consulta.
+/// Una respuesta ya recibida: se puede volver a leer completa sin que cueste una consulta.
 class EntradaHistorial {
   EntradaHistorial(this.respuesta, this.poliza, this.hora);
   final Map<String, dynamic> respuesta;
@@ -66,6 +76,8 @@ class Estado extends ChangeNotifier {
   static const maxTurnos = 3; // turnos anteriores que ve cada respuesta (el backend también corta en 3)
   final Map<String, List<Map<String, dynamic>>> _conversaciones = {};
   final List<EntradaHistorial> sesion = [];
+  final Map<String, DateTime> _actividad = {}; // última pregunta de cada conversación
+  PolizaActual? _ultima; // la póliza elegida al cerrar la app: se vuelve a abrir con ella
   final Map<String, List<(String, Uint8List)>> _pdfs = {}; // en memoria; los de pólizas guardadas, también en el teléfono
 
   void irA(int i) {
@@ -92,7 +104,9 @@ class Estado extends ChangeNotifier {
     actualizacionObligatoria = instalada < (config['version_minima'] as int? ?? 0);
     if (actualizacionObligatoria) return;
     ejemplos = List<Map<String, dynamic>>.from(await api.get('/polizas'));
+    await cargarHistorial();
     if (api.token != null) await refrescarCuenta();
+    _volverALaUltima();
     notifyListeners();
   }
 
@@ -175,7 +189,12 @@ class Estado extends ChangeNotifier {
 
   /// Al salir o borrar la cuenta: las copias locales de los PDF y lo de esta sesión sobre pólizas guardadas.
   Future<void> _olvidarLoDeLaCuenta() async {
+    for (final h in sesion.where((h) => h.poliza.tipo == 'guardada')) {
+      _conversaciones.remove(h.poliza.conversacionId);
+    }
     sesion.removeWhere((h) => h.poliza.tipo == 'guardada');
+    if (_ultima?.tipo == 'guardada') _ultima = null;
+    await _guardarHistorial();
     _pdfs.clear();
     if (poliza?.tipo == 'guardada') poliza = null;
     try {
@@ -188,6 +207,8 @@ class Estado extends ChangeNotifier {
 
   void elegir(PolizaActual? p) {
     poliza = p;
+    _ultima = p;
+    unawaited(_guardarHistorial());
     notifyListeners();
   }
 
@@ -232,17 +253,113 @@ class Estado extends ChangeNotifier {
 
   void registrarRespuesta(PolizaActual p, Map<String, dynamic> r) {
     if (r['modo'] == 'aclaracion') return;
+    final c = _conversaciones.putIfAbsent(p.conversacionId, () => []);
     for (final sub in r['modo'] == 'varias' ? (r['respuestas'] as List) : [r]) {
-      _conversaciones.putIfAbsent(p.conversacionId, () => []).add(Map<String, dynamic>.from(sub as Map));
+      c.add(Map<String, dynamic>.from(sub as Map));
     }
+    if (c.length > maxConversacion) c.removeRange(0, c.length - maxConversacion);
+    _actividad[p.conversacionId] = DateTime.now();
     sesion.insert(0, EntradaHistorial(r, p, DateTime.now()));
+    if (sesion.length > maxHistorial) sesion.removeRange(maxHistorial, sesion.length);
+    unawaited(_guardarHistorial());
     notifyListeners();
   }
 
   void nuevaConversacion(PolizaActual p) {
     _conversaciones.remove(p.conversacionId);
+    _actividad.remove(p.conversacionId);
+    unawaited(_guardarHistorial());
     notifyListeners();
   }
+
+  // --- El historial y las conversaciones quedan en el teléfono (almacenamiento privado de la
+  // app, sin copia de seguridad: allowBackup="false"). Nunca van al servidor. ---
+
+  static const maxHistorial = 50, maxConversacion = 10, diasHistorial = 30;
+
+  /// Dónde se guardan; las pruebas lo cambian por una carpeta temporal.
+  Future<File> Function() archivoHistorial = () async => File('${(await getApplicationDocumentsDirectory()).path}/historial.json');
+  Future<void> _escritura = Future.value();
+
+  /// Termina cuando se escribió lo último (para las pruebas).
+  Future<void> get escrituraPendiente => _escritura;
+
+  Future<void> cargarHistorial() async {
+    try {
+      final f = await archivoHistorial();
+      if (!await f.exists()) return;
+      final d = Map<String, dynamic>.from(jsonDecode(await f.readAsString()) as Map);
+      final desde = DateTime.now().subtract(const Duration(days: diasHistorial));
+      sesion
+        ..clear()
+        ..addAll([
+          for (final h in List<Map<String, dynamic>>.from(d['historial'] ?? const []))
+            if (DateTime.tryParse('${h['hora']}')?.isAfter(desde) ?? false)
+              EntradaHistorial(Map<String, dynamic>.from(h['respuesta'] as Map),
+                  PolizaActual.deJson(Map<String, dynamic>.from(h['poliza'] as Map)), DateTime.parse('${h['hora']}'))
+        ].take(maxHistorial));
+      _conversaciones.clear();
+      _actividad.clear();
+      for (final MapEntry(:key, :value) in Map<String, dynamic>.from(d['conversaciones'] ?? const {}).entries) {
+        final hora = DateTime.tryParse('${value['hora']}');
+        if (hora == null || hora.isBefore(desde)) continue;
+        _conversaciones[key] = List<Map<String, dynamic>>.from(value['respuestas'] as List);
+        _actividad[key] = hora;
+      }
+      final u = d['ultima'];
+      _ultima = u == null ? null : PolizaActual.deJson(Map<String, dynamic>.from(u as Map));
+    } on Object {
+      // un archivo dañado o de otra versión: se empieza de cero
+    }
+  }
+
+  /// Al abrir la app, vuelve a la póliza que estaba elegida si todavía se puede usar sin volver a
+  /// subirla: un condicionado público o una póliza guardada en la cuenta.
+  void _volverALaUltima() {
+    final u = _ultima;
+    if (u == null || poliza != null) return;
+    if (u.esEjemplo && ejemplos.any((f) => '${f['poliza_id']}' == u.id)) {
+      poliza = u;
+    } else if (u.tipo == 'guardada') {
+      final g = guardadas.where((g) => '${g['poliza_id']}' == u.id);
+      if (g.isNotEmpty) poliza = polizaGuardada(g.first);
+    }
+  }
+
+  Future<void> borrarHistorial() async {
+    sesion.clear();
+    _conversaciones.clear();
+    _actividad.clear();
+    await _guardarHistorial();
+    notifyListeners();
+  }
+
+  /// Escribe el archivo entero; las escrituras van en fila para que una no pise a otra.
+  Future<void> _guardarHistorial() => _escritura = _escritura.then((_) async {
+        try {
+          final f = await archivoHistorial();
+          if (sesion.isEmpty && _conversaciones.isEmpty && _ultima == null) {
+            if (await f.exists()) await f.delete();
+            return;
+          }
+          final ultima = _ultima == null || _ultima!.tipo == 'subida' ? null : _ultima!.aJson();
+          final datos = {
+            'version': 1,
+            'historial': [for (final h in sesion) {'respuesta': h.respuesta, 'poliza': h.poliza.aJson(), 'hora': h.hora.toIso8601String()}],
+            'conversaciones': {
+              for (final MapEntry(:key, :value) in _conversaciones.entries)
+                key: {'hora': (_actividad[key] ?? DateTime.now()).toIso8601String(), 'respuestas': value}
+            },
+            'ultima': ultima,
+          };
+          final tmp = File('${f.path}.tmp');
+          await tmp.parent.create(recursive: true);
+          await tmp.writeAsString(jsonEncode(datos), flush: true);
+          await tmp.rename(f.path);
+        } on Object {
+          // sin almacenamiento (por ejemplo, en las pruebas sin carpeta): el historial sigue en memoria
+        }
+      });
 
   // --- El PDF de la póliza, para abrirlo en la página de una cita. Nunca sale del teléfono. ---
 
