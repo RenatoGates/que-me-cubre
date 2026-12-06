@@ -75,6 +75,23 @@ void main() {
     expect(find.text('Límite: hasta USD 30 000 por gastos médicos (cita 1)'), findsOneWidget);
   });
 
+  testWidgets('si la cifra del tope está en otro documento, dice dónde buscarla', (tester) async {
+    const aviso = 'El tope existe, pero la cifra está en tus Condiciones Particulares. '
+        'Búscala ahí, o súbelas junto con esta póliza y te digo el monto.';
+    final r = {
+      ...leer('P01'),
+      'cubre': 'con_limites',
+      'etiqueta_veredicto': 'Cubre con límites',
+      'limite': {
+        'descripcion': 'hasta el tope que indiquen las Condiciones Particulares',
+        'cita': 1,
+        'cifra_en_otro_documento': {'documento': 'Condiciones Particulares', 'aviso': aviso},
+      },
+    };
+    await montar(tester, SingleChildScrollView(child: VistaRespuesta(r, null)), estado());
+    expect(find.text(aviso), findsOneWidget);
+  });
+
   for (final (nombre, tamano) in [('vertical', const Size(800, 1280)), ('horizontal', const Size(1280, 800))]) {
     testWidgets('inicio en tableta $nombre: sin desbordes, sin «prueba con un ejemplo», descargo al final', (tester) async {
       final e = estado()..poliza = PolizaActual(id: 'chubb_viajes_jetsmart', nombre: 'Chubb', tipo: 'ejemplo');
@@ -119,13 +136,21 @@ void main() {
     final rp = Lugar('CLINICA RICARDO PALMA', '', const LatLng(-12.090368, -77.018137), internamiento: true);
     final rpSa = Lugar('Clínica Ricardo Palma S.A.', '', const LatLng(-12.090400, -77.018200), internamiento: true);
     final laser = Lugar('LASER VISION CENTER', '', const LatLng(-12.090558, -77.018334), internamiento: true);
-    final lejos = Lugar('OFTALMOSALUD', '', const LatLng(-12.090265, -77.016834), internamiento: true);
+    final lejos = Lugar('CLINICA SAN BORJA', '', const LatLng(-12.092, -77.009), internamiento: true);
     final sitios = unoPorSitio([rp, rpSa, laser, lejos]);
     expect(sitios.length, 2);
     expect(sitios.first.nombres, ['CLINICA RICARDO PALMA', 'LASER VISION CENTER']);
-    expect(sitios.first.etiqueta, 'CLINICA RICARDO PALMA y 1 más en el mismo lugar');
+    expect(sitios.first.etiqueta, 'CLINICA RICARDO PALMA y 1 más en la misma cuadra');
     expect(mismoNombre('CLINICA RICARDO PALMA SA', 'Clínica Ricardo Palma'), isTrue);
     expect(mismoNombre('Clínica San Borja', 'Clínica Internacional'), isFalse);
+  });
+
+  test('al alejar el mapa, las clínicas que se taparían van en un grupo; al acercar se separan', () {
+    final a = Sitio(Lugar('A', '', const LatLng(-12.0900, -77.0300)));
+    final b = Sitio(Lugar('B', '', const LatLng(-12.0935, -77.0300))); // ~390 m al sur
+    double metros(double zoom) => separacionPx * metrosPorPixel(-12.09, zoom);
+    expect(agrupar([a, b], metros(13)).length, 1);
+    expect(agrupar([a, b], metros(16)).length, 2);
   });
 
   testWidgets('historial vacío: lo dice con texto', (tester) async {

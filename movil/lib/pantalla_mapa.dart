@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:geolocator/geolocator.dart';
@@ -20,8 +22,9 @@ const radioFarmaciasKm = 2.0;
 const zoomFarmacias = 13.5;
 
 /// Dos establecimientos a menos de esto se dibujan como un solo alfiler: en el registro, una misma
-/// clínica puede figurar dos veces, o dos clínicas comparten edificio.
-const mismoSitioM = 60.0;
+/// clínica puede figurar dos veces, o dos clínicas comparten edificio o cuadra. A menos de una
+/// cuadra, dos alfileres se tapan en el mapa del distrito.
+const mismoSitioM = 120.0;
 
 /// Un establecimiento para el mapa y la lista de abajo.
 class Lugar {
@@ -40,7 +43,7 @@ class Sitio {
   Sitio(this.lugar) : nombres = [lugar.nombre];
   final Lugar lugar;
   final List<String> nombres;
-  String get etiqueta => nombres.length == 1 ? nombres.first : '${nombres.first} y ${nombres.length - 1} más en el mismo lugar';
+  String get etiqueta => nombres.length == 1 ? nombres.first : '${nombres.first} y ${nombres.length - 1} más en la misma cuadra';
 }
 
 /// Junta en un solo alfiler los establecimientos que están a menos de [metros] entre sí.
@@ -74,6 +77,32 @@ String sinTildes(String s) => s
     .replaceAll(RegExp('[íìï]'), 'i')
     .replaceAll(RegExp('[óòö]'), 'o')
     .replaceAll(RegExp('[úùü]'), 'u');
+
+/// Lo que mide un alfiler de clínica en pantalla, con un margen para que no se toquen.
+const separacionPx = 40.0;
+
+/// Metros que cubre un píxel del mapa a esta latitud y acercamiento (proyección web Mercator).
+double metrosPorPixel(double lat, double zoom) => 156543.03392 * math.cos(lat * math.pi / 180) / math.pow(2, zoom);
+
+/// Los alfileres que se taparían en pantalla, juntos en un grupo. Con [metros] según el
+/// acercamiento: al alejar el mapa se juntan más; al acercarlo se separan.
+List<List<Sitio>> agrupar(Iterable<Sitio> sitios, double metros) {
+  final grupos = <List<Sitio>>[];
+  for (final s in sitios) {
+    final g = grupos.where((g) => distanciaKm(g.first.lugar.punto, s.lugar.punto) * 1000 < metros).firstOrNull;
+    if (g == null) {
+      grupos.add([s]);
+    } else {
+      g.add(s);
+    }
+  }
+  return grupos;
+}
+
+LatLng centroDe(List<Sitio> grupo) => LatLng(
+      grupo.map((s) => s.lugar.punto.latitude).reduce((a, b) => a + b) / grupo.length,
+      grupo.map((s) => s.lugar.punto.longitude).reduce((a, b) => a + b) / grupo.length,
+    );
 
 double distanciaKm(LatLng a, LatLng b) => const Distance().as(LengthUnit.Meter, a, b) / 1000;
 
@@ -235,6 +264,8 @@ class _PantallaMapaState extends State<PantallaMapa> {
     try {
       await _cargarFarmacias();
       if (mounted) setState(() {});
+      // Desde lejos serían miles de puntos: se acerca el mapa a la zona que se está mirando.
+      if (_mapaListo && _mapa.camera.zoom < zoomFarmacias) _mapa.move(_mapa.camera.center, 15);
     } catch (e) {
       if (mounted) mostrarError(context, e);
     }
@@ -522,21 +553,56 @@ class _PantallaMapaState extends State<PantallaMapa> {
                   valueListenable: _camara,
                   builder: (_, c, _) => MarkerLayer(markers: [
                     if (c != null && c.zoom >= zoomFarmacias)
-                      for (final s in unoPorSitio(_farmacias!
-                          .map((f) => _farmacia(f))
-                          .where((l) => c.visibleBounds.contains(l.punto) && !_farmaciasCerca.any((x) => x.punto == l.punto))
-                          .take(300), metros: 15))
-                        Marker(point: s.lugar.punto, width: 28, height: 28,
-                            child: Tooltip(message: s.etiqueta, child: const _PinFarmacia(tamano: 26))),
+                      for (final g in agrupar(
+                          unoPorSitio(_farmacias!
+                              .map((f) => _farmacia(f))
+                              .where((l) => c.visibleBounds.contains(l.punto) && !_farmaciasCerca.any((x) => x.punto == l.punto))
+                              .take(300), metros: 15),
+                          math.max(15, 36 * metrosPorPixel(c.center.latitude, c.zoom))))
+                        if (g.length == 1)
+                          Marker(point: g.first.lugar.punto, width: 28, height: 28,
+                              child: Tooltip(message: g.first.etiqueta, child: const _PinFarmacia(tamano: 26)))
+                        else
+                          Marker(point: centroDe(g), width: 36, height: 36,
+                              child: Semantics(
+                                button: true,
+                                label: '${g.length} farmacias juntas. Toca para acercar.',
+                                child: GestureDetector(
+                                  onTap: () => _mapa.move(centroDe(g), math.min(c.zoom + 2, 18)),
+                                  child: _ConCuenta(cuantos: g.length, tamano: 32, child: const _PinFarmacia(tamano: 26)),
+                                ),
+                              )),
                   ]),
                 ),
               MarkerLayer(markers: [
                 for (final s in farmaciasCerca)
                   Marker(point: s.lugar.punto, width: 30, height: 30,
                       child: Tooltip(message: s.etiqueta, child: const _PinFarmacia(tamano: 28))),
-                for (final s in enMapa)
-                  Marker(point: s.lugar.punto, width: 36, height: 36,
-                      child: Tooltip(message: s.etiqueta, child: const _PinClinica(internamiento: true, tamano: 36))),
+              ]),
+              ValueListenableBuilder<MapCamera?>(
+                valueListenable: _camara,
+                builder: (_, c, _) {
+                  final zoom = c?.zoom ?? 13;
+                  final metros = math.max(mismoSitioM, separacionPx * metrosPorPixel(centro.latitude, zoom));
+                  return MarkerLayer(markers: [
+                    for (final g in agrupar(enMapa, metros))
+                      if (g.length == 1)
+                        Marker(point: g.first.lugar.punto, width: 36, height: 36,
+                            child: Tooltip(message: g.first.etiqueta, child: const _PinClinica(internamiento: true, tamano: 36)))
+                      else
+                        Marker(point: centroDe(g), width: 44, height: 44,
+                            child: Semantics(
+                              button: true,
+                              label: '${g.length} clínicas juntas. Toca para acercar.',
+                              child: GestureDetector(
+                                onTap: () => _mapa.move(centroDe(g), math.min(zoom + 2, 18)),
+                                child: _ConCuenta(cuantos: g.length, tamano: 40, child: const _PinClinica(internamiento: true, tamano: 36)),
+                              ),
+                            )),
+                  ]);
+                },
+              ),
+              MarkerLayer(markers: [
                 if (_yo != null)
                   Marker(point: _yo!, width: 30, height: 30, child: const Tooltip(message: 'Tu ubicación', child: _PuntoYo(tamano: 26))),
               ]),
@@ -661,7 +727,7 @@ class _FilaLugar extends StatelessWidget {
             if ((l.distrito ?? '').isNotEmpty) _nombrePropio(l.distrito!),
             if (l.tipo.isNotEmpty && !l.farmacia) l.tipo,
             if (l.km != null) 'a ${textoKm(l.km!)} en línea recta',
-            if (tambien.isNotEmpty) 'en el mismo lugar: ${tambien.join(', ')}',
+            if (tambien.isNotEmpty) 'en la misma cuadra: ${tambien.join(', ')}',
           ].join(' · '),
           style: const TextStyle(color: Paleta.textoSecundario),
         ),
@@ -689,6 +755,41 @@ class _PinClinica extends StatelessWidget {
           boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 3, offset: Offset(0, 1))],
         ),
         child: Icon(Icons.local_hospital_rounded, color: Paleta.superficie, size: tamano * 0.62),
+      );
+}
+
+/// Varios alfileres que en este acercamiento se taparían: el mismo alfiler con cuántos son.
+class _ConCuenta extends StatelessWidget {
+  const _ConCuenta({required this.cuantos, required this.tamano, required this.child});
+  final int cuantos;
+  final double tamano;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        width: tamano,
+        height: tamano,
+        child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          Positioned(left: 0, bottom: 0, child: child),
+          Positioned(
+            right: 0,
+            top: 0,
+            child: Container(
+              constraints: const BoxConstraints(minWidth: 20, minHeight: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 5),
+              decoration: BoxDecoration(
+                color: Paleta.amarillo,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: Paleta.superficie, width: 1.5),
+              ),
+              alignment: Alignment.center,
+              child: Text('$cuantos', style: const TextStyle(color: Paleta.texto, fontSize: 11, fontWeight: FontWeight.w800)),
+            ),
+          ),
+        ],
+        ),
       );
 }
 

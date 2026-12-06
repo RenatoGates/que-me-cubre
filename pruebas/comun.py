@@ -20,7 +20,15 @@ PREGUNTAS = PRUEBAS / "preguntas.json"
 
 
 def preguntas(archivo: str | None = None) -> list[dict]:
-    return json.loads((PRUEBAS / archivo if archivo else PREGUNTAS).read_text(encoding="utf-8"))
+    datos = json.loads((PRUEBAS / archivo if archivo else PREGUNTAS).read_text(encoding="utf-8"))
+    return [_del_banco(q) if "veredicto" in q else q for q in datos]
+
+
+def _del_banco(q: dict) -> dict:
+    """banco_congelado.json trae un solo veredicto correcto, su página y su razón: se lee con
+    los mismos campos que preguntas.json, sin tocar el archivo congelado."""
+    return q | {"origen": "Banco congelado", "veredictos_aceptables": [q["veredicto"]],
+                "modo": "alguno" if q["esperados"] else "ninguno", "que_deberia_pasar": q["razon"]}
 
 
 @lru_cache(maxsize=None)

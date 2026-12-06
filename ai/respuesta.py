@@ -273,6 +273,38 @@ def citas_verificadas(crudas: list[dict], pasajes: list[Pasaje], poliza: Poliza)
     return citas, renumerar, descartes
 
 
+# El tope existe pero su cifra está en otro documento: (lo que dice la póliza, cómo se lo nombra a la persona, «súbelo»).
+_OTRO_DOCUMENTO = [
+    (re.compile(r"condiciones\s+particulares", re.I), "tus Condiciones Particulares", "súbelas"),
+    (re.compile(r"solicitud\s*-?\s*certificado", re.I), "tu Solicitud-Certificado", "súbela"),
+    (re.compile(r"certificado\s+de\s+seguro", re.I), "tu Certificado de Seguro", "súbelo"),
+    (re.compile(r"plan\s+de\s+beneficios?|tabla\s+de\s+beneficios?|indicados?\s+en\s+el\s+plan|"
+                r"tope\s+de\s+cobertura\s+convenido|especificado\s+en\s+la\s+tabla", re.I),
+     "la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo)", "súbela"),
+]
+# Una cifra de dinero o un número de unidades: "USD 300", "S/ 1,500", "US$ 50", "10 sesiones", "300 dólares".
+_CIFRA = re.compile(r"(US\$|USD|U\$S|S/\.?|\$|€)\s*\d|\d[\d.,]*\s*(d[oó]lares|soles|euros|sesiones|noches|d[ií]as)", re.I)
+
+
+def cifra_en_otro_documento(limite: dict | None, citas: list[dict], archivos: int) -> dict | None:
+    """Si el límite remite a otro documento y no trae la cifra, qué decirle a la persona: dónde
+    buscarla y que, si sube ese documento, se puede decir el monto. Determinista: no cambia el
+    veredicto, solo hace accionable el «con límites»."""
+    if not limite:
+        return None
+    cita = next((c for c in citas if c["n"] == limite.get("cita")), None)
+    texto = f"{limite.get('descripcion', '')} {cita['texto_literal'] if cita else ''}"
+    if _CIFRA.search(texto):
+        return None
+    donde, subelo = next(((nombre, verbo) for patron, nombre, verbo in _OTRO_DOCUMENTO if patron.search(texto)), (None, None))
+    if donde is None:
+        return None
+    if archivos > 1:  # ya subió más de un documento y la cifra no está en ninguno de los pasajes
+        return {"documento": donde, "aviso": f"El tope existe, pero no encontré la cifra en lo que subiste: búscala en {donde}."}
+    return {"documento": donde,
+            "aviso": f"El tope existe, pero la cifra está en {donde}. Búscala ahí, o {subelo} junto con esta póliza y te digo el monto."}
+
+
 def _validar(crudo: dict, pasajes: list[Pasaje], poliza: Poliza, ausentes: list[dict] | None = None) -> tuple[dict, list[dict]]:
     citas, renumerar, descartes = citas_verificadas(crudo["citas"], pasajes, poliza)
 
@@ -336,6 +368,10 @@ def _validar(crudo: dict, pasajes: list[Pasaje], poliza: Poliza, ausentes: list[
         else:
             cubre, ajuste = "si", "con_limites sin ningún límite ni condición citada"
             descartes.append({"tipo": "veredicto", "texto": "con_limites", "motivo": ajuste})
+    if limite is not None:
+        fuera = cifra_en_otro_documento(limite, citas, len(poliza.archivos or []))
+        if fuera:
+            limite = limite | {"cifra_en_otro_documento": fuera}
     razonamiento = sin_referencias_ajenas((crudo.get("razonamiento") or "").strip(), "razonamiento")
     if cubre == "fuera_de_alcance":
         respuesta, citas, razonamiento, limite = FUERA_DE_ALCANCE, [], "", None

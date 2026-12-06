@@ -16,7 +16,7 @@ from __future__ import annotations
 from comun import poliza, utf8
 
 from ai.recuperacion import Pasaje
-from ai.respuesta import _validar
+from ai.respuesta import _validar, cifra_en_otro_documento
 from ai.verificacion import recortar, ubicar_cita
 
 FALLAS: list[str] = []
@@ -199,6 +199,19 @@ def main() -> int:
     caso("con el límite y su cita verificada, queda «Cubre con límites» y el límite sale con su cita",
          (con_limite["cubre"], con_limite["limite"]["descripcion"], con_limite["limite"]["cita"] >= 1, con_limite["veredicto_ajustado"]),
          ("con_limites", "solo urgencias", True, None))
+
+    # Arreglo B: el tope existe pero la cifra está en otro documento → dónde buscarla, accionable.
+    particulares = [{"n": 1, "texto_literal": "hasta el límite establecido en las Condiciones Particulares y/o Certificado de Seguro"}]
+    fuera = cifra_en_otro_documento({"descripcion": "monto fijado aparte", "cita": 1}, particulares, 1)
+    caso("tope sin cifra que remite a las Condiciones Particulares: lo dice y ofrece subirlas",
+         fuera and fuera["aviso"], "El tope existe, pero la cifra está en tus Condiciones Particulares. Búscala ahí, o súbelas "
+         "junto con esta póliza y te digo el monto.")
+    caso("si ya subió dos documentos y la cifra no está, no le pide subirlos otra vez",
+         "súbelas" not in cifra_en_otro_documento({"descripcion": "x", "cita": 1}, particulares, 2)["aviso"], True)
+    caso("con la cifra a la vista (USD 300) no hay aviso",
+         cifra_en_otro_documento({"descripcion": "hasta USD 300", "cita": 1}, particulares, 1), None)
+    caso("una condición que no remite a otro documento no lleva aviso",
+         cifra_en_otro_documento({"descripcion": "denuncia", "cita": 1}, [{"n": 1, "texto_literal": "presentar la denuncia"}], 1), None)
 
     print(f"\n{'Todo bien' if not FALLAS else f'{len(FALLAS)} fallas'}.")
     return 1 if FALLAS else 0

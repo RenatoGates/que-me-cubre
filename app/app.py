@@ -313,6 +313,9 @@ def explicacion(r: dict) -> None:
     if limite.get("descripcion"):
         st.markdown(f'<p class="qmc-limite">Límite: {html.escape(limite["descripcion"])}{refs([limite["cita"]]) if limite.get("cita") else ""}</p>',
                     unsafe_allow_html=True)
+        fuera = limite.get("cifra_en_otro_documento") or {}
+        if fuera.get("aviso"):
+            st.info(fuera["aviso"], icon=":material/find_in_page:")
     if razon:
         with st.expander("Ver la explicación completa"):
             _explicacion_completa(r)

@@ -352,6 +352,14 @@ class VistaRespuesta extends StatelessWidget {
             ),
           ),
         );
+        // La cifra del tope está en otro documento (las Condiciones Particulares, el certificado): dónde buscarla.
+        final fuera = limite['cifra_en_otro_documento'];
+        if (fuera is Map && '${fuera['aviso'] ?? ''}'.isNotEmpty) {
+          children.add(Padding(
+            padding: const EdgeInsets.only(top: 10),
+            child: Aviso('${fuera['aviso']}', icono: Icons.find_in_page_rounded),
+          ));
+        }
       }
       children.add(
         Detalle(

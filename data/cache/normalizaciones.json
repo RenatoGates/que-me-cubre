@@ -1,4 +1,283 @@
 {
+  "2acb4b63a331dbac|alquile un auto en chile se malogro en la carretera y pague la grua me lo reembolsan": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Alquilé un auto en Chile, se malogró en la carretera y pagué la grúa, ¿me lo reembolsan?",
+    "variantes": [
+      "cobertura de reembolso de gastos de grúa o remolque por avería de vehículo alquilado en carretera durante el viaje",
+      "exclusiones aplicables a vehículos alquilados, averías mecánicas y gastos no cubiertos bajo la póliza",
+      "territorialidad vigencia y límites del monto máximo garantizado para gastos fuera del país de origen",
+      "aviso del siniestro y procedimiento de reclamo de beneficios con comprobantes de gastos pagados",
+      "gastos de asistencia en carretera o traslado de vehículo pagados por el asegurado en el extranjero"
+    ],
+    "titulos": [
+      "Asistencia Domiciliaria",
+      "Condicionado General de la Póliza",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "clausulas": [
+      "Asistencia Domiciliaria",
+      "Condicionado General de la Póliza"
+    ],
+    "articulos": [
+      "COBERTURA",
+      "EXCLUSIONES",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "hechos": [
+      "Alquiló un auto en Chile",
+      "El auto se malogró en la carretera",
+      "Pagó la grúa"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3143,
+      "salida": 380,
+      "razonamiento": 0
+    }
+  },
+  "2acb4b63a331dbac|me internaron en lisboa y no puedo llamar a mi familia pueden avisarles ustedes": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Me internaron en Lisboa y no puedo llamar a mi familia, ¿pueden avisarles ustedes?",
+    "variantes": [
+      "Asistencia médica por enfermedad o accidente en el extranjero, cobertura del asegurado hospitalizado y gastos cubiertos bajo el monto máximo garantizado.",
+      "Exclusiones aplicables a enfermedad preexistente y enfermedades, tratamientos y otros gastos no cubiertos para asistencia médica en el extranjero.",
+      "Territorialidad y vigencia del riesgo para asistencia por enfermedad fuera del país, con límites y condiciones del servicio de transmisión de mensajes urgentes.",
+      "Procedimiento en caso de siniestro y cómo contactarse con la compañía para solicitar la transmisión de mensajes urgentes a familiares del asegurado hospitalizado."
+    ],
+    "titulos": [
+      "Asistencia Domiciliaria",
+      "Condicionado General de la Póliza",
+      "Asistencia médica por accidente y por Enfermedad",
+      "Transmisión de mensajes urgentes",
+      "Repatriación de herido o enfermo",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "Cómo contactarse con la COMPAÑÍA"
+    ],
+    "clausulas": [
+      "Asistencia Domiciliaria",
+      "Condicionado General de la Póliza"
+    ],
+    "articulos": [
+      "Asistencia médica por accidente y por Enfermedad",
+      "Transmisión de mensajes urgentes",
+      "Repatriación de herido o enfermo",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "Cómo contactarse con la COMPAÑÍA"
+    ],
+    "hechos": [
+      "El asegurado fue internado en Lisboa.",
+      "El asegurado no puede comunicarse con su familia.",
+      "El asegurado pide que la compañía avise a sus familiares."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3136,
+      "salida": 468,
+      "razonamiento": 0
+    }
+  },
+  "2acb4b63a331dbac|me robaron el celular en la calle en buenos aires me cubre": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Me robaron el celular en la calle en Buenos Aires, ¿me cubre?",
+    "variantes": [
+      "Cobertura por robo de celular en la vía pública como accidente personal del asegurado durante la vigencia de la póliza",
+      "Exclusiones aplicables a robo, hurto o pérdida de bienes personales y objetos de uso personal del asegurado",
+      "Vigencia del riesgo y territorialidad de la póliza para siniestros ocurridos en el extranjero, incluida la ciudad de Buenos Aires",
+      "Aviso del siniestro y procedimiento en caso de siniestro para reclamar beneficios por un accidente personal ocurrido fuera del país",
+      "Límites de cobertura y definiciones aplicables a accidente personal y bienes sustraídos durante un viaje al exterior"
+    ],
+    "titulos": [
+      "Accidentes Personales",
+      "Asistencia Domiciliaria",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "VIGENCIA DEL RIESGO",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "clausulas": [
+      "Accidentes Personales",
+      "Asistencia Domiciliaria"
+    ],
+    "articulos": [
+      "COBERTURA",
+      "EXCLUSIONES",
+      "VIGENCIA DEL RIESGO",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "hechos": [
+      "Le robaron el celular",
+      "El robo ocurrió en la calle",
+      "El lugar fue Buenos Aires"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3137,
+      "salida": 394,
+      "razonamiento": 0
+    }
+  },
+  "2acb4b63a331dbac|mi maleta no aparecio en cuatro dias despues de reclamar a la aerolinea y tuve que comprarme ropa me lo pagan": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Mi maleta no apareció en cuatro días después de reclamar a la aerolínea y tuve que comprarme ropa, ¿me lo pagan?",
+    "variantes": [
+      "Pérdida del equipaje cubierta como beneficio, indemnización por equipaje, compra de ropa, gastos cubiertos por pérdida del equipaje",
+      "Exclusiones aplicables a la pérdida del equipaje y a los gastos por equipaje no cubiertos según el condicionado",
+      "Límites del monto garantizado, vigencia y territorialidad para la indemnización por pérdida del equipaje durante el viaje",
+      "Procedimiento para el reclamo de beneficios por pérdida del equipaje, aviso a la compañía y documentos requeridos para el trámite",
+      "Localización de equipaje demorado y compensación de gastos por equipaje extraviado durante el viaje asegurado"
+    ],
+    "titulos": [
+      "Asistencia Domiciliaria",
+      "En caso de PÉRDIDA DEL EQUIPAJE",
+      "Indemnización por pérdida definitiva de equipaje",
+      "Localización de equipaje",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "clausulas": [
+      "Asistencia Domiciliaria"
+    ],
+    "articulos": [
+      "En caso de PÉRDIDA DEL EQUIPAJE",
+      "Indemnización por pérdida definitiva de equipaje",
+      "Localización de equipaje",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "hechos": [
+      "La maleta no apareció durante cuatro días después de reclamar a la aerolínea",
+      "El asegurado tuvo que comprar ropa",
+      "Pregunta si la compra de ropa se paga"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3140,
+      "salida": 439,
+      "razonamiento": 0
+    }
+  },
+  "2acb4b63a331dbac|perdi mi pasaporte en roma el seguro me paga el tramite del pasaporte nuevo": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Perdí mi pasaporte en Roma, ¿el seguro me paga el trámite del pasaporte nuevo?",
+    "variantes": [
+      "cobertura asistencia por extravío y/o robo de documentos pasaporte pérdida durante el viaje",
+      "exclusiones aplicables a la asistencia por extravío y/o robo de documentos",
+      "territorialidad vigencia del viaje y límites de la asistencia por extravío de documentos",
+      "aviso del siniestro y procedimiento para solicitar la asistencia por extravío de documentos",
+      "gastos por trámite de documentos en el extranjero bajo la cobertura de asistencia"
+    ],
+    "titulos": [
+      "Asistencia Domiciliaria",
+      "Asistencia por extravío y/o robo de documentos",
+      "TERRITORIALIDAD",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "clausulas": [
+      "Asistencia Domiciliaria"
+    ],
+    "articulos": [
+      "Asistencia por extravío y/o robo de documentos",
+      "TERRITORIALIDAD",
+      "EXCLUSIONES",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO",
+      "PROCEDIMIENTO PARA EL RECLAMO DE BENEFICIOS"
+    ],
+    "hechos": [
+      "El asegurado perdió su pasaporte",
+      "La pérdida ocurrió en Roma",
+      "El asegurado pregunta si la póliza paga el trámite de un pasaporte nuevo"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3141,
+      "salida": 369,
+      "razonamiento": 0
+    }
+  },
+  "2acb4b63a331dbac|quiero aprovechar el viaje para hacerme una cirugia estetica en colombia me la cubre el seguro": {
+    "version": 3,
+    "documento": "rimac_viajes",
+    "sha256_pdf": "2acb4b63a331dbacfbcfbe88b1d0dc2b84b32ac85ecc8064c04ef3cf98bda0b0",
+    "pregunta": "Quiero aprovechar el viaje para hacerme una cirugía estética en Colombia, ¿me la cubre el seguro?",
+    "variantes": [
+      "La cobertura de gastos médicos por enfermedad en el extranjero durante el viaje, incluyendo asistencia médica por enfermedad y tratamientos cubiertos.",
+      "Las exclusiones aplicables a tratamientos, enfermedades y otros gastos no cubiertos, incluyendo procedimientos estéticos o cirugías electivas no originadas por accidente.",
+      "La territorialidad de la póliza y la vigencia del riesgo para el viaje a Colombia, junto con los límites del monto máximo garantizado.",
+      "El procedimiento en caso de siniestro, el aviso a la compañía y el trámite de reembolso de gastos médicos y hospitalarios para la cobertura solicitada.",
+      "Cobertura de tratamientos médicos en el extranjero durante el viaje, con exclusiones por cirugía estética y tratamientos no cubiertos."
+    ],
+    "titulos": [
+      "Asistencia Domiciliaria",
+      "Accidentes Personales",
+      "ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "clausulas": [
+      "Asistencia Domiciliaria",
+      "Accidentes Personales"
+    ],
+    "articulos": [
+      "ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "COBERTURA",
+      "EXCLUSIONES",
+      "TERRITORIALIDAD",
+      "PROCEDIMIENTO EN CASO DE SINIESTRO"
+    ],
+    "hechos": [
+      "La persona quiere aprovechar el viaje para someterse a una cirugía estética.",
+      "El destino de la cirugía es Colombia.",
+      "La cirugía se realizaría durante el viaje."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3152,
+      "salida": 507,
+      "razonamiento": 0
+    }
+  },
   "2acb4b63a331dbac|si durante el viaje el medico me pide una radiografia rimac la cubre": {
     "version": 3,
     "documento": "rimac_viajes",
@@ -91,6 +370,139 @@
       "razonamiento": 0
     }
   },
+  "32e5e5118cc10672|choque el auto en miami y me acusan de causar el accidente necesito un abogado me lo pagan": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Choqué el auto en Miami y me acusan de causar el accidente; necesito un abogado, ¿me lo pagan?",
+    "variantes": [
+      "Cobertura de gastos legales, honorarios de abogado y defensa del beneficiario por accidente de vehículo en el extranjero",
+      "Exclusiones aplicables a lesiones de conductor por el uso de vehículos y a responsabilidad civil o penal del beneficiario",
+      "Vigencia, territorio y límites de la cobertura de gastos de defensa legal para eventos ocurridos fuera del país",
+      "Aviso del evento y trámite para solicitar el reembolso de gastos de abogado ante INTERSEGURO con la documentación requerida",
+      "Otro ángulo: pago de honorarios legales tras un choque de auto donde el asegurado es acusado de causar el accidente"
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Los Eventos y las consecuencias de desencadenamiento de fuerzas naturales, tsunamis,",
+      "Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos",
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "INTERSEGURO queda expresamente liberada, exenta y excusada de cualquiera de sus"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Los Eventos y las consecuencias de desencadenamiento de fuerzas naturales, tsunamis,",
+      "Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos",
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "INTERSEGURO queda expresamente liberada, exenta y excusada de cualquiera de sus"
+    ],
+    "hechos": [
+      "El asegurado chocó su auto.",
+      "El choque ocurrió en Miami.",
+      "Lo acusan de haber causado el accidente.",
+      "El asegurado necesita un abogado.",
+      "Pregunta si la aseguradora paga al abogado."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2694,
+      "salida": 522,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|estoy internado en un hospital en madrid y quiero que le avisen a mi familia en lima lo pueden hacer": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Estoy internado en un hospital en Madrid y quiero que le avisen a mi familia en Lima, ¿lo pueden hacer?",
+    "variantes": [
+      "Cobertura de comunicación o aviso a familiares cuando el Beneficiario está hospitalizado y no puede comunicarse por una circunstancia, según el servicio de asistencia contratado.",
+      "Exclusiones que podrían aplicar a la asistencia médica hospitalaria, incluyendo enfermedad, lesión o accidente y cualquier gasto no autorizado previamente por la Central de Servicios.",
+      "Vigencia y territorio de la asistencia, hasta el alta médica firmada por el médico, con los límites establecidos en las Condiciones Generales del servicio.",
+      "Aviso y trámite: comunicarse con la Central de Servicios de INTERSEGURO, aceptar las soluciones indicadas y entregar la documentación requerida para confirmar la procedencia del caso."
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Si el Beneficiario o una tercera persona no pudiera comunicarse por una circunstancia o",
+      "Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Si el Beneficiario o una tercera persona no pudiera comunicarse por una circunstancia o",
+      "Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de"
+    ],
+    "hechos": [
+      "El asegurado está internado en un hospital en Madrid.",
+      "El asegurado quiere que su familia en Lima sea avisada.",
+      "El asegurado pregunta si pueden realizar ese aviso."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2695,
+      "salida": 510,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|la aerolinea perdio mi maleta en el vuelo a miami y ya me pago una indemnizacion el seguro me da algo mas": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "La aerolínea perdió mi maleta en el vuelo a Miami y ya me pagó una indemnización, ¿el seguro me da algo más?",
+    "variantes": [
+      "Cobertura por pérdida de equipaje o maleta, reembolso o indemnización de la aerolínea y gastos cubiertos por el seguro",
+      "Exclusiones aplicables a equipaje, objetos y gastos de transporte pagados por el Beneficiario y reembolso no autorizado",
+      "Vigencia del viaje, territorio cubierto y límites de indemnización para pérdida de equipaje durante el viaje a Miami",
+      "Aviso del siniestro y documentación que confirme la procedencia del reclamo de equipaje perdido y el pago de la aerolínea",
+      "Otro ángulo: la indemnización de la aerolínea se descuenta o complementa con la cobertura del seguro por pérdida de objetos personales"
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "hechos": [
+      "La aerolínea perdió la maleta del asegurado en el vuelo a Miami",
+      "La aerolínea ya pagó una indemnización al asegurado"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2702,
+      "salida": 496,
+      "razonamiento": 0
+    }
+  },
   "32e5e5118cc10672|me internaron de emergencia durante el viaje y no puedo llamar a mi familia la asistencia les puede avisar": {
     "version": 3,
     "documento": "interseguro_viajes",
@@ -132,6 +544,491 @@
     "tokens": {
       "entrada": 2693,
       "salida": 504,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|mi gato viajo conmigo y se lastimo en el hotel me cubren la atencion del gato": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Mi gato viajó conmigo y se lastimó en el hotel, ¿me cubren la atención del gato?",
+    "variantes": [
+      "Cobertura de gastos médicos por lesiones accidentales de un beneficiario durante el viaje, según las prestaciones descritas en las Condiciones Generales",
+      "Exclusiones aplicables a gastos o asistencia médica no consultados y autorizados previamente, o a lesiones fuera de la cobertura contratada",
+      "Vigencia del viaje, territorio y límites de las prestaciones descritas en el documento para eventos cubiertos",
+      "Aviso del evento y trámite de solicitud de reembolso ante INTERSEGURO con la documentación que confirme la procedencia del caso"
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "El uso o el intento de uso de cualquiera de los servicios contratados",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "El uso o el intento de uso de cualquiera de los servicios contratados",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado"
+    ],
+    "hechos": [
+      "Viajó con su gato",
+      "El gato se lastimó en el hotel",
+      "Pregunta si se cubre la atención del gato"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2686,
+      "salida": 408,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|mi vuelo de regreso se retraso 8 horas y no habia otro vuelo pague hotel y comida en el aeropuerto me lo reembolsan": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Mi vuelo de regreso se retrasó 8 horas y no había otro vuelo; pagué hotel y comida en el aeropuerto, ¿me lo reembolsan?",
+    "variantes": [
+      "Reembolso de gastos de hotel y comida por retraso de vuelo de regreso durante el viaje, cubierto como cobertura del beneficiario.",
+      "Exclusiones aplicables a gastos correspondientes a transportes o desplazamientos pagados por el beneficiario, y gastos no consultados ni autorizados previamente.",
+      "Vigencia del viaje, territorio y límites de la cobertura de gastos de hotel y alimentación por demora del vehículo de regreso.",
+      "Aviso y trámite de solicitud de reembolso, con documentación que confirme la procedencia del gasto de hotel y comida en el aeropuerto."
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Gastos correspondientes a transportes públicos o privados o desplazamientos pagados por",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos"
+    ],
+    "hechos": [
+      "Vuelo de regreso se retrasó 8 horas",
+      "No había otro vuelo disponible",
+      "Pagó hotel en el aeropuerto",
+      "Pagó comida en el aeropuerto"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2705,
+      "salida": 445,
+      "razonamiento": 0
+    }
+  },
+  "32e5e5118cc10672|viaje a nueva york para dar a luz alla me cubren el parto": {
+    "version": 3,
+    "documento": "interseguro_viajes",
+    "sha256_pdf": "32e5e5118cc106723defee669f0a4e66cc6f5cc03e83c3e9a8e1a46b2c53b803",
+    "pregunta": "Viajé a Nueva York para dar a luz allá, ¿me cubren el parto?",
+    "variantes": [
+      "Cobertura de partos, embarazo y atención de la madre durante el viaje en el extranjero, según las prestaciones descritas en las Condiciones Generales.",
+      "Exclusión de partos, estados de embarazo, controles ginecológicos y exámenes relacionados con el embarazo aplicable al viaje del Beneficiario.",
+      "Vigencia, territorio y límites de la cobertura para atención médica fuera del país, incluyendo gastos no consultados ni autorizados previamente.",
+      "Aviso del siniestro, autorización previa y documentación que confirme la procedencia del caso para solicitar reembolso de gastos médicos.",
+      "Atención de parto ocurrida en el extranjero durante el viaje y pago de gastos médicos sujetos a autorización de la Central de Servicios."
+    ],
+    "titulos": [
+      "Inicio del documento",
+      "Los partos, estados de embarazo, controles ginecológicos, exámenes relacionados con los",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es"
+    ],
+    "clausulas": [
+      "Inicio del documento"
+    ],
+    "articulos": [
+      "Los partos, estados de embarazo, controles ginecológicos, exámenes relacionados con los",
+      "Cumplir las prestaciones y beneficios descritos en las Condiciones Generales de eventos",
+      "Cualquier gasto o asistencia médica que no haya sido previamente consultado y autorizado",
+      "Proveer la documentación que permita confirmar la procedencia del caso, así como todos",
+      "INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es"
+    ],
+    "hechos": [
+      "El Beneficiario viajó a Nueva York.",
+      "El Beneficiario viajó con el fin de dar a luz en Nueva York.",
+      "La consulta se refiere al parto en el extranjero."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2682,
+      "salida": 532,
+      "razonamiento": 0
+    }
+  },
+  "4a2174c0b9856898|alquile un auto en orlando y le raye la puerta al estacionar me cubren el dano del auto": {
+    "version": 3,
+    "documento": "mapfre_viajes",
+    "sha256_pdf": "4a2174c0b9856898ea7e36584b29a20db8e06cab4770ab08a108c1949d443df4",
+    "pregunta": "Alquilé un auto en Orlando y le rayé la puerta al estacionar, ¿me cubren el daño del auto?",
+    "variantes": [
+      "Objeto del seguro cobertura de daños materiales al vehículo alquilado durante el viaje, sin considerar lesiones corporales.",
+      "Exclusiones aplicables a daños al vehículo arrendado, daños por negligencia, uso indebido o incumplimiento de las condiciones del contrato de alquiler.",
+      "Validez territorial de la cobertura para Estados Unidos, vigencia del seguro durante el viaje y límites de la suma asegurada para daños.",
+      "Procedimiento para el aviso de siniestro y pago de las indemnizaciones por daño ocurrido en el vehículo alquilado, con plazo y documentos requeridos.",
+      "Daño ocurrido al estacionar un vehículo alquilado en Orlando, rayadura de la puerta, con cobertura o exclusión para el arrendatario."
+    ],
+    "titulos": [
+      "CONDICIONES GENERALES",
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "clausulas": [
+      "CONDICIONES GENERALES"
+    ],
+    "articulos": [
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "hechos": [
+      "Alquiló un auto en Orlando",
+      "Le rayó la puerta del auto al estacionar"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 1864,
+      "salida": 477,
+      "razonamiento": 0
+    }
+  },
+  "4a2174c0b9856898|en cancun me dio un dolor de muela muy fuerte y tuve que ir al dentista de urgencia me cubre": {
+    "version": 3,
+    "documento": "mapfre_viajes",
+    "sha256_pdf": "4a2174c0b9856898ea7e36584b29a20db8e06cab4770ab08a108c1949d443df4",
+    "pregunta": "En Cancún me dio un dolor de muela muy fuerte y tuve que ir al dentista de urgencia, ¿me cubre?",
+    "variantes": [
+      "objeto del seguro cobertura gastos médicos por enfermedad dental de urgencia durante el viaje",
+      "exclusiones aplicables a tratamientos dentales y enfermedad preexistente no cubiertos por la póliza",
+      "validez territorial de la cobertura fuera del Perú y límites de la póliza para el extranjero",
+      "procedimiento para el aviso de siniestro y pago de las prestaciones médicas en el extranjero"
+    ],
+    "titulos": [
+      "CONDICIONES GENERALES",
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS"
+    ],
+    "clausulas": [
+      "CONDICIONES GENERALES"
+    ],
+    "articulos": [
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS"
+    ],
+    "hechos": [
+      "Dolor de muela muy fuerte",
+      "Ocurrió en Cancún",
+      "Acudió al dentista de urgencia",
+      "Durante un viaje fuera del Perú"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 1876,
+      "salida": 369,
+      "razonamiento": 0
+    }
+  },
+  "4a2174c0b9856898|me lesione haciendo buceo en cozumel me cubren la atencion medica": {
+    "version": 3,
+    "documento": "mapfre_viajes",
+    "sha256_pdf": "4a2174c0b9856898ea7e36584b29a20db8e06cab4770ab08a108c1949d443df4",
+    "pregunta": "Me lesioné haciendo buceo en Cozumel, ¿me cubren la atención médica?",
+    "variantes": [
+      "cobertura de gastos médicos por lesión accidental durante la práctica de buceo fuera del territorio del Perú",
+      "exclusiones aplicables a lesiones por la práctica de deportes o actividades de buceo",
+      "validez territorial de la cobertura y límites para atención médica en el extranjero",
+      "aviso de siniestro y procedimiento para el pago de los gastos médicos derivados de la lesión"
+    ],
+    "titulos": [
+      "CONDICIONES GENERALES",
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "clausulas": [
+      "CONDICIONES GENERALES"
+    ],
+    "articulos": [
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "hechos": [
+      "El asegurado se lesionó haciendo buceo",
+      "El lugar del accidente fue Cozumel",
+      "El asegurado pregunta si le cubren la atención médica"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 1859,
+      "salida": 356,
+      "razonamiento": 0
+    }
+  },
+  "4a2174c0b9856898|mi vuelo de linea se demoro 7 horas y no tenia otra forma de viajar gaste en comida y hotel me reembolsan": {
+    "version": 3,
+    "documento": "mapfre_viajes",
+    "sha256_pdf": "4a2174c0b9856898ea7e36584b29a20db8e06cab4770ab08a108c1949d443df4",
+    "pregunta": "Mi vuelo de línea se demoró 7 horas y no tenía otra forma de viajar; gasté en comida y hotel, ¿me reembolsan?",
+    "variantes": [
+      "Objeto del seguro: cobertura de gastos por demora del vuelo de línea, comida y hotel, en el caso del asegurado.",
+      "Exclusiones que podrían aplicar a la demora del vuelo y a los gastos de comida y hotel reclamados por el asegurado.",
+      "Validez territorial de la cobertura y límites para los gastos de demora del vuelo, comida y hotel del asegurado.",
+      "Procedimiento para el aviso de siniestro y pago de las indemnizaciones por demora del vuelo, comida y hotel."
+    ],
+    "titulos": [
+      "CONDICIONES GENERALES",
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "clausulas": [
+      "CONDICIONES GENERALES"
+    ],
+    "articulos": [
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "hechos": [
+      "El vuelo de línea se demoró 7 horas.",
+      "El asegurado no tenía otra forma de viajar.",
+      "El asegurado gastó en comida.",
+      "El asegurado gastó en hotel."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 1880,
+      "salida": 414,
+      "razonamiento": 0
+    }
+  },
+  "4a2174c0b9856898|viajaba con un pasaje sujeto a espacio disponible porque mi papa trabaja en la aerolinea y el vuelo se demoro 8 horas me reembolsan la comida y el hotel": {
+    "version": 3,
+    "documento": "mapfre_viajes",
+    "sha256_pdf": "4a2174c0b9856898ea7e36584b29a20db8e06cab4770ab08a108c1949d443df4",
+    "pregunta": "Viajaba con un pasaje sujeto a espacio disponible, porque mi papá trabaja en la aerolínea, y el vuelo se demoró 8 horas, ¿me reembolsan la comida y el hotel?",
+    "variantes": [
+      "Objeto del seguro: cobertura por demora del vuelo y pago de gastos de comida y hotel durante la demora del viaje asegurado.",
+      "Exclusiones que podrían aplicar a la demora del vuelo, incluido el pasaje sujeto a espacio disponible y los viajes no confirmados del asegurado.",
+      "Validez territorial de la cobertura, límites y vigencia del seguro para la demora del vuelo y los gastos de comida y hotel.",
+      "Procedimiento para el aviso de siniestro y pago de las prestaciones por demora del vuelo, con los documentos que sustentan los gastos de comida y hotel."
+    ],
+    "titulos": [
+      "CONDICIONES GENERALES",
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "clausulas": [
+      "CONDICIONES GENERALES"
+    ],
+    "articulos": [
+      "Art. 2°.- OBJETO DEL SEGURO",
+      "Art. 3°.- EXCLUSIONES",
+      "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+    ],
+    "hechos": [
+      "Viajaba con un pasaje sujeto a espacio disponible.",
+      "El pasaje era por ser familiar de un trabajador de la aerolínea.",
+      "El vuelo se demoró 8 horas.",
+      "Pregunta si le reembolsan los gastos de comida y hotel durante la demora."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 1909,
+      "salida": 982,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|en el aeropuerto me cobraron 80 dolares por exceso de equipaje el seguro me los devuelve": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "En el aeropuerto me cobraron 80 dólares por exceso de equipaje, ¿el seguro me los devuelve?",
+    "variantes": [
+      "Cobertura por pérdida de equipaje durante el viaje asegurado, con las sumas y condiciones que establece la póliza",
+      "Exclusiones que podrían aplicar a la pérdida de equipaje, incluyendo las exclusiones generales de la póliza",
+      "Vigencia del seguro, validez territorial y límites aplicables a la cobertura de pérdida de equipaje",
+      "Aviso del siniestro y procedimiento para solicitar la cobertura por pérdida de equipaje ante la compañía"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "PÉRDIDA DE EQUIPAJE",
+      "COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "EXCLUSIONES GENERALES",
+      "Principales exclusiones"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES"
+    ],
+    "articulos": [
+      "PÉRDIDA DE EQUIPAJE",
+      "COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "EXCLUSIONES GENERALES",
+      "Principales exclusiones"
+    ],
+    "hechos": [
+      "En el aeropuerto le cobraron 80 dólares por exceso de equipaje",
+      "La persona pregunta si el seguro le devuelve ese monto"
+    ],
+    "ajuste": "se descartaron títulos que no están en el documento: ['AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO']",
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3165,
+      "salida": 392,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|la aerolinea perdio la maleta que despache en mi vuelo a madrid el seguro me paga": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "La aerolínea perdió la maleta que despaché en mi vuelo a Madrid, ¿el seguro me paga?",
+    "variantes": [
+      "pérdida de equipaje cobertura del equipaje despachado en el vuelo cubierta por la póliza de seguro",
+      "exclusiones aplicables a la pérdida de equipaje y exclusiones generales de la cobertura de pérdida de equipaje",
+      "validez territorial de la cobertura y límites de la suma asegurada para la pérdida de equipaje en el viaje",
+      "aviso del siniestro medio y plazo establecido para el aviso y procedimiento para solicitar la cobertura de pérdida de equipaje",
+      "entrega de billetes de pasaje y documentación requerida para el trámite de pérdida de equipaje en vuelo internacional"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "PÉRDIDA DE EQUIPAJE",
+      "COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "Validez territorial",
+      "ENTREGA DE BILLETES DE PASAJE",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO"
+    ],
+    "articulos": [
+      "PÉRDIDA DE EQUIPAJE",
+      "COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "Validez territorial",
+      "ENTREGA DE BILLETES DE PASAJE",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "hechos": [
+      "La aerolínea perdió la maleta despachada",
+      "La maleta fue despachada en un vuelo a Madrid"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3155,
+      "salida": 477,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|me cai haciendo parapente en medellin me cubren los gastos medicos": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "Me caí haciendo parapente en Medellín, ¿me cubren los gastos médicos?",
+    "variantes": [
+      "Cobertura de gastos médicos por accidente y lesiones sufridas por el asegurado durante la vigencia de la póliza",
+      "Exclusiones aplicables a deportes de riesgo, actividades aéreas y práctica de deportes extremos en las principales exclusiones",
+      "Validez territorial de la cobertura, vigencia del seguro y límites aplicables fuera del territorio del Perú",
+      "Medio y plazo establecido para el aviso del siniestro y procedimiento para solicitar la cobertura en caso de siniestro",
+      "Gastos médicos por accidente ocurrido durante un viaje en el extranjero, con aviso y documentación médica"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "EXCLUSIONES GENERALES",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO"
+    ],
+    "articulos": [
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "EXCLUSIONES GENERALES",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "hechos": [
+      "La persona se cayó mientras practicaba parapente",
+      "La caída ocurrió en Medellín",
+      "La persona pregunta si los gastos médicos están cubiertos"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3154,
+      "salida": 453,
       "razonamiento": 0
     }
   },
@@ -181,6 +1078,153 @@
     "tokens": {
       "entrada": 3152,
       "salida": 445,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|se me subio la presion en roma y fui a que me la controlen me cubren esa consulta": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "Se me subió la presión en Roma y fui a que me la controlen, ¿me cubren esa consulta?",
+    "variantes": [
+      "Cobertura de enfermedades repentinas y agudas durante el viaje, incluida la consulta médica por una enfermedad en el extranjero",
+      "Exclusiones que podrían aplicar a enfermedades preexistentes o condiciones no cubiertas en las principales exclusiones de la póliza",
+      "Validez territorial y temporal de la cobertura, límites aplicables y vigencia del seguro para atención médica fuera del país",
+      "Medio y plazo establecido para el aviso del siniestro y autorización previa para la atención médica o asistencia solicitada"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "Enfermedades repentinas y agudas",
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "Validez territorial",
+      "Validez temporal",
+      "AUTORIZACIÓN PREVIA",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES"
+    ],
+    "articulos": [
+      "Enfermedades repentinas y agudas",
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "Validez territorial",
+      "Validez temporal",
+      "AUTORIZACIÓN PREVIA",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "hechos": [
+      "La persona tuvo una subida de presión arterial mientras estaba en Roma",
+      "La persona acudió a un chequeo o control de la presión arterial",
+      "La consulta fue fuera del país de residencia"
+    ],
+    "ajuste": "se descartaron títulos que no están en el documento: ['Enfermedades repentinas y agudas']",
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3154,
+      "salida": 402,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|tengo diabetes desde hace anos y me descompense en miami me cubren la atencion": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "Tengo diabetes desde hace años y me descompensé en Miami, ¿me cubren la atención?",
+    "variantes": [
+      "cobertura de enfermedad repentina y aguda en el extranjero para atención médica de emergencia",
+      "exclusiones aplicables a enfermedad preexistente, condiciones previas o enfermedades crónicas en la cobertura de atención médica",
+      "validez territorial de la cobertura, vigencia del seguro y límites de suma asegurada para atención de enfermedad fuera del país",
+      "aviso del siniestro dentro del plazo establecido y procedimiento de solicitud de cobertura para enfermedad repentina"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "Principales exclusiones",
+      "Coberturas Básicas",
+      "Enfermedades repentinas y agudas",
+      "Validez territorial",
+      "Medio y plazo establecido para el aviso del siniestro",
+      "Condiciones de Asegurabilidad"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES"
+    ],
+    "articulos": [
+      "Principales exclusiones",
+      "Coberturas Básicas",
+      "Enfermedades repentinas y agudas",
+      "Validez territorial",
+      "Medio y plazo establecido para el aviso del siniestro",
+      "Condiciones de Asegurabilidad"
+    ],
+    "hechos": [
+      "Tiene diabetes desde hace años",
+      "Se descompensó",
+      "La descompensación ocurrió en Miami"
+    ],
+    "ajuste": "se descartaron títulos que no están en el documento: ['Enfermedades repentinas y agudas']",
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3157,
+      "salida": 350,
+      "razonamiento": 0
+    }
+  },
+  "61e8b4651899302e|tome unos tragos de mas en una fiesta en cancun y me cai por las escaleras me cubren la atencion": {
+    "version": 3,
+    "documento": "pacifico_viajes",
+    "sha256_pdf": "61e8b4651899302e69d0496c0c49ebd644cf47351ac37edd91a1b56c61e181f9",
+    "pregunta": "Tomé unos tragos de más en una fiesta en Cancún y me caí por las escaleras, ¿me cubren la atención?",
+    "variantes": [
+      "cobertura de gastos médicos por accidente de la persona asegurada en el extranjero",
+      "exclusiones aplicables a accidentes ocurridos bajo efectos de alcohol en el condicionado",
+      "validez territorial de la cobertura y límites para atención médica fuera del país",
+      "aviso del siniestro y procedimiento para solicitar la cobertura por accidente"
+    ],
+    "titulos": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "EXCLUSIONES GENERALES",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "clausulas": [
+      "COBERTURAS",
+      "EXCLUSIONES",
+      "AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO"
+    ],
+    "articulos": [
+      "Coberturas Básicas",
+      "Principales exclusiones",
+      "VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "EXCLUSIONES GENERALES",
+      "Medio y plazo establecido para el aviso del siniestro"
+    ],
+    "hechos": [
+      "La persona estuvo en una fiesta en Cancún",
+      "La persona tomó varios tragos de alcohol antes de la caída",
+      "La persona se cayó por las escaleras",
+      "La persona necesita atención médica por la caída"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3158,
+      "salida": 374,
       "razonamiento": 0
     }
   },
@@ -364,6 +1408,54 @@
       "razonamiento": 0
     }
   },
+  "668a7e8adda8c4b0|me dio apendicitis tres dias antes de viajar y no pude ir me devuelven el hotel y el pasaje que ya habia pagado": {
+    "version": 3,
+    "documento": "chubb_viajes_jetsmart",
+    "sha256_pdf": "668a7e8adda8c4b0141a44e109c517817360f3de3a02cb5c8fbecf4bc77fe1c0",
+    "pregunta": "Me dio apendicitis tres días antes de viajar y no pude ir, ¿me devuelven el hotel y el pasaje que ya había pagado?",
+    "variantes": [
+      "Cancelación del viaje por enfermedad cubierta, reembolso de gastos de viaje pagados no utilizados, según riesgos cubiertos del seguro",
+      "Exclusiones aplicables a la cancelación del viaje por enfermedad preexistente o condiciones excluidas en principales exclusiones y exclusiones",
+      "Vigencia individual y territorio de la cobertura de cancelación del viaje, con sus límites y montos máximos establecidos en la póliza",
+      "Aviso del siniestro y procedimiento para la solicitud de cobertura del seguro, plazos y documentos para reclamar la cancelación del viaje",
+      "Enfermedad que impide iniciar el viaje asegurado, gastos pagados por hotel y pasaje no utilizados, según cláusula de cancelación del viaje"
+    ],
+    "titulos": [
+      "Cancelación del Viaje",
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro",
+      "Vigencia Individual y Territorio",
+      "Exclusiones"
+    ],
+    "clausulas": [
+      "Cancelación del Viaje",
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje"
+    ],
+    "articulos": [
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro",
+      "Vigencia Individual y Territorio",
+      "Exclusiones"
+    ],
+    "hechos": [
+      "Le dio apendicitis tres días antes de viajar",
+      "No pudo viajar por esa razón",
+      "Pagó previamente el hotel",
+      "Pagó previamente el pasaje"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2989,
+      "salida": 476,
+      "razonamiento": 0
+    }
+  },
   "668a7e8adda8c4b0|me enferme dos dias antes de viajar y no pude subir al avion me devuelven lo que pague": {
     "version": 3,
     "documento": "chubb_viajes_jetsmart",
@@ -411,6 +1503,53 @@
       "razonamiento": 0
     }
   },
+  "668a7e8adda8c4b0|me fracture el tobillo haciendo parapente en bariloche me cubren los gastos medicos": {
+    "version": 3,
+    "documento": "chubb_viajes_jetsmart",
+    "sha256_pdf": "668a7e8adda8c4b0141a44e109c517817360f3de3a02cb5c8fbecf4bc77fe1c0",
+    "pregunta": "Me fracturé el tobillo haciendo parapente en Bariloche, ¿me cubren los gastos médicos?",
+    "variantes": [
+      "Gastos médicos por accidente durante el viaje: cobertura de los gastos médicos derivados de un accidente ocurrido durante el viaje asegurado",
+      "Exclusiones aplicables a accidentes ocurridos practicando deportes de aventura, deportes extremos o actividades aéreas, según las exclusiones de la póliza",
+      "Vigencia individual y territorio de la cobertura, límites de gastos médicos por accidente y condiciones de permanencia en el lugar del viaje",
+      "Medio y plazo para el aviso del siniestro y procedimiento para solicitar la cobertura de gastos médicos por accidente en el extranjero"
+    ],
+    "titulos": [
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "Desmembramiento Accidental",
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro"
+    ],
+    "clausulas": [
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "Desmembramiento Accidental"
+    ],
+    "articulos": [
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro"
+    ],
+    "hechos": [
+      "La persona se fracturó el tobillo",
+      "El accidente ocurrió haciendo parapente",
+      "El accidente ocurrió en Bariloche",
+      "La persona pregunta si se cubren los gastos médicos"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2974,
+      "salida": 433,
+      "razonamiento": 0
+    }
+  },
   "668a7e8adda8c4b0|me torci el dedo en tarapoto y fui a un centro medico me cubre los gastos": {
     "version": 3,
     "documento": "chubb_viajes_jetsmart",
@@ -455,6 +1594,104 @@
     "tokens": {
       "entrada": 2984,
       "salida": 396,
+      "razonamiento": 0
+    }
+  },
+  "668a7e8adda8c4b0|mi maleta llego a madrid dos dias despues que yo y tuve que comprarme ropa y cosas de aseo me devuelven lo que gaste": {
+    "version": 3,
+    "documento": "chubb_viajes_jetsmart",
+    "sha256_pdf": "668a7e8adda8c4b0141a44e109c517817360f3de3a02cb5c8fbecf4bc77fe1c0",
+    "pregunta": "Mi maleta llegó a Madrid dos días después que yo y tuve que comprarme ropa y cosas de aseo, ¿me devuelven lo que gasté?",
+    "variantes": [
+      "Reembolso de gastos por demora de equipaje durante el viaje, cobertura de gastos de ropa y artículos de aseo comprados por la demora",
+      "Exclusiones aplicables a la demora de equipaje y gastos no cubiertos en la cobertura de reembolso de gastos por demora de equipaje",
+      "Vigencia y territorio del viaje, límites de la cobertura de reembolso de gastos por demora de equipaje",
+      "Medio y plazos para el aviso del siniestro y procedimiento para solicitar la cobertura del reembolso de gastos por demora de equipaje",
+      "Gastos de compra de ropa y artículos de aseo por demora de equipaje, comprobantes requeridos para la indemnización"
+    ],
+    "titulos": [
+      "Reembolso de Gastos por Demora de Equipaje",
+      "Pérdida de Equipaje",
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro"
+    ],
+    "clausulas": [
+      "Reembolso de Gastos por Demora de Equipaje",
+      "Pérdida de Equipaje"
+    ],
+    "articulos": [
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Aviso del Siniestro y Procedimiento para la solicitud de cobertura del seguro"
+    ],
+    "hechos": [
+      "El equipaje llegó a Madrid dos días después que el asegurado",
+      "El asegurado tuvo que comprar ropa",
+      "El asegurado tuvo que comprar artículos de aseo",
+      "El asegurado pregunta si le devuelven lo gastado"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3003,
+      "salida": 465,
+      "razonamiento": 0
+    }
+  },
+  "668a7e8adda8c4b0|mi mama fallecio en lima cuando yo estaba de viaje en cancun y tuve que regresar antes me devuelven las noches de hotel que ya habia pagado y no use": {
+    "version": 3,
+    "documento": "chubb_viajes_jetsmart",
+    "sha256_pdf": "668a7e8adda8c4b0141a44e109c517817360f3de3a02cb5c8fbecf4bc77fe1c0",
+    "pregunta": "Mi mamá falleció en Lima cuando yo estaba de viaje en Cancún y tuve que regresar antes, ¿me devuelven las noches de hotel que ya había pagado y no usé?",
+    "variantes": [
+      "Interrupción de viaje y regreso anticipado por fallecimiento de familiar, cobertura de reembolso de gastos de hotel no utilizados, asistencias en el viaje.",
+      "Exclusiones aplicables a interrupción de viaje y regreso anticipado, asistencias y gastos no cubiertos en el condicionado del viaje.",
+      "Vigencia del viaje y territorio de cobertura, límites de la asistencia por interrupción de viaje y regreso anticipado.",
+      "Aviso del siniestro y procedimiento para solicitar la cobertura por interrupción de viaje, plazos y documentos requeridos.",
+      "Fallecimiento de familiar durante el viaje, regreso anticipado y reembolso de servicios de hotel pagados y no utilizados."
+    ],
+    "titulos": [
+      "Traslado de Restos Mortales (Repatriación Funeraria)",
+      "Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "Cancelación del Viaje",
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Exclusiones",
+      "Aviso del Siniestro y Procedimiento para Solicitar la Cobertura"
+    ],
+    "clausulas": [
+      "Traslado de Restos Mortales (Repatriación Funeraria)",
+      "Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "Cancelación del Viaje"
+    ],
+    "articulos": [
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Exclusiones",
+      "Aviso del Siniestro y Procedimiento para Solicitar la Cobertura"
+    ],
+    "hechos": [
+      "Su mamá falleció en Lima.",
+      "La persona estaba de viaje en Cancún.",
+      "La persona tuvo que regresar antes de lo previsto.",
+      "Había pagado noches de hotel que no utilizó."
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 3002,
+      "salida": 587,
       "razonamiento": 0
     }
   },
@@ -674,6 +1911,53 @@
     "tokens": {
       "entrada": 2963,
       "salida": 390,
+      "razonamiento": 0
+    }
+  },
+  "668a7e8adda8c4b0|viaje con mi perro a santiago y se enfermo alla me cubren el veterinario": {
+    "version": 3,
+    "documento": "chubb_viajes_jetsmart",
+    "sha256_pdf": "668a7e8adda8c4b0141a44e109c517817360f3de3a02cb5c8fbecf4bc77fe1c0",
+    "pregunta": "Viajé con mi perro a Santiago y se enfermó allá, ¿me cubren el veterinario?",
+    "variantes": [
+      "enfermedad durante el viaje gastos médicos cobertura riesgos cubiertos asegurado",
+      "exclusiones aplicables enfermedad preexistente animales mascotas principales exclusiones del seguro",
+      "vigencia individual y territorio límites de cobertura durante el viaje fuera del país",
+      "aviso del siniestro plazo y procedimiento para solicitar la cobertura del seguro gastos médicos",
+      "otro ángulo: gastos médicos por enfermedad durante el viaje en el extranjero y exclusiones de la póliza"
+    ],
+    "titulos": [
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores",
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Exclusiones",
+      "Aviso del Siniestro y Procedimiento para Solicitar la Cobertura"
+    ],
+    "clausulas": [
+      "Gastos Médicos por Accidente y/o Enfermedad durante el Viaje",
+      "Asistencia de Viajes Adicionales – Recuperación en Hotel durante el Viaje / Acompañante en caso de hospitalización prolongada durante el viaje / Alojamiento del acompañante en caso de hospitalización prolongada durante el viaje / Interrupción de viaje y regreso anticipado / Retorno de menores"
+    ],
+    "articulos": [
+      "Riesgos Cubiertos",
+      "Principales Exclusiones",
+      "Vigencia Individual y Territorio",
+      "Exclusiones",
+      "Aviso del Siniestro y Procedimiento para Solicitar la Cobertura"
+    ],
+    "hechos": [
+      "Viajó con su perro a Santiago",
+      "El perro se enfermó en Santiago",
+      "Pregunta si le cubren el gasto del veterinario"
+    ],
+    "ajuste": null,
+    "proveedor": "claude",
+    "modelo": "claude-haiku-5-5",
+    "fecha": "2026-12-06",
+    "tokens": {
+      "entrada": 2966,
+      "salida": 481,
       "razonamiento": 0
     }
   }

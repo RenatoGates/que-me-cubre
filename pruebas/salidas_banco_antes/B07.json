@@ -1,0 +1,299 @@
+{
+  "modo": "completo",
+  "pregunta": "Estoy internado en un hospital en Madrid y quiero que le avisen a mi familia en Lima, ¿lo pueden hacer?",
+  "documento": "Interseguro · Seguro de Viaje Internacional",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu situación de estar internado por una emergencia médica en el extranjero entra en lo que describe el servicio de transmisión de mensajes urgentes, pero el aviso a tu familia solo se transmite si el mensaje es urgente y justificado. El texto no dice cómo se avisa a la familia en Lima ni plazos específicos para ese mensaje.",
+  "limite": {
+    "descripcion": "Solo se transmiten mensajes urgentes y justificados relacionados con los eventos cubiertos por la asistencia.",
+    "cita": 1
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza dice que la central de asistencia transmite mensajes urgentes y justificados relacionados con los eventos cubiertos, así que el aviso a tu familia podría hacerse por ese medio. Ese servicio tiene un límite: solo aplica a mensajes urgentes y justificados. Además, la emergencia debe reportarse dentro de las 24 horas, y si no puedes hacerlo tú, puede hacerlo un acompañante, amigo o familiar.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "La central de asistencia transmite mensajes urgentes y justificados, solo si se relacionan con los eventos cubiertos por la asistencia.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "La emergencia debe reportarse a más tardar dentro de las 24 horas. Si no puedes hacerlo tú, puede hacerlo un acompañante, amigo o familiar.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 17 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "texto_literal": "INTERSEGURO transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en estas condiciones generales de las asistencias.",
+      "pasaje": "P3",
+      "trozo_id": "interseguro_viajes:0054",
+      "posicion": [
+        1074,
+        1272
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de (parte 3 de 5)",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "Es obligación del Beneficiario siempre llamar y reportar la emergencia. En los casos en que el Beneficiario no pueda hacerlo personalmente, podrá hacerlo cualquier acompañante, amigo o familiar, pero siempre la llamada o aviso deberá efectuarse a más tardar dentro de las 24 horas de haber sucedido la emergencia.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0020",
+      "posicion": [
+        0,
+        313
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Generales",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Generales» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "condiciones generales",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 17 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "pasaje": "P3",
+      "trozo_id": "interseguro_viajes:0054",
+      "posicion": [
+        1231,
+        1252
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Inicio del documento › 3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+    "Inicio del documento › 5. Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "interseguro_viajes:0020",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "parte": [
+        3,
+        5
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "Es obligación del Beneficiario siempre llamar y reportar la emergencia. En los casos en que el Beneficiario no pueda hacerlo personalmente, podrá hacerlo cualquier acompañante, amigo o familiar, pero siempre la llamada o aviso deberá efectuarse a más tardar dentro de las 24 horas de haber sucedido la emergencia. Para los casos en que el beneficiario se encuentre en altamar, y por ende esté impedido para comunicarse con la Central de Asistencias, deberá informar el hecho médico hasta 24 horas después de desembarcado en el primer puerto al que arribe. El no cumplimiento de esta norma acarrea la pérdida automática de cualquier derecho de reclamo de parte del Beneficiario."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "interseguro_viajes:0024",
+      "seccion": "Inicio del documento",
+      "articulo": "5. Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        10
+      ],
+      "texto": "5. Aceptar y acatar las soluciones indicadas y recomendadas por la Central de Servicios de\nAsistencia y llegado el caso, consentir con la repatriación a su país de origen cuando, según opinión médica, su estado sanitario lo permita y lo requiera."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "interseguro_viajes:0054",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        17,
+        34
+      ],
+      "paginas": [
+        21,
+        22
+      ],
+      "texto": "Sustitución de ejecutivo En el caso que el Beneficiario se encontrara en viaje de negocios en el extranjero y fuese internado por una emergencia médica grave que le impida proseguir con su cometido profesional, INTERSEGURO se hará cargo del pasaje en clase turista, sujeto a disponibilidad de plazas, de la persona que su empresa designe como sustituto y de los gastos de hotel hasta un máximo de USD 80 (ochenta dólares americanos) diarios durante cinco (5) días.\nAsistencia concierge El servicio de conserje INTERSEGURO se encuentra disponible las 24 horas del día, los 365 días del año para asistir a los Beneficiarios en la consecución de información sobre entradas para espectáculos, arreglos de viaje, renta de vehículos, reservaciones para obras de teatro y cualquier otra información que el Beneficiario pueda necesitar en las principales ciudades del mundo. El Beneficiario será responsable por todos los costos y gastos relacionados con la solicitud de los servicios de asistencia conserje; este servicio es netamente informativo.\nTransmisión de mensajes urgentes INTERSEGURO transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en estas condiciones generales de las asistencias."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "interseguro_viajes:0019",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "parte": [
+        2,
+        5
+      ],
+      "paginas": [
+        8,
+        9
+      ],
+      "texto": "III. PROCEDIMIENTO PARA SOLICITAR ASISTENCIA - CENTRALES DE ASISTENCIAS De necesitar asistencia, e independientemente de su situación geográfica en estricta concordancia con el resto de las cláusulas de este condicionado general, el Beneficiario contactará a la Central de Servicios de Asistencia INTERSEGURO. Para poder comunicarse con dicha central por vía telefónica, el Beneficiario debe solicitar la llamada por cobrar o llamar directamente a la Central de Servicios de Asistencia en los números habilitados por los países indicados.\nEn caso tal de existir cobro por llamar a la Central de Servicios de Asistencia, INTERSEGURO le reembolsará al Beneficiario el costo de la llamada; para ello es preciso guardar y presentar el comprobante o factura por el pago de dicha llamada, donde esté reflejado el cobro a alguno de los números indicados abajo."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "interseguro_viajes:0021",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "parte": [
+        4,
+        5
+      ],
+      "paginas": [
+        9,
+        10
+      ],
+      "texto": "Número telefónico País Número telefónico País Alemania 8001806752 Portugal 0800180143 Argentina 8006662363 Reino Unido 8081890432 Brasil 8007610135 17862757092 Estados Unidos España 900838022 1 888 816 1811 Estados Unidos/Cobro España 800880864 18004662321 Revertido Francia 805220679 Skype asistencia.internacional Italia 800794540 E-mail assistance@ilsols.com WhatsApp 1 863-204-2770 Nota: Los teléfonos toll free (0800) se deberán marcar tal cual como aparecen desde teléfonos fijos. En caso que el país donde se encuentre no tenga un teléfono toll free, se deberá llamar a través de la operadora internacional del país donde se encuentre el Beneficiario solicitando cobro revertido al teléfono de Estados Unidos indicado en la tabla superior, asimismo, a través de medios electrónicos como E-mail, WhatsApp y Skype.\nI. OBLIGACIONES DEL BENEFICIARIO En todos los casos, para la obtención de los servicios el Beneficiario debe:\n1. Solicitar y obtener la autorización de la Central de Servicios de Asistencia antes de tomar cualquier iniciativa o comprometer cualquier gasto en relación a los beneficios otorgados.\nEn los casos donde no se haya solicitado la autorización a la central ni se haya obtenido la autorización, no procederán reembolsos algunos, ni darán derechos a reclamos."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "interseguro_viajes:0018",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "parte": [
+        1,
+        5
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de\nampliación de cobertura.\nToda asistencia o tratamiento cesará y no será responsabilidad de INTERSEGURO una vez que el Beneficiario regrese a su lugar de residencia o expire el período de validez del plan elegido salvo excepciones anteriormente mencionadas.\nNota1: en los casos que el Beneficiario ya se encuentre en el país destino y solicite la autorización para emitir un plan de asistencia en viajes, siempre y cuando la misma sea autorizada por la Central de Emergencia, dicho plan tendrá 3 días de carencia.\nNota 2: Los pasajeros que se encuentren por más de dos años en destino, no podrán adquirir un nuevo plan de viaje ya que se consideran como residentes de ese país II. VALIDEZ GEOGRÁFICA La cobertura geográfica será de carácter mundial o exclusivamente para Europa, dependiendo del voucher comprado. Independientemente de donde se encuentre el Beneficiario, se le dará cobertura en caso de requerir asistencia y de acuerdo al respectivo plan adquirido. Se excluye en todo caso el país de residencia habitual del Beneficiario o país donde se emitió el Plan de Asistencia."
+    },
+    {
+      "id": "P7",
+      "rango": 0,
+      "trozo_id": "interseguro_viajes:0022",
+      "seccion": "Inicio del documento",
+      "articulo": "3. Hasta que el médico firme el alta del Beneficiario en el transcurso de los ocho (8) días de",
+      "parte": [
+        5,
+        5
+      ],
+      "paginas": [
+        10
+      ],
+      "texto": "2. Queda claramente entendido que la notificación a la central resulta imprescindible, aun cuando el problema suscitado se encuentre totalmente resuelto, ya que INTERSEGURO no podrá tomar a su cargo el costo de ninguna asistencia sin el previo conocimiento y autorización de la Central de Servicios de Asistencia.\n3. El Beneficiario acepta que INTERSEGURO se reserve el derecho de grabar y auditar las conversaciones telefónicas que estime necesarias para el buen desarrollo de la prestación de sus servicios. El Beneficiario acepta expresamente la modalidad indicada y manifiesta su conformidad por la eventual utilización de los registros como medio de prueba en caso de existencia de controversias respecto de la asistencia prestada."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P3",
+        "texto_literal": "INTERSEGURO transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en estas condiciones generales de las asistencias."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Es obligación del Beneficiario siempre llamar y reportar la emergencia. En los casos en que el Beneficiario no pueda hacerlo personalmente, podrá hacerlo cualquier acompañante, amigo o familiar, pero siempre la llamada o aviso deberá efectuarse a más tardar dentro de las 24 horas de haber sucedido la emergencia."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La central de asistencia transmite mensajes urgentes y justificados, solo si se relacionan con los eventos cubiertos por la asistencia.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "La emergencia debe reportarse a más tardar dentro de las 24 horas. Si no puedes hacerlo tú, puede hacerlo un acompañante, amigo o familiar.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "Solo se transmiten mensajes urgentes y justificados relacionados con los eventos cubiertos por la asistencia.",
+      "cita": 1
+    },
+    "razonamiento": "Tu situación de estar internado por una emergencia médica en el extranjero entra en lo que describe el servicio de transmisión de mensajes urgentes, pero el aviso a tu familia solo se transmite si el mensaje es urgente y justificado. El texto no dice cómo se avisa a la familia en Lima ni plazos específicos para ese mensaje.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza dice que la central de asistencia transmite mensajes urgentes y justificados relacionados con los eventos cubiertos, así que el aviso a tu familia podría hacerse por ese medio. Ese servicio tiene un límite: solo aplica a mensajes urgentes y justificados. Además, la emergencia debe reportarse dentro de las 24 horas, y si no puedes hacerlo tú, puede hacerlo un acompañante, amigo o familiar."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7902,
+        "tokens_salida": 2348,
+        "tokens_razonamiento": 0,
+        "segundos": 10.49,
+        "costo_usd": 0.001964
+      }
+    ],
+    "tokens": 10250,
+    "costo_usd": 0.001964,
+    "segundos": 10.49
+  },
+  "prueba": {
+    "id": "B07",
+    "poliza": "interseguro_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "si"
+    ],
+    "que_deberia_pasar": "Transmisión de mensajes urgentes: transmite los mensajes urgentes y justificados relativos a eventos cubiertos; la internación lo es, y no hay tope ni monto."
+  }
+}
