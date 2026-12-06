@@ -867,7 +867,7 @@ def pantalla_poliza() -> None:
             seccion_radiografia(poliza, archivos)
 
         st.text_area("Tu pregunta", key="pregunta", height=90,
-                     placeholder="Por ejemplo: me robaron la maleta en el aeropuerto, ¿me cubre?")
+                     placeholder="Por ejemplo: me robaron las maletas en el aeropuerto, ¿me cubre?")
         st.caption("Puedes hacer varias preguntas en el mismo texto.")
         st.button("Preguntar", type="primary", key="preguntar", on_click=pedir_respuesta, disabled=poliza is None)
         # Los ejemplos son de la póliza de Chubb: solo tienen sentido con ella elegida. Con el texto

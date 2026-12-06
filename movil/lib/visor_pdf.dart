@@ -14,6 +14,8 @@ import 'tema.dart';
 /// teléfono: nunca se sube ni se guarda en el servidor. Si es una póliza guardada (en la cuenta
 /// está solo su texto), se le pide elegir su PDF una vez y se guarda una copia solo en el teléfono.
 Future<void> abrirEnLaPagina(BuildContext context, PolizaActual poliza, int pagina) async {
+  // Sin esto, al volver del visor el foco regresa al campo de la pregunta y se abre el teclado.
+  FocusManager.instance.primaryFocus?.unfocus();
   final e = EstadoScope.of(context);
   List<(String, Uint8List)>? archivos;
   try {
@@ -51,6 +53,7 @@ Future<void> abrirEnLaPagina(BuildContext context, PolizaActual poliza, int pagi
   final (nombre, datos) = archivos[i.clamp(0, archivos.length - 1)];
   if (!context.mounted) return;
   await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => PantallaPdf(nombre: nombre, datos: datos, pagina: enArchivo)));
+  FocusManager.instance.primaryFocus?.unfocus();
 }
 
 class PantallaPdf extends StatefulWidget {

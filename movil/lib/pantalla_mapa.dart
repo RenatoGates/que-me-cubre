@@ -47,6 +47,8 @@ class PantallaMapa extends StatefulWidget {
 
 class _PantallaMapaState extends State<PantallaMapa> {
   final _mapa = MapController();
+  final _busqueda = TextEditingController();
+  final _focoBusqueda = FocusNode();
   bool _mapaListo = false;
   List<Mapa> _departamentos = [];
   List<Mapa> _distritos = [];
@@ -65,6 +67,13 @@ class _PantallaMapaState extends State<PantallaMapa> {
   String? _error;
   List<Mapa> _clinicasDePoliza = [];
   String? _clinicasDe;
+
+  @override
+  void dispose() {
+    _busqueda.dispose();
+    _focoBusqueda.dispose();
+    super.dispose();
+  }
 
   @override
   void didChangeDependencies() {
@@ -153,6 +162,7 @@ class _PantallaMapaState extends State<PantallaMapa> {
       return;
     }
     setState(() => _ubicando = true);
+    _busqueda.clear(); // el lugar ahora sale de la ubicación, no de lo que se buscó
     try {
       final pos = await Geolocator.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.medium));
       final yo = LatLng(pos.latitude, pos.longitude);
@@ -216,10 +226,10 @@ class _PantallaMapaState extends State<PantallaMapa> {
               else ...[
                 _elMapa(ancho, lugares),
                 const SizedBox(height: 8),
-                const Wrap(spacing: 16, runSpacing: 6, children: [
-                  _Leyenda(_PinClinica(internamiento: true, tamano: 22), 'Con internamiento'),
-                  _Leyenda(_PinClinica(internamiento: false, tamano: 22), 'Otros establecimientos'),
-                  _Leyenda(_PuntoYo(tamano: 18), 'Tú'),
+                Wrap(spacing: 16, runSpacing: 6, children: [
+                  const _Leyenda(_PinClinica(internamiento: true, tamano: 22), 'Con internamiento'),
+                  const _Leyenda(_PinClinica(internamiento: false, tamano: 22), 'Otros establecimientos'),
+                  if (_yo != null) const _Leyenda(_PuntoYo(tamano: 18), 'Tú'),
                 ]),
                 if (_cargando || _ubicando) const Cargando('Cargando establecimientos…'),
                 if (_yo != null && _cercanos.isNotEmpty) ...[const SizedBox(height: 16), _tarjetaCercanos()],
@@ -270,7 +280,11 @@ class _PantallaMapaState extends State<PantallaMapa> {
               hint: const Text('Elige'),
               decoration: const InputDecoration(labelText: 'Departamento'),
               items: [for (final d in _departamentos) DropdownMenuItem(value: '${d['id']}', child: Text('${d['nombre']}'))],
-              onChanged: (v) => v == null ? null : _elegir(v),
+              onChanged: (v) {
+                if (v == null) return;
+                _busqueda.clear();
+                _elegir(v);
+              },
             ),
           ),
           SizedBox(
@@ -288,6 +302,7 @@ class _PantallaMapaState extends State<PantallaMapa> {
               onChanged: (v) {
                 final d = _distritos.where((d) => _claveDistrito(d) == v).firstOrNull;
                 if (d == null) return;
+                _busqueda.clear();
                 setState(() => _distrito = d);
                 _cargarEstablecimientos();
               },
@@ -308,6 +323,8 @@ class _PantallaMapaState extends State<PantallaMapa> {
   }
 
   Widget _buscador() => Autocomplete<Mapa>(
+        textEditingController: _busqueda,
+        focusNode: _focoBusqueda,
         displayStringForOption: (d) => '${d['nombre']}',
         optionsBuilder: (v) {
           final q = sinTildes(v.text.trim());

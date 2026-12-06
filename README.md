@@ -233,11 +233,23 @@ En la rama `fase-4-correcciones`.
 | Lo que no cuenta como consulta | «Qué hacer ahora» sobre una respuesta ya dada (firmada por el servidor) y volver a abrir el historial | [`backend/main.py`](backend/main.py), [`pruebas/probar_fase4.py`](pruebas/probar_fase4.py) |
 | Cuentas sin límite | `QMC_CORREOS_SIN_LIMITE`: sin tope diario, mensual ni bolsa, todas las funciones; el tope global de gasto sigue | [`backend/cuentas.py`](backend/cuentas.py) |
 | PDF en la página de la cita | Se abre dentro de la app desde el archivo del teléfono; nunca se sube. En una póliza guardada se pide elegir el PDF una vez, se comprueba que sea el mismo (huella SHA-256) y queda una copia solo en el teléfono | [`movil/lib/visor_pdf.dart`](movil/lib/visor_pdf.dart), [`movil/lib/estado.dart`](movil/lib/estado.dart) |
-| Mapa | Sin lugar por defecto: pide elegir o usar la ubicación. La ubicación llena departamento y distrito (editables); buscador de los 1891 distritos; clínicas como cuadrados con cruz, tú como punto redondo; lista con nombre, distrito y distancia, y cuántas hay en 10 km | [`movil/lib/pantalla_mapa.dart`](movil/lib/pantalla_mapa.dart) |
+| Mapa | Sin lugar por defecto: pide elegir o usar la ubicación. La ubicación llena departamento y distrito (editables); buscador de los 1891 distritos; clínicas como cuadrados con cruz, tú como punto redondo; lista con nombre, distrito y distancia, y cuántas hay en 10 km. Al usar la ubicación o cambiar las listas, el buscador se vacía; «Tú» sale en la leyenda solo si hay ubicación | [`movil/lib/pantalla_mapa.dart`](movil/lib/pantalla_mapa.dart) |
 | Historial | Pestaña propia: las respuestas de la sesión y las de cada póliza guardada, completas y con sus citas, sin costo | [`movil/lib/pantalla_historial.dart`](movil/lib/pantalla_historial.dart) |
-| Inicio | Sin «prueba con un ejemplo»; el campo se vacía al enviar; «Mientras más detalles des, mejor te puedo responder.» junto a «Tu pregunta»; el descargo, al final y en letra grande | [`movil/lib/pantalla_poliza.dart`](movil/lib/pantalla_poliza.dart) |
+| Inicio | Sin «prueba con un ejemplo» (las pólizas de muestra dicen «Usa un condicionado público»); el ejemplo «me robaron las maletas en el aeropuerto, ¿me cubre?» se ve en el campo sin tocarlo; el campo se vacía al enviar; al volver del PDF no se abre el teclado; «Mientras más detalles des, mejor te puedo responder.» junto a «Tu pregunta»; el descargo, al final y en letra grande | [`movil/lib/pantalla_poliza.dart`](movil/lib/pantalla_poliza.dart) |
 | Tableta | En vertical (800×1280) y horizontal (1280×800): sin desbordes, la columna de texto no pasa de 760 puntos | [`movil/test/diseno_test.dart`](movil/test/diseno_test.dart) |
 | Política de privacidad | Página de GitHub Pages con el diseño de la app, generada del .md | [`pruebas/generar_privacidad.py`](pruebas/generar_privacidad.py), [`docs/privacidad.html`](docs/privacidad.html) |
+
+Capturas en la tableta (Galaxy Tab S7 FE, vertical) con la paleta clara, contra un backend local con
+respuestas grabadas: [inicio](docs/capturas/correcciones/tableta_inicio.jpg),
+[respuesta](docs/capturas/correcciones/tableta_respuesta.jpg),
+[detalle y citas](docs/capturas/correcciones/tableta_detalle_citas.jpg),
+[PDF en la página de la cita](docs/capturas/correcciones/tableta_pdf_pagina_cita.jpg),
+[historial](docs/capturas/correcciones/tableta_historial.jpg),
+[mapa](docs/capturas/correcciones/tableta_mapa_distrito.jpg),
+[lista del mapa](docs/capturas/correcciones/tableta_mapa_lista.jpg),
+[cuenta](docs/capturas/correcciones/tableta_cuenta.jpg) y
+[la web](docs/capturas/correcciones/web_respuesta.jpg). La de «Usar mi ubicación» se probó en la
+tableta pero no se guarda: mostraría dónde está quien probó.
 
 **Versionado.** Todas las rutas viven bajo `/v1`. Dentro de `/v1` solo se agregan campos; un
 cambio que rompa clientes va a `/v2` mientras `/v1` sigue respondiendo, hasta que la versión

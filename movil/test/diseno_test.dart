@@ -79,7 +79,9 @@ void main() {
       final e = estado()..poliza = PolizaActual(id: 'chubb_viajes_jetsmart', nombre: 'Chubb', tipo: 'ejemplo');
       await montar(tester, const PantallaPoliza(), e, tamano: tamano);
       expect(tester.takeException(), isNull);
-      expect(find.text('Prueba con un ejemplo:'), findsNothing);
+      expect(find.textContaining(RegExp('prueba con un ejemplo', caseSensitive: false)), findsNothing);
+      // El ejemplo de pregunta se ve sin tocar el campo (antes quedaba tapado por la etiqueta).
+      expect(find.text(Textos.ejemploPregunta), findsOneWidget);
       expect(find.text(Textos.masDetalles), findsOneWidget);
       expect(find.text('Preguntar'), findsOneWidget);
       expect(find.text(Textos.descargoInicio), findsOneWidget);

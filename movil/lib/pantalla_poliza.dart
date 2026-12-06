@@ -246,7 +246,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
               ),
           ],
           const SizedBox(height: 16),
-          const Text('¿No tienes una a mano? Prueba con un ejemplo', style: TextStyle(fontWeight: FontWeight.w700)),
+          const Text('¿No tienes una a mano? Usa un condicionado público', style: TextStyle(fontWeight: FontWeight.w700)),
           const SizedBox(height: 8),
           for (final f in estado.ejemplos)
             _OpcionPoliza(
@@ -281,9 +281,9 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
           maxLines: 6,
           textCapitalization: TextCapitalization.sentences,
           decoration: InputDecoration(
-            labelText: 'Escribe o dicta tu pregunta',
-            floatingLabelBehavior: FloatingLabelBehavior.never,
-            hintText: 'Por ejemplo: me robaron la maleta en el aeropuerto, ¿me cubre?',
+            // Sin labelText: el ejemplo tiene que verse siempre, no solo al tocar el campo.
+            hintText: Textos.ejemploPregunta,
+            hintMaxLines: 3,
             suffixIcon: Padding(
               padding: const EdgeInsets.only(right: 4),
               child: IconButton(

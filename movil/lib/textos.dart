@@ -15,6 +15,7 @@ class Textos {
 
   static const botonPremium = 'Desbloquear funciones premium';
   static const masDetalles = 'Mientras más detalles des, mejor te puedo responder.';
+  static const ejemploPregunta = 'Escribe o dicta tu pregunta. Por ejemplo: me robaron las maletas en el aeropuerto, ¿me cubre?';
   static const funcionesPremium = [
     'Guarda varias pólizas, sin que se borren',
     'Compara tus pólizas: ¿pagas doble?',
