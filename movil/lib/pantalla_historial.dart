@@ -27,19 +27,26 @@ class PantallaHistorial extends StatelessWidget {
               const SizedBox(height: 16),
               Tarjeta(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  const Titulo('En esta sesión', icono: Icons.schedule_rounded),
+                  const Titulo('Tus consultas recientes', icono: Icons.schedule_rounded),
                   const SizedBox(height: 8),
                   if (e.sesion.isEmpty)
                     const Text('Todavía no preguntaste nada. Tus respuestas aparecen aquí.', style: TextStyle(color: Paleta.textoSecundario)),
                   for (final h in e.sesion)
-                    FilaRespuesta(h.respuesta, detalle: '${h.poliza.nombre} · ${_hora(h.hora)}',
+                    FilaRespuesta(h.respuesta, detalle: '${h.poliza.nombre} · ${_cuando(h.hora)}',
                         alTocar: () => abrirRespuesta(context, h.respuesta, h.poliza)),
-                  if (e.sesion.isNotEmpty && !e.conCuenta)
-                    const Padding(
-                      padding: EdgeInsets.only(top: 8),
-                      child: Text('Al cerrar la app se borra. Con una cuenta, las respuestas de tus pólizas guardadas se conservan.',
+                  if (e.sesion.isNotEmpty) ...[
+                    const SizedBox(height: 8),
+                    Wrap(crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, children: [
+                      const Icon(Icons.phone_android_rounded, size: 18, color: Paleta.textoSecundario),
+                      const Text('Solo en este teléfono, ${Estado.diasHistorial} días',
                           style: TextStyle(color: Paleta.textoSecundario, fontSize: 14)),
-                    ),
+                      TextButton.icon(
+                        onPressed: () => _confirmarBorrado(context, e),
+                        icon: const Icon(Icons.delete_outline_rounded),
+                        label: const Text('Borrar historial'),
+                      ),
+                    ]),
+                  ],
                 ]),
               ),
               if (e.conCuenta && e.guardadas.isNotEmpty) ...[
@@ -59,7 +66,29 @@ class PantallaHistorial extends StatelessWidget {
     );
   }
 
-  static String _hora(DateTime t) => '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
+  /// "14:05" si es de hoy; si no, "05/12 14:05".
+  static String _cuando(DateTime t) {
+    final hora = '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
+    final hoy = DateTime.now();
+    if (t.year == hoy.year && t.month == hoy.month && t.day == hoy.day) return hora;
+    return '${t.day.toString().padLeft(2, '0')}/${t.month.toString().padLeft(2, '0')} $hora';
+  }
+
+  static Future<void> _confirmarBorrado(BuildContext context, Estado e) async {
+    final si = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('¿Borrar tu historial?'),
+        content: const Text('Se borran de este teléfono tus consultas recientes y sus conversaciones. '
+            'Las consultas de tus pólizas guardadas siguen en tu cuenta.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Cancelar')),
+          FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Borrar')),
+        ],
+      ),
+    );
+    if (si == true) await e.borrarHistorial();
+  }
 }
 
 class _HistorialGuardada extends StatefulWidget {

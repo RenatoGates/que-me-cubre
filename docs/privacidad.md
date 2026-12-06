@@ -28,9 +28,10 @@ Las condiciones de uso, incluido lo que la app no garantiza, están en los
 - El PDF que subes se procesa en la memoria del servidor. No se escribe en disco ni en
   registros, y se borra de la memoria tras 60 minutos sin uso, cuando lo pides o cuando el
   servidor se reinicia.
-- No se guarda tu pregunta ni la respuesta en el servidor. En la app de Android, las respuestas
-  de la sesión quedan en la memoria del teléfono para que puedas volver a leerlas en
-  "Historial", y se borran al cerrar la app.
+- No se guarda tu pregunta ni la respuesta en el servidor. En la app de Android, tus últimas
+  50 respuestas quedan en tu teléfono, en el almacenamiento privado de la app y sin copia de
+  seguridad, para que puedas volver a leerlas en "Historial" y seguir la conversación aunque
+  cierres la app. No salen del teléfono.
 - Para contar cuántas consultas haces (3 al día y 10 al mes) se guarda un código derivado del
   identificador de tu dispositivo y otro de tu dirección IP, no los valores originales. El de
   la IP cambia cada día.
@@ -130,9 +131,10 @@ Cada proveedor recibe solo lo necesario para su parte del servicio, con o sin cu
 
 ## 5. Cuánto tiempo los guardamos
 
-- Sin cuenta: el PDF, hasta 60 minutos sin uso en la memoria del servidor; el historial de la
-  app de Android, hasta que la cierras; los códigos para contar consultas, los del día hasta
-  el día siguiente y los del mes hasta que empieza el mes siguiente.
+- Sin cuenta: el PDF, hasta 60 minutos sin uso en la memoria del servidor; el historial en tu
+  teléfono, 30 días (o hasta que lo borres con "Borrar historial" o desinstales la app); los
+  códigos para contar consultas, los del día hasta el día siguiente y los del mes hasta que
+  empieza el mes siguiente.
 - En el plan gratuito, la póliza guardada se borra sola a los 14 días de guardarla, con todas
   sus consultas. La app muestra la fecha junto a la póliza. Desde ese día tienes que volver a
   subir el PDF.
@@ -169,6 +171,7 @@ Nacional de Protección de Datos Personales del Ministerio de Justicia y Derecho
 
 Desde "Mi cuenta", en la app o en la web:
 
+- Tu historial en el teléfono: botón "Borrar historial", en "Historial".
 - Una consulta: botón "Borrar" junto a ella.
 - Una póliza guardada, con todo su historial: botón "Borrar esta póliza".
 - Todo: "Borrar mi cuenta y todo". Borra la cuenta, las pólizas, el historial, las sesiones,

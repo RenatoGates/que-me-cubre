@@ -129,4 +129,36 @@ void main() {
     expect(e.turnos(p), isEmpty);
     expect(e.sesion, hasLength(5), reason: 'el historial no se borra al empezar otra conversación');
   });
+
+  test('el historial y la conversación siguen al volver a abrir la app; lo de más de 30 días no', () async {
+    final carpeta = await Directory.systemTemp.createTemp('qmc_historial');
+    addTearDown(() => carpeta.delete(recursive: true));
+    final archivo = File('${carpeta.path}/historial.json');
+    final p = PolizaActual(id: 'chubb_viajes_jetsmart', nombre: 'Chubb', tipo: 'ejemplo', documento: 'chubb_viajes_jetsmart');
+
+    final antes = estado()..archivoHistorial = () async => archivo;
+    antes.elegir(p);
+    antes.registrarRespuesta(p, {'modo': 'completo', 'pregunta': 'a las 2', 'etiqueta_veredicto': 'Cubre con límites', 'razonamiento': 'r1'});
+    antes.registrarRespuesta(p, {'modo': 'completo', 'pregunta': 'y otra', 'etiqueta_veredicto': 'No cubre', 'razonamiento': 'r2'});
+    await antes.escrituraPendiente;
+
+    final despues = estado()..archivoHistorial = () async => archivo; // la app se cerró y se abrió
+    await despues.cargarHistorial();
+    expect(despues.sesion.map((h) => h.respuesta['pregunta']), ['y otra', 'a las 2']);
+    expect(despues.sesion.first.poliza.nombre, 'Chubb');
+    expect(despues.turnos(p).map((t) => t['pregunta']), ['a las 2', 'y otra'], reason: 'la conversación se puede seguir');
+
+    final datos = jsonDecode(archivo.readAsStringSync()) as Map<String, dynamic>;
+    (datos['historial'] as List).last['hora'] = DateTime.now().subtract(const Duration(days: 31)).toIso8601String();
+    archivo.writeAsStringSync(jsonEncode(datos));
+    await despues.cargarHistorial();
+    expect(despues.sesion.map((h) => h.respuesta['pregunta']), ['y otra']);
+
+    await despues.borrarHistorial();
+    await despues.escrituraPendiente;
+    final vacio = estado()..archivoHistorial = () async => archivo;
+    await vacio.cargarHistorial();
+    expect(vacio.sesion, isEmpty);
+    expect(vacio.turnos(p), isEmpty);
+  });
 }
