@@ -1,18 +1,21 @@
-"""Genera la política de privacidad publicada en GitHub Pages desde docs/privacidad.md.
+"""Genera las páginas legales publicadas en GitHub Pages: la política de privacidad
+(docs/privacidad.md) y los términos y condiciones (docs/terminos.md), con el mismo diseño.
 
 GitHub Pages publica la carpeta docs/ de main en https://renatogates.github.io/que-me-cubre/.
-La política vive en /privacidad/ (docs/privacidad/index.html): es la URL para Google Cloud
-(pantalla de consentimiento de OAuth), para la ficha de Google Play y la que muestra la app.
-La dirección vieja, /privacidad.html, queda como redirección. El texto sale solo del .md: si la
-política cambia, se edita el .md (con su fecha) y se vuelve a correr esto.
+- /privacidad/ (docs/privacidad/index.html) y /terminos/ (docs/terminos/index.html): las URL
+  para Google Cloud (pantalla de consentimiento de OAuth), la ficha de Google Play y la app.
+- /privacidad.html, la dirección vieja de la política, queda como redirección.
+- / (docs/index.html): el inicio, con enlaces a las dos.
+El texto sale solo de los .md: si cambian, se editan (con su fecha) y se vuelve a correr esto.
 
-    python pruebas/generar_privacidad.py           # escribe las páginas
-    python pruebas/generar_privacidad.py --revisar # código 1 si las páginas no están al día con el .md
+    python pruebas/generar_paginas.py           # escribe las páginas
+    python pruebas/generar_paginas.py --revisar # código 1 si las páginas no están al día con los .md
 
-Lo que el .md tiene que traer (si falta algo, no genera nada):
+Lo que cada .md tiene que traer (si falta algo, no genera nada):
 - `# Título`, y debajo `Última actualización: DD/MM/AAAA`.
 - Un resumen opcional en líneas que empiezan con `> `.
-- Secciones `## 1. Título` numeradas de corrido; dentro, párrafos, listas de un nivel y `### Subtítulos`.
+- Secciones `## 1. Título` numeradas de corrido; dentro, párrafos, listas de un nivel, `### Subtítulos`
+  y avisos destacados en una línea que empieza con `! `.
 - Al final, después de `---`, el responsable y el contacto.
 """
 
@@ -27,8 +30,15 @@ from comun import RAIZ, utf8
 
 DOCS = RAIZ / "docs"
 BASE = "https://renatogates.github.io/que-me-cubre/"
-URL = BASE + "privacidad/"
-SECCIONES = 10
+REPO = "https://github.com/RenatoGates/que-me-cubre/blob/main/docs/"
+# carpeta → (archivo .md, cuántas secciones, descripción para buscadores, nombre corto)
+DOCUMENTOS = {
+    "privacidad": ("privacidad.md", 10, "Qué datos guarda ¿Qué Cubre?, para qué, con quién los comparte, cuánto tiempo y cómo borrarlos.",
+                   "Política de privacidad"),
+    "terminos": ("terminos.md", 12, "Las condiciones de uso de ¿Qué Cubre?: qué es, qué no garantiza, el pago y tu cuenta.",
+                 "Términos y condiciones"),
+}
+URL = BASE + "privacidad/"  # la de la política, la que piden Google Cloud y Play
 
 
 def slug(texto: str) -> str:
@@ -65,6 +75,9 @@ def bloques(lineas: list[str]) -> str:
         elif s.startswith("### "):
             cerrar()
             partes.append(f"<h3>{en_linea(s[4:])}</h3>")
+        elif s.startswith("! "):
+            cerrar()
+            partes.append(f'<p class="aviso">{en_linea(s[2:])}</p>')
         elif s.startswith("- "):
             if parrafo:
                 cerrar()
@@ -79,7 +92,7 @@ def bloques(lineas: list[str]) -> str:
     return "\n".join(partes)
 
 
-def leer(md: str) -> dict:
+def leer(md: str, archivo: str, n_secciones: int) -> dict:
     """Separa el .md en título, fecha, resumen, secciones y responsable, y comprueba su forma."""
     lineas = md.splitlines()
     titulo = next((l[2:].strip() for l in lineas if l.startswith("# ")), "")
@@ -103,12 +116,12 @@ def leer(md: str) -> dict:
         problemas.append("falta el título (# ...)")
     if not fecha:
         problemas.append("falta «Última actualización: DD/MM/AAAA»")
-    if [s["n"] for s in secciones] != list(range(1, SECCIONES + 1)):
-        problemas.append(f"las secciones tienen que ser 1 a {SECCIONES}, de corrido: {[s['n'] for s in secciones]}")
+    if [s["n"] for s in secciones] != list(range(1, n_secciones + 1)):
+        problemas.append(f"las secciones tienen que ser 1 a {n_secciones}, de corrido: {[s['n'] for s in secciones]}")
     if not any("Responsable" in l for l in pie) or not any("@" in l for l in pie):
         problemas.append("al final, después de ---, faltan el responsable y el correo de contacto")
     if problemas:
-        raise SystemExit("docs/privacidad.md: " + "; ".join(problemas))
+        raise SystemExit(f"docs/{archivo}: " + "; ".join(problemas))
     for s in secciones:
         s["id"] = slug(s["titulo"])
     return {"titulo": titulo, "fecha": fecha, "resumen": resumen, "secciones": secciones, "pie": bloques(pie)}
@@ -144,6 +157,7 @@ a:hover { text-decoration-thickness: 2px; }
 h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.15; margin: 0 0 .75rem; letter-spacing: -.01em; }
 .fecha { display: inline-block; margin: 0 0 1.25rem; padding: .25rem .75rem; border-radius: 999px;
          background: var(--tarjeta); border: 1px solid var(--borde); color: var(--secundario); font-size: .95rem; font-weight: 600; }
+.aviso { padding: .85rem 1.1rem; background: #FFF4E0; border-left: 4px solid #A36200; border-radius: 0 .6rem .6rem 0; font-weight: 600; }
 .resumen { margin: 0; padding: 1rem 1.25rem; background: var(--cita); border-left: 4px solid var(--enlace);
            border-radius: 0 .75rem .75rem 0; font-size: 1.1rem; }
 
@@ -230,7 +244,11 @@ def pagina(titulo: str, descripcion: str, raiz: str, canonica: str, principal: s
 """
 
 
-def politica(d: dict) -> str:
+def documento(d: dict, carpeta: str) -> str:
+    """Una página legal: portada con fecha y resumen, índice con saltos, secciones numeradas y,
+    al final, la fecha y el responsable."""
+    archivo, _, descripcion, _ = DOCUMENTOS[carpeta]
+    otros = " · ".join(f'<a href="../{c}/">{corto}</a>' for c, (_, _, _, corto) in DOCUMENTOS.items() if c != carpeta)
     indice = "\n".join(
         f'<li><a href="#{s["id"]}"><span class="n">{s["n"]}.</span><span>{html.escape(s["titulo"])}</span></a></li>'
         for s in d["secciones"]
@@ -242,10 +260,11 @@ def politica(d: dict) -> str:
         f'<a class="arriba" href="#indice">↑ Volver al índice</a>\n</section>'
         for s in d["secciones"]
     )
+    fecha = f'<time datetime="{"-".join(reversed(d["fecha"].split("/")))}">{d["fecha"]}</time>'
     resumen = f'<p class="resumen">{en_linea(d["resumen"])}</p>' if d["resumen"] else ""
     principal = f"""<div class="contenido portada"><div class="texto">
 <h1>{html.escape(d["titulo"]).replace("¿Qué Cubre?", '<span class="junto">¿Qué Cubre?</span>')}</h1>
-<p class="fecha">Última actualización: <time datetime="{"-".join(reversed(d["fecha"].split("/")))}">{d["fecha"]}</time></p>
+<p class="fecha">Última actualización: {fecha}</p>
 {resumen}
 </div></div>
 <div class="contenido cuerpo">
@@ -258,14 +277,13 @@ def politica(d: dict) -> str:
 <article>
 {secciones}
 <div class="responsable">
+<p><strong>Última actualización:</strong> {fecha}</p>
 {d["pie"]}
 </div>
 </article>
 </div>"""
-    return pagina(d["titulo"], "Qué datos guarda ¿Qué Cubre?, para qué, con quién los comparte, cuánto tiempo y cómo borrarlos.",
-                  "../", URL, principal,
-                  '¿Qué Cubre? · Esta página se genera desde '
-                  '<a href="https://github.com/RenatoGates/que-me-cubre/blob/main/docs/privacidad.md">docs/privacidad.md</a>.')
+    return pagina(d["titulo"], descripcion, "../", BASE + carpeta + "/", principal,
+                  f'¿Qué Cubre? · {otros} · Esta página se genera desde <a href="{REPO}{archivo}">docs/{archivo}</a>.')
 
 
 def inicio() -> str:
@@ -275,11 +293,13 @@ def inicio() -> str:
 exacta de tu documento y su página.</p>
 <ul class="tarjetas">
 <li><a href="privacidad/"><strong>Política de privacidad</strong>Qué datos guarda la app, con quién los comparte y cómo borrarlos.</a></li>
+<li><a href="terminos/"><strong>Términos y condiciones</strong>Qué es la app, qué no garantiza, el pago y tu cuenta.</a></li>
 <li><a href="https://github.com/RenatoGates/que-me-cubre"><strong>Código y documentación</strong>El repositorio del proyecto.</a></li>
 </ul>
 </div></div>"""
     return pagina("¿Qué Cubre?", "¿Qué Cubre?: entiende tu póliza de seguro con la cláusula exacta.", "./", BASE, principal,
-                  '¿Qué Cubre? · <a href="privacidad/">Política de privacidad</a>', volver=False)
+                  '¿Qué Cubre? · <a href="privacidad/">Política de privacidad</a> · <a href="terminos/">Términos y condiciones</a>',
+                  volver=False)
 
 
 def redireccion() -> str:
@@ -302,9 +322,12 @@ def redireccion() -> str:
 
 
 def generar() -> dict[str, str]:
-    d = leer((DOCS / "privacidad.md").read_text(encoding="utf-8"))
+    paginas = {}
+    for carpeta, (archivo, n, _, _) in DOCUMENTOS.items():
+        d = leer((DOCS / archivo).read_text(encoding="utf-8"), archivo, n)
+        paginas[f"{carpeta}/index.html"] = documento(d, carpeta)
     return {
-        "privacidad/index.html": politica(d),
+        **paginas,
         "privacidad.html": redireccion(),
         "index.html": inicio(),
         ".nojekyll": "",  # que Pages sirva los archivos tal cual, sin convertir los .md
@@ -321,7 +344,9 @@ def main() -> int:
     for nombre, texto in paginas.items():
         (DOCS / nombre).parent.mkdir(exist_ok=True)
         (DOCS / nombre).write_text(texto, encoding="utf-8", newline="\n")
-    print(f"escrito {', '.join('docs/' + n for n in paginas)} → {URL}")
+    print(f"escrito {', '.join('docs/' + n for n in paginas)}")
+    for carpeta in DOCUMENTOS:
+        print(f"  {BASE}{carpeta}/")
     return 0
 
 

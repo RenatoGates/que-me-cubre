@@ -109,8 +109,8 @@ def main_() -> int:
         caso("avisos: solo la casilla de consentimiento, con el enlace a la política; nada sobre recuperar la contraseña",
              avisos["consentimiento"] == "Acepto la política de privacidad y que se guarde el texto de mi póliza y mis consultas, "
                                         "que pueden incluir datos de salud."
-             and avisos["politica_privacidad"].endswith("/privacidad/") and set(avisos) == {
-                 "consentimiento", "politica_privacidad", "disponible", "google_disponible"}, avisos)
+             and avisos["politica_privacidad"].endswith("/privacidad/") and avisos["terminos"].endswith("/terminos/")
+             and set(avisos) == {"consentimiento", "politica_privacidad", "terminos", "disponible", "google_disponible"}, avisos)
         r = api.post("/cuenta/registro", json={"correo": "ana@ejemplo.pe", "clave": CLAVE})
         caso("registro sin marcar la casilla de privacidad: se rechaza", r.status_code == 400 and r.json()["detail"]["codigo"] == "falta_consentimiento", r.text[:150])
         r = api.post("/cuenta/registro", json={"correo": "ana@ejemplo.pe", "clave": "corta", "acepto_privacidad": True})

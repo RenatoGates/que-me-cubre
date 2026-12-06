@@ -164,8 +164,9 @@ En [Google Cloud Console](https://console.cloud.google.com/), gratis y sin domin
 1. Crea un proyecto.
 2. *Google Auth Platform > Branding*: nombre de la app «¿Qué Cubre?», tu correo de soporte y,
    como enlace de la política de privacidad, https://renatogates.github.io/que-me-cubre/privacidad/
-   (la página que GitHub Pages publica desde `docs/`; se genera de [`docs/privacidad.md`](docs/privacidad.md)
-   con `python pruebas/generar_privacidad.py`).
+   y, como enlace de las condiciones del servicio, https://renatogates.github.io/que-me-cubre/terminos/
+   (las páginas que GitHub Pages publica desde `docs/`; se generan de [`docs/privacidad.md`](docs/privacidad.md)
+   y [`docs/terminos.md`](docs/terminos.md) con `python pruebas/generar_paginas.py`).
 3. *Audience*: tipo **External**. Mientras esté en «Testing» solo entran los correos que
    agregues como usuarios de prueba (hasta 100); para abrirla a todos, «Publish app». Con
    solo los alcances básicos no hace falta la verificación de Google.
@@ -237,7 +238,8 @@ En la rama `fase-4-correcciones`.
 | Historial | Pestaña propia: las respuestas de la sesión y las de cada póliza guardada, completas y con sus citas, sin costo | [`movil/lib/pantalla_historial.dart`](movil/lib/pantalla_historial.dart) |
 | Inicio | Sin «prueba con un ejemplo» (las pólizas de muestra dicen «Usa un condicionado público»); el ejemplo «me robaron las maletas en el aeropuerto, ¿me cubre?» se ve en el campo sin tocarlo; el campo se vacía al enviar; al volver del PDF no se abre el teclado; «Mientras más detalles des, mejor te puedo responder.» junto a «Tu pregunta»; el descargo, al final y en letra grande | [`movil/lib/pantalla_poliza.dart`](movil/lib/pantalla_poliza.dart) |
 | Tableta | En vertical (800×1280) y horizontal (1280×800): sin desbordes, la columna de texto no pasa de 760 puntos | [`movil/test/diseno_test.dart`](movil/test/diseno_test.dart) |
-| Política de privacidad | Página de GitHub Pages en `/privacidad/` (la vieja `/privacidad.html` redirige), generada del .md: índice con saltos, 10 secciones numeradas, fecha de actualización arriba, responsable y correo al final, paleta clara y ancho de lectura; se revisó en 1280×800 y en celular (375 px, sin desborde) | [`pruebas/generar_privacidad.py`](pruebas/generar_privacidad.py), [`docs/privacidad/index.html`](docs/privacidad/index.html) |
+| Política de privacidad | Página de GitHub Pages en `/privacidad/` (la vieja `/privacidad.html` redirige), generada del .md: índice con saltos, 10 secciones numeradas, fecha de actualización arriba, responsable y correo al final, paleta clara y ancho de lectura; se revisó en 1280×800 y en celular (375 px, sin desborde) | [`pruebas/generar_paginas.py`](pruebas/generar_paginas.py), [`docs/privacidad/index.html`](docs/privacidad/index.html) |
+| Términos y condiciones | Página nueva en `/terminos/` con el mismo diseño y 12 secciones (la limitación de responsabilidad, destacada); enlazada desde la política, el inicio de la página, «Mi cuenta» en la app y el pie de la web. El backend manda su URL (`QMC_TERMINOS_URL`) | [`docs/terminos.md`](docs/terminos.md), [`docs/terminos/index.html`](docs/terminos/index.html) |
 
 Capturas en la tableta (Galaxy Tab S7 FE, vertical) con la paleta clara, contra un backend local con
 respuestas grabadas: [inicio](docs/capturas/correcciones/tableta_inicio.jpg),

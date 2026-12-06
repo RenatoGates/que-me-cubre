@@ -25,3 +25,5 @@ Funciones premium: guarda varias pólizas sin que se borren, compáralas para ve
 y mira la radiografía de cada una.
 
 **Política de privacidad:** https://renatogates.github.io/que-me-cubre/privacidad/
+
+**Términos y condiciones:** https://renatogates.github.io/que-me-cubre/terminos/
