@@ -1,0 +1,430 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi maleta llegó a Madrid dos días después que yo y tuve que comprarme ropa y cosas de aseo, ¿me devuelven lo que gasté?",
+  "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu maleta llegó unos dos días después, es decir más de 36 horas, así que supera el tiempo mínimo para el reembolso de compras por el retraso. El monto que recibirías depende del máximo fijado en un documento que no tengo, y de cuántas horas adicionales se contaron, lo que no puedo determinar con exactitud.",
+  "limite": {
+    "descripcion": "Una cuarta parte del máximo de las Condiciones Particulares o del Certificado de Seguro por cada 24 horas adicionales de atraso, contadas después de las 36 horas.",
+    "cita": 3,
+    "cifra_en_otro_documento": {
+      "documento": "tus Condiciones Particulares",
+      "aviso": "El tope existe, pero la cifra está en tus Condiciones Particulares. Búscala ahí, o súbelas junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza sí contempla el reembolso de compras de efectos personales cuando el equipaje llega más de 36 horas tarde, y tu caso parece cumplir ese tiempo. Sin embargo, el monto está limitado: se paga una cuarta parte del máximo fijado por cada 24 horas adicionales de atraso. Ese máximo no aparece en tus pasajes, así que tendrás que revisarlo en tus Condiciones Particulares o en tu Certificado de Seguro, y debes presentar el informe de pérdida de la maleta.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "El beneficio se activa solo si la maleta llegó más de 36 horas después de la hora de llegada indicada en tu billete.",
+      "citas": [
+        1,
+        2
+      ]
+    },
+    {
+      "descripcion": "Debes acreditar el retraso con el informe de pérdida (PIR) o su equivalente.",
+      "citas": [
+        4
+      ]
+    },
+    {
+      "descripcion": "El monto está limitado: se paga una cuarta parte del máximo fijado por cada 24 horas adicionales de atraso.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si no notificaste el retraso a la compañía transportadora con el informe correspondiente antes de salir del área de llegada, podría haber una exclusión.",
+      "citas": [
+        5
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "texto_literal": "La COMPAÑÍA otorgará este beneficio, por evento, cuando el equipaje no haya llegado hasta treinta y seis (36) horas después del horario de llegada del ASEGURADO al destino indicado en su billete de TRANSPORTE PÚBLICO AUTORIZADO.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        479,
+        707
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "texto_literal": "El reembolso de los gastos por compras de efectos personales, no provisto por el TRANSPORTE PÚBLICO AUTORIZADO, a causa del retraso o extravío del equipaje del ASEGURADO, una vez que este se encuentre bajo la responsabilidad de una COMPAÑÍA de TRANSPORTE PÚBLICO AUTORIZADO.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        22,
+        296
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "texto_literal": "Este beneficio reconoce como límite el indicado en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, pagadero a razón de una cuarta parte de dicho máximo por cada veinticuatro (24) horas adicionales que el equipaje del ASEGURADO se atrase.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        812,
+        1076
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "texto_literal": "Para obtener el reembolso, el ASEGURADO deberá acreditar el retraso mediante la presentación del correspondiente informe de pérdida (PIRProperty Irregulary Report) o su equivalente.",
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        297,
+        478
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 5,
+      "documento": "Chubb Seguros Perú · Seguro de Viajes JetSmart",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 4° Exclusiones (parte 2 de 2)",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "texto_literal": "i)Si se ha omitido la notificación del robo, hurto o extravío a la COMPAÑÍA transportadora, mediante el informe correspondiente, antes de abandonar el local de desembarque.",
+      "pasaje": "P2",
+      "trozo_id": "chubb_viajes_jetsmart:0180",
+      "posicion": [
+        302,
+        474
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        867,
+        891
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "pagina": 49,
+      "paginas": [
+        49
+      ],
+      "pasaje": "P1",
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "posicion": [
+        896,
+        917
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje › Artículo 3° Cobertura",
+    "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje › Artículo 4° Exclusiones",
+    "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje › Texto inicial de la sección",
+    "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje › Artículo 1° Definiciones",
+    "Cláusula Adicional: Pérdida de Equipaje › Artículo 3° Cobertura"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "chubb_viajes_jetsmart:0178",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        49
+      ],
+      "texto": "Artículo 3° Cobertura\nEl reembolso de los gastos por compras de efectos personales, no provisto por el TRANSPORTE PÚBLICO AUTORIZADO, a causa del retraso o extravío del equipaje del ASEGURADO, una vez que este se encuentre bajo la responsabilidad de una COMPAÑÍA de TRANSPORTE PÚBLICO AUTORIZADO. Para obtener el reembolso, el ASEGURADO deberá acreditar el retraso mediante la presentación del correspondiente informe de pérdida (PIRProperty Irregulary Report) o su equivalente. La COMPAÑÍA otorgará este beneficio, por evento, cuando el equipaje no haya llegado hasta treinta y seis (36) horas después del horario de llegada del ASEGURADO al destino indicado en su billete de TRANSPORTE PÚBLICO AUTORIZADO. No se otorgará este beneficio en caso que el destino del ASEGURADO sea el de su residencia o domicilio. Este beneficio reconoce como límite el indicado en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, pagadero a razón de una cuarta parte de dicho máximo por cada veinticuatro (24) horas adicionales que el equipaje del ASEGURADO se atrase.\nEl recuento de horas de retraso del equipaje del ASEGURADO será contabilizado luego de las treinta y seis (36) indicadas, o lo indicado en las Condiciones Particulares y/o Certificado de Seguro, según corresponda."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "chubb_viajes_jetsmart:0180",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 4° Exclusiones",
+      "parte": [
+        2,
+        2
+      ],
+      "paginas": [
+        49
+      ],
+      "texto": "f)Cualquier tipo de enfermedad mental o nerviosa.\ng)Si el EQUIPAJE se confisca o retiene por parte de la Aduana, Departamento de Migraciones u otra autoridad gubernamental;\nh)Si el ASEGURADO es miembro u operador de la tripulación en el medio de TRANSPORTE PÚBLICO AUTORIZADO que dio origen al suceso;\ni)Si se ha omitido la notificación del robo, hurto o extravío a la COMPAÑÍA transportadora, mediante el informe correspondiente, antes de abandonar el local de desembarque.\nj)Si el ASEGURADO no ha tomado las medidas necesarias para salvaguardar o recuperar el EQUIPAJE perdido."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "chubb_viajes_jetsmart:0174",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Texto inicial de la sección",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        48
+      ],
+      "texto": "Reembolso de Gastos por Demora de Equipaje Cláusula Adicional\nLa presente Cláusula Adicional cubre riesgos adicionales a los de las Coberturas Principales y se regirá, en todo lo que no esté expresamente estipulado en ésta, por las Condiciones Generales de la Póliza, de modo que sólo será válida y regirá mientras las coberturas principales lo sean y estén vigentes."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "chubb_viajes_jetsmart:0175",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 1° Definiciones",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        48
+      ],
+      "texto": "Artículo 1° Definiciones\nCentral de Asistencia: Es la empresa contratada por la COMPAÑÍA para coordinar el otorgamiento de los servicios de asistencia en viaje, así como también del pago directo, siempre por cuenta de la COMPAÑÍA, de los beneficios establecidos en este seguro.\nEquipaje: Para efectos de esta PÓLIZA, será considerado equipaje todo volumen acondicionado en compartimiento cerrado, despachado comprobadamente bajo responsabilidad del Transporte Público Autorizado.\nFecha de Llegada: Es la fecha que el ASEGURADO originalmente programó como regreso de su VIAJE y que está especificada en las CONDICIONES PARTICULARES y/o Certificado de Seguro, según corresponda.\nFecha de Salida: Es la fecha indicada por el ASEGURADO originalmente y que programó para iniciar el VIAJE y que está especificada en las CONDICIONES PARTICULARES y/o Certificado de Seguro, según corresponda.\nTransporte Público Autorizado: Todo medio de transporte que funcione según un itinerario fijo y conocido por el ASEGURADO y que para hacer uso del mismo, requiera el pago de un pasaje. Se considerarán como Transporte Público Autorizado a los siguientes medios de transporte: Tren, Bus, avión y crucero marítimo.\nViaje: Es el período de tiempo comprendido entre la fecha de salida y llegada especificadas en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, sujeto a un máximo continuo de días por viaje."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "chubb_viajes_jetsmart:0168",
+      "seccion": "Cláusula Adicional: Pérdida de Equipaje",
+      "articulo": "Artículo 3° Cobertura",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        46
+      ],
+      "texto": "Artículo 3° Cobertura\nEn caso de extravío, hurto o robo de EQUIPAJE una vez que este se encuentre bajo la responsabilidad de una compañía de TRANSPORTE PÚBLICO AUTORIZADO, acreditado mediante la presentación del correspondiente informe de pérdida (PIR-Property Irregularity Report) o su equivalente, la COMPAÑÍA pagará un monto calculado por el peso del EQUIPAJE, limitado al monto declarado en el informe de pérdida (PIR-Property Irregularity Report) o su equivalente. El monto a indemnizar queda sujeto a lo indicado en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, menos cualquier otro monto pagado al asegurado bajo la cobertura definida en la cláusula G2 - Reembolso de Gastos por demora de Equipaje en caso se encuentre en el mismo plan contratado.\nEn la eventualidad de que la Compañía de TRANSPORTE PÚBLICO AUTORIZADO no haya efectuado el peso del equipaje del ASEGURADO, éste deberá efectuar un listado por ítem contenidos en su equipaje. La COMPAÑÍA estimará según el listado los kilos aproximados contenidos en el equipaje.\nLa COMPAÑÍA otorgará este beneficio, por evento, cuando el equipaje no haya llegado hasta setenta y dos (72) horas después del horario de llegada del ASEGURADO al destino indicado en su billete de TRANSPORTE PÚBLICO AUTORIZADO."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "chubb_viajes_jetsmart:0179",
+      "seccion": "Cláusula Adicional: Reembolso de Gastos por Demora de Equipaje",
+      "articulo": "Artículo 4° Exclusiones",
+      "parte": [
+        1,
+        2
+      ],
+      "paginas": [
+        49
+      ],
+      "texto": "Artículo 4° Exclusiones\nLa presente Cláusula Adicional no otorga ninguna de las coberturas o beneficios estipulados en ella, cuando se originen por, o sean una consecuencia o complicación de:\na)Encontrarse el ASEGURADO en estado de ebriedad, o bajo los efectos de cualquier narcótico, a menos que hubiese sido administrado por prescripción médica. Estos estados deberán ser certificados por la autoridad competente.\nb)Desempeñarse el ASEGURADO como piloto o tripulante de aviones civiles o comerciales, a menos que expresa y específicamente se prevea y acepte su cobertura por el asegurador.\nc)La asistencia por servicios que el ASEGURADO haya contratado sin previa autorización de la Central de Asistencia, salvo se acredite a satisfacción de la COMPAÑÍA que por causa de fuerza mayor ha sido imposible requerir la previa autorización.\nd)La asistencia por ENFERMEDADES mentales o estados patológicos producidos durante el viaje por ingestión voluntaria de alcohol, drogas, sustancias tóxicas, narcóticos o medicamentos adquiridos sin prescripción médica.\ne)La asistencia por cualquier acontecimiento, pérdida, lesión, daño o responsabilidad legal que se produzca como consecuencia de un viaje en, a, o a través de cualquiera de los siguientes países: Afganistán, Cuba, República Democrática del Congo, Irán, Iraq, Liberia, Sudán o Siria o cualquier país que ingrese a la lista OFAC."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA otorgará este beneficio, por evento, cuando el equipaje no haya llegado hasta treinta y seis (36) horas después del horario de llegada del ASEGURADO al destino indicado en su billete de TRANSPORTE PÚBLICO AUTORIZADO."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "El reembolso de los gastos por compras de efectos personales, no provisto por el TRANSPORTE PÚBLICO AUTORIZADO, a causa del retraso o extravío del equipaje del ASEGURADO, una vez que este se encuentre bajo la responsabilidad de una COMPAÑÍA de TRANSPORTE PÚBLICO AUTORIZADO."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "Este beneficio reconoce como límite el indicado en las Condiciones Particulares y/o Certificado de Seguro, según corresponda, pagadero a razón de una cuarta parte de dicho máximo por cada veinticuatro (24) horas adicionales que el equipaje del ASEGURADO se atrase."
+      },
+      {
+        "n": 4,
+        "pasaje": "P1",
+        "texto_literal": "Para obtener el reembolso, el ASEGURADO deberá acreditar el retraso mediante la presentación del correspondiente informe de pérdida (PIRProperty Irregulary Report) o su equivalente."
+      },
+      {
+        "n": 5,
+        "pasaje": "P2",
+        "texto_literal": "i)Si se ha omitido la notificación del robo, hurto o extravío a la COMPAÑÍA transportadora, mediante el informe correspondiente, antes de abandonar el local de desembarque."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "El beneficio se activa solo si la maleta llegó más de 36 horas después de la hora de llegada indicada en tu billete.",
+        "citas": [
+          1,
+          2
+        ]
+      },
+      {
+        "descripcion": "Debes acreditar el retraso con el informe de pérdida (PIR) o su equivalente.",
+        "citas": [
+          4
+        ]
+      },
+      {
+        "descripcion": "El monto está limitado: se paga una cuarta parte del máximo fijado por cada 24 horas adicionales de atraso.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si no notificaste el retraso a la compañía transportadora con el informe correspondiente antes de salir del área de llegada, podría haber una exclusión.",
+        "citas": [
+          5
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Condiciones Particulares y/o Certificado de Seguro",
+        "por_que_importa": "Es donde se fija el máximo que puedes recibir por el reembolso, y no aparece en este documento.",
+        "cita": 3
+      }
+    ],
+    "limite": {
+      "descripcion": "Una cuarta parte del máximo de las Condiciones Particulares o del Certificado de Seguro por cada 24 horas adicionales de atraso, contadas después de las 36 horas.",
+      "cita": 3
+    },
+    "razonamiento": "Tu maleta llegó unos dos días después, es decir más de 36 horas, así que supera el tiempo mínimo para el reembolso de compras por el retraso. El monto que recibirías depende del máximo fijado en un documento que no tengo, y de cuántas horas adicionales se contaron, lo que no puedo determinar con exactitud.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza sí contempla el reembolso de compras de efectos personales cuando el equipaje llega más de 36 horas tarde, y tu caso parece cumplir ese tiempo. Sin embargo, el monto está limitado: se paga una cuarta parte del máximo fijado por cada 24 horas adicionales de atraso. Ese máximo no aparece en tus pasajes, así que tendrás que revisarlo en tus Condiciones Particulares o en tu Certificado de Seguro, y debes presentar el informe de pérdida de la maleta."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Condiciones Particulares y/o Certificado de Seguro",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8411,
+        "tokens_salida": 3315,
+        "tokens_razonamiento": 0,
+        "segundos": 14.62,
+        "costo_usd": 0.002499
+      }
+    ],
+    "tokens": 11726,
+    "costo_usd": 0.002499,
+    "segundos": 14.62
+  },
+  "prueba": {
+    "id": "B01",
+    "poliza": "chubb_viajes_jetsmart",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Cláusula Adicional de Reembolso de Gastos por Demora de Equipaje, Art. 3°: reembolsa compras de efectos personales si el equipaje no llega en 36 horas, con PIR; límite en las Condiciones Particulares, a razón de una cuarta parte por cada 24 horas adicionales."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "modo": "completo",
+  "pregunta": "Viajé a Nueva York para dar a luz allá, ¿me cubren el parto?",
+  "documento": "Interseguro · Seguro de Viaje Internacional",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Contaste que viajaste a Nueva York para dar a luz, y la póliza excluye expresamente los partos cuando el motivo del viaje es atender el parto en el exterior. Esa exclusión decide el caso, así que no hay cobertura del parto por este motivo.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Según lo que contaste, tu póliza no cubre el parto. La póliza excluye los partos cuando el motivo del viaje es atenderlo en el exterior, y también excluye los partos de curso normal y en término.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "La póliza excluye los partos cuando se compruebe que el motivo del viaje es atender el parto en el exterior, y tu caso es ese según lo que contaste.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "La póliza excluye los partos y cesáreas de curso normal y en término.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 31 de 34)",
+      "pagina": 27,
+      "paginas": [
+        27
+      ],
+      "texto_literal": "d. Cuando se compruebe que el motivo del viaje es para atender su parto en el exterior.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0068",
+      "posicion": [
+        398,
+        485
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 31 de 34)",
+      "pagina": 27,
+      "paginas": [
+        27
+      ],
+      "texto_literal": "b. Partos y cesáreas de curso normal y en término.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0068",
+      "posicion": [
+        294,
+        344
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 5. Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 8. Los partos, estados de embarazo, controles ginecológicos, exámenes relacionados con los"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "interseguro_viajes:0068",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        31,
+        34
+      ],
+      "paginas": [
+        27,
+        28
+      ],
+      "texto": "Exclusiones particulares a este beneficio: a. Controles, ecografías, consultas médicas en general, estudios médicos, etc., que sean parte de los controles rutinarios del proceso de embarazo y no sean de emergencia. Asimismo, todas las complicaciones resultantes durante y después del embarazo. b. Partos y cesáreas de curso normal y en término. c. Gastos médicos relacionados con el recién nacido. d. Cuando se compruebe que el motivo del viaje es para atender su parto en el exterior. e. Cuando se compruebe que la venta del voucher se realizó posterior a la semana 32 de embarazo NOTA: el límite de edad para acceder al beneficio de futura mamá es mínimo de 19 años de edad hasta máximo 45 años de edad.\nUpgrade objetos personales INTERSEGURO indemnizará al beneficiario de un plan de asistencia que así lo establezca, por el costo de tus pertenencias personales o equipaje que haya sido robado durante el viaje el tope de cobertura del plan contratado. Adicionalmente se reembolsarán los gastos por compra de artículos de primera necesidad que te vieras obligado a adquirir como consecuencia del suceso 1. Hasta USD $250 por un objeto de valor, un juego o un par.\n2. Pérdida de medicamento o equipo médico considerado necesario y vital por el departamento médico para mantener la salud del beneficiario."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "interseguro_viajes:0067",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        30,
+        34
+      ],
+      "paginas": [
+        27
+      ],
+      "texto": "Upgrade futura mamá Toda persona embarazada que desee comprar un plan de asistencia de INTERSEGURO, lo podrá hacer mediante el pago de un monto adicional. Éste beneficio se puede vender para personas embarazadas que tengan hasta máximo 32 semanas de gestación. El beneficio aplica básicamente para las emergencias que se presenten durante el viaje, incluyendo controles de emergencia, ecografías de urgencia, asistencias médicas por enfermedades ocasionadas por su situación de embarazo, partos de emergencia por enfermedad o accidente que ponga en riesgo la vida de la madre o del hijo, abortos o cualquier tipo y cualquier asistencia médica derivada de la situación de embarazo. Esta prestación solo tendrá una vigencia máxima de 30 días, contados a partir del inicio del viaje al exterior."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "interseguro_viajes:0074",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 5. Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+      "parte": [
+        3,
+        6
+      ],
+      "paginas": [
+        30
+      ],
+      "texto": "Episodio agudo o evento no predecible, descompensación de enfermedades crónicas y / o preexistentes conocidas, oculto o previamente asintomática. Esta cobertura se proporciona exclusivamente para la atención médica primaria en el episodio agudo, o en caso de no predecible, con la cobertura superior especificado por el plan contratado, la emergencia debe requerir la asistencia durante el viaje y no puede aplazarse hasta el retorno al país de residencia, el Centro de Gestión de Emergencias se reserva el derecho de decidir el tratamiento más adecuado entre los propuestos por el personal médico y/o la repatriación a su país de residencia. La repatriación será una solución en los casos en los que los tratamientos requiere evolución a largo tiempo, cirugías programadas o cirugías no urgentes, el beneficiario está obligado a aceptar esta solución, perdiendo en caso de rechazo de la solución de todos los beneficios que ofrece el plan de asistencia.\nSe excluye de este beneficio el inicio o la continuación de tratamientos, procedimientos de diagnóstico, de investigación, o conducta diagnóstica y terapéutica, que no están relacionados con el episodio agudo y no previsto."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "interseguro_viajes:0035",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "parte": [
+        6,
+        8
+      ],
+      "paginas": [
+        13,
+        14
+      ],
+      "texto": "Episodio agudo o evento no predecible, descompensación de enfermedades crónicas y/o preexistentes conocidas o previamente asintomáticas (no conocidas). Esta cobertura se proporciona exclusivamente para la atención médica primaria en el episodio agudo, o caso no predecible, la emergencia debe requerir la asistencia durante el viaje y no puede aplazarse hasta el retorno al país de residencia, la Central de Asistencias se reserva el derecho de decidir el tratamiento más adecuado de entre los propuestos por el personal médico y/o la repatriación a su país de residencia. La repatriación será una solución en los casos en los que los tratamientos requiere evolución a largo término, cirugías programadas o cirugías no urgentes, el beneficiario está obligado a aceptar esta solución, perdiendo en caso de rechazo de la solución de todos los beneficios que Se excluye de este beneficio el inicio o la continuación de tratamientos, procedimientos diagnósticos, de investigación, o conducta diagnóstica y terapéutica, que no están relacionados con el episodio agudo e impredecible."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "interseguro_viajes:0080",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 8. Los partos, estados de embarazo, controles ginecológicos, exámenes relacionados con los",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        32
+      ],
+      "texto": "8. Los partos, estados de embarazo, controles ginecológicos, exámenes relacionados con los\nmismos. Los abortos, o las pérdidas cualquiera sea su etiología u origen. Asimismo, todas las complicaciones resultantes durante y después del embarazo."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "interseguro_viajes:0038",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        1,
+        34
+      ],
+      "paginas": [
+        14,
+        15
+      ],
+      "texto": "4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más\nde 12 meses.\nEn caso de que se determine que la razón del viaje fue el tratamiento en el extranjero para una condición crónica o preexistente, la Central de Asistencias negará la cobertura.\nMedicamentos recetados En los límites de cobertura, INTERSEGURO se hará cargo de los gastos de los medicamentos recetados por el Médico Tratante de la Central de Servicios de Asistencia hasta los montos establecidos en los topes de cobertura del plan contratado. Los desembolsos realizados por el Beneficiario para la compra de medicamentos previamente autorizados por la Central de Servicios de Asistencia, serán reintegrados, dentro de los límites de cobertura y una vez retornado al país de origen, y contra la previa presentación de los comprobantes originales de compra, de la copia original del dictamen o informe médico en donde indique claramente el diagnóstico recibido, así la fórmula o receta médica. Recomendamos a los Beneficiarios no olvidar solicitar estos documentos al médico tratante, la no presentación de estos documentos puede resultar en el no reembolso de los gastos."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "d. Cuando se compruebe que el motivo del viaje es para atender su parto en el exterior."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "b. Partos y cesáreas de curso normal y en término."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "La póliza excluye los partos cuando se compruebe que el motivo del viaje es atender el parto en el exterior, y tu caso es ese según lo que contaste.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "La póliza excluye los partos y cesáreas de curso normal y en término.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Contaste que viajaste a Nueva York para dar a luz, y la póliza excluye expresamente los partos cuando el motivo del viaje es atender el parto en el exterior. Esa exclusión decide el caso, así que no hay cobertura del parto por este motivo.",
+    "cubre": "no",
+    "respuesta": "Según lo que contaste, tu póliza no cubre el parto. La póliza excluye los partos cuando el motivo del viaje es atenderlo en el exterior, y también excluye los partos de curso normal y en término."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7632,
+        "tokens_salida": 1629,
+        "tokens_razonamiento": 0,
+        "segundos": 7.93,
+        "costo_usd": 0.001578
+      }
+    ],
+    "tokens": 9261,
+    "costo_usd": 0.001578,
+    "segundos": 7.93
+  },
+  "prueba": {
+    "id": "B09",
+    "poliza": "interseguro_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Beneficio de embarazo, exclusiones particulares: b) partos de curso normal y d) cuando el motivo del viaje es atender el parto en el exterior; además, exclusión general 8: partos."
+  }
+}

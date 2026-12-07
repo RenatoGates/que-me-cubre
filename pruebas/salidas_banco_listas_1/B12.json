@@ -1,0 +1,319 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi vuelo de línea se demoró 7 horas y no tenía otra forma de viajar; gasté en comida y hotel, ¿me reembolsan?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "si",
+  "etiqueta_veredicto": "Cubre",
+  "razonamiento": "Tu vuelo de línea regular se demoró más de seis horas y no tuviste otra alternativa de transporte en esas seis horas, que es lo que pide la cobertura de reembolso por vuelo demorado. Esta cobertura depende de que la cláusula haya sido contratada y indicada en tu Solicitud-Certificado, que no está en los pasajes que tengo.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Según tu póliza, sí te reembolsan los gastos de comida, hotel y comunicaciones durante la demora de tu vuelo, porque la demora superó las seis horas y no tuviste otra alternativa de transporte. Debes presentar comprobantes de esos gastos y comunicarte con la central de asistencia apenas se confirme la demora. Para confirmar que esta cobertura fue contratada, revisa que aparezca en tu Solicitud-Certificado.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "El vuelo debe ser de línea aérea regular y estar demorado por más de seis horas.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "No debe haber otra alternativa de transporte dentro de las seis horas desde la hora de partida programada del vuelo original.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Debes presentar comprobantes fehacientes de los gastos de comidas, hotelería y comunicaciones realizados durante la demora.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Debes comunicarte con la central inmediatamente después de confirmarse la demora.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Esta cobertura aplica solo si en tu Solicitud-Certificado se indicó específicamente la cláusula de reembolso por vuelo demorado, pagando la prima adicional.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "Solicitud-Certificado",
+      "por_que_importa": "Para saber si esta cláusula adicional fue contratada, debes revisar que aparezca indicada en ese documento.",
+      "cita": 3
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 15 de 35)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "LA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0059",
+      "posicion": [
+        209,
+        611
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 15 de 35)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "Para acceder a este beneficio, EL ASEGURADO deberá comunicarse, inmediatamente después de confirmarse la demora o cancelación de su vuelo original, con la central de LA COMPAÑÍA sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56(22) 340 7000 (opción 2), las veinticuatro",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0059",
+      "posicion": [
+        612,
+        908
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 14 de 35)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "REEMBOLSO DE GASTOS POR VUELO DEMORADO (MÁS DE 6 HORAS) O CANCELADO En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.",
+      "pasaje": "P3",
+      "trozo_id": "mapfre_viajes:0058",
+      "posicion": [
+        1120,
+        1380
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0059",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        15,
+        35
+      ],
+      "paginas": [
+        29
+      ],
+      "texto": "Las Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original.\nPara acceder a este beneficio, EL ASEGURADO deberá comunicarse, inmediatamente después de confirmarse la demora o cancelación de su vuelo original, con la central de LA COMPAÑÍA sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56(22) 340 7000 (opción 2), las veinticuatro\n(24) horas del día y los trescientos sesenta y cinco (365) días del año, de forma posterior deberá a LA COMPAÑÍA, el original de la constancia escrita de la línea aérea que certifique la demora o cancelación sufrida."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0070",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        26,
+        35
+      ],
+      "paginas": [
+        33
+      ],
+      "texto": "En el evento de producirse una demora en la localización del equipaje del ASEGURADO durante el transporte internacional en avión de línea aérea regular, y siempre que éste se hubiere consignado en el mismo vuelo de EL ASEGURADO; LA COMPAÑÍA reembolsará al ASEGURADO, hasta el monto indicado en su póliza, por gastos derivados de la compra de artículos de primera necesidad efectuados en el lapso de la demora en la localización de su equipaje y únicamente si éste no es encontrado dentro de las treinta y seis (36) horas siguientes contadas a partir del momento de recibir LA COMPAÑÍA la notificación de la falta de dicho equipaje.\nProcedimiento:\nSe entenderá por artículos de primera necesidad aquellos elementos básicos e indispensables de vestimenta y aseo que le permitan al ASEGURADO superar momentáneamente la situación de emergencia.\nPara estos efectos, sólo se reembolsará los gastos asociados a una muda básica de ropa y los artículos mínimos de aseo personal. Quedará expresamente excluido de reembolso cualquier otro artículo que no cumpla estos criterios.\nLA COMPAÑÍA se reserva el derecho a calificar la efectividad de tratarse de artículos de primera necesidad antes de proceder al reembolso de los gastos asociados a éstos.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0058",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        14,
+        35
+      ],
+      "paginas": [
+        28,
+        29
+      ],
+      "texto": "TRANSMISIÓN DE MENSAJES URGENTES En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nDurante el viaje de EL ASEGURADO, LA COMPAÑÍA se encargará de transmitir los mensajes urgentes y justificados, relativos a cualquiera de los eventos objeto de las prestaciones contempladas en las Condiciones Generales de la póliza y de sus Cláusulas Adicionales contratadas por servicios de asistencia.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza.\nPara hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nREEMBOLSO DE GASTOS POR VUELO DEMORADO (MÁS DE 6 HORAS) O CANCELADO En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0069",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        25,
+        35
+      ],
+      "paginas": [
+        32,
+        33
+      ],
+      "texto": "• Que Ia faIta de IocaIización deI equipaje haya sido informada por eI ASEGURADO a LA COMPAÑÍA antes de abandonar eI aeropuerto en que se constató dicha faIta, o en su defecto en eI pIazo máximo de seis (06) horas.\n• Que Ia Iínea aérea se haya hecho cargo de su responsabiIidad por Ia pérdida deI mencionado equipaje y haya abonado aI ASEGURADO Ia indemnización correspondiente prevista por Ia compañía aérea. EI ASEGURADO deberá probar Ia aceptación de responsabiIidad de Ia Iínea aérea mediante Ia presentación de comprobantes fehacientes.\n• EI ASEGURADO deberá presentarse en Ias oficinas de LA COMPAÑIA deI país emisor, y compIetar Ia soIicitud de compensación, con Ia documentación compIeta, según consta en eI párrafo \"Documentación necesaria\".\nCOMPENSACIÓN POR DEMORA EN LA LOCALIZACIÓN DEL EQUIPAJE EN VUELO REGULAR En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:"
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0064",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        20,
+        35
+      ],
+      "paginas": [
+        31
+      ],
+      "texto": "• Copia del Formulario P.I.R. (Property Irregularity Report).\n• Copia del Pasaporte, sólo de la parte donde figuren los datos personales.\n• Copia de los Pasajes aéreos.\n• Comprobantes originales de los gastos efectuados (para la reembolso de gastos por demora en la localización del equipaje)."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "LA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Para acceder a este beneficio, EL ASEGURADO deberá comunicarse, inmediatamente después de confirmarse la demora o cancelación de su vuelo original, con la central de LA COMPAÑÍA sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56(22) 340 7000 (opción 2), las veinticuatro"
+      },
+      {
+        "n": 3,
+        "pasaje": "P3",
+        "texto_literal": "REEMBOLSO DE GASTOS POR VUELO DEMORADO (MÁS DE 6 HORAS) O CANCELADO En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "El vuelo debe ser de línea aérea regular y estar demorado por más de seis horas.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "No debe haber otra alternativa de transporte dentro de las seis horas desde la hora de partida programada del vuelo original.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Debes presentar comprobantes fehacientes de los gastos de comidas, hotelería y comunicaciones realizados durante la demora.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Debes comunicarte con la central inmediatamente después de confirmarse la demora.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Esta cobertura aplica solo si en tu Solicitud-Certificado se indicó específicamente la cláusula de reembolso por vuelo demorado, pagando la prima adicional.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Solicitud-Certificado",
+        "por_que_importa": "Para saber si esta cláusula adicional fue contratada, debes revisar que aparezca indicada en ese documento.",
+        "cita": 3
+      }
+    ],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu vuelo de línea regular se demoró más de seis horas y no tuviste otra alternativa de transporte en esas seis horas, que es lo que pide la cobertura de reembolso por vuelo demorado. Esta cobertura depende de que la cláusula haya sido contratada y indicada en tu Solicitud-Certificado, que no está en los pasajes que tengo.",
+    "cubre": "si",
+    "respuesta": "Según tu póliza, sí te reembolsan los gastos de comida, hotel y comunicaciones durante la demora de tu vuelo, porque la demora superó las seis horas y no tuviste otra alternativa de transporte. Debes presentar comprobantes de esos gastos y comunicarte con la central de asistencia apenas se confirme la demora. Para confirmar que esta cobertura fue contratada, revisa que aparezca en tu Solicitud-Certificado."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7534,
+        "tokens_salida": 1223,
+        "tokens_razonamiento": 0,
+        "segundos": 4.97,
+        "costo_usd": 0.001365
+      }
+    ],
+    "tokens": 8757,
+    "costo_usd": 0.001365,
+    "segundos": 4.97
+  },
+  "prueba": {
+    "id": "B12",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Reembolso de gastos por vuelo demorado o cancelado: más de 6 horas sin otra alternativa, contra comprobantes, comunicándose de inmediato con la central; con un límite máximo según la Solicitud-Certificado."
+  }
+}

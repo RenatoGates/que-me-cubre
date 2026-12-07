@@ -4,6 +4,11 @@ Cada artículo (o numeral) de la póliza es un trozo. Si pasa de MAX_CARACTERES 
 límites de párrafo, o de línea si un párrafo es muy largo, y cada parte conserva la
 etiqueta de su artículo ("Artículo 5° Exclusiones, parte 2 de 3").
 
+Las listas largas (8 o más ítems cortos, separados por «;» o en líneas a), b), 1.…) se
+parten más chico, de a unos pocos ítems: en un trozo con 40 deportes excluidos, el
+embedding de «buceo» se diluye (Mapfre, Art. 3°: puesto 36 de 67 para «me lesioné haciendo
+buceo»). Cada pedazo conserva su artículo; las demás partes llegan como continuación.
+
 Cada trozo guarda en qué carácter empieza cada página (`segmentos`), de modo que la página
 de una cita se calcula a partir del texto citado y nunca la decide el modelo.
 """
@@ -17,6 +22,11 @@ from ai.extraccion import Bloque, Linea
 
 MAX_CARACTERES = 1400
 MIN_ULTIMA_PARTE = 250  # una cola más corta que esto se une a la parte anterior
+LISTA_MIN_ITEMS = 8  # desde cuántos ítems cortos un trozo es una lista larga
+LISTA_LARGO_ITEM = 160  # largo medio máximo de sus ítems
+LISTA_MAX_CARACTERES = 350  # cada pedazo de una lista larga
+_SEPARA_ITEMS = re.compile(r";\s+|\n(?=\(?[a-z0-9]{1,2}[\).]\s|[•\-–]\s|[ivx]{1,4}\)\s)")
+_TRAS_PUNTO_Y_COMA = re.compile(r"(?<=;)\s+")
 
 _RE_INICIO_ITEM = re.compile(
     r"^(\(?[a-z]{1,2}\)|\(?\d{1,2}\)|[•\-–]\s?|\d{1,2}(\.\d{1,2})+\.?|[ivx]{1,4}\)|[A-Z]\))"
@@ -178,6 +188,55 @@ def _empaquetar(unidades: list[list[list[Linea]]]) -> list[list[list[Linea]]]:
     return grupos
 
 
+def es_lista_larga(texto: str) -> bool:
+    items = [s for s in _SEPARA_ITEMS.split(texto) if len(s.strip()) >= 3]
+    return len(items) >= LISTA_MIN_ITEMS and sum(map(len, items)) / len(items) <= LISTA_LARGO_ITEM
+
+
+def _partir_lista(grupo: list[list[Linea]]) -> list[list[list[Linea]]]:
+    """Una lista larga en pedazos de hasta LISTA_MAX_CARACTERES, cortando entre ítems: al
+    empezar un párrafo (a), b)…) o después de un «;» (dentro de una línea también)."""
+    items: list[tuple[int, list[Linea]]] = []  # (párrafo, líneas del ítem)
+    for n, par in enumerate(grupo):
+        actual: list[Linea] = []
+        for ln in par:
+            for k, pedazo in enumerate(_TRAS_PUNTO_Y_COMA.split(ln.texto)):
+                if k > 0 and actual:
+                    items.append((n, actual))
+                    actual = []
+                if pedazo.strip():
+                    actual.append(Linea(pedazo, ln.pagina, ln.indice))
+            if actual and actual[-1].texto.rstrip().endswith(";"):
+                items.append((n, actual))
+                actual = []
+        if actual:
+            items.append((n, actual))
+    piezas: list[list[tuple[int, list[Linea]]]] = []
+    tam = 0
+    for n, lineas in items:
+        largo = sum(len(ln.texto) + 1 for ln in lineas)
+        if piezas and tam + largo <= LISTA_MAX_CARACTERES:
+            piezas[-1].append((n, lineas))
+            tam += largo
+        else:
+            piezas.append([(n, lineas)])
+            tam = largo
+    if len(piezas) > 1 and sum(len(ln.texto) for _, ls in piezas[-1] for ln in ls) < MIN_ULTIMA_PARTE // 2:
+        piezas[-2].extend(piezas.pop())
+    salida = []
+    for pieza in piezas:  # los ítems del mismo párrafo vuelven a ir juntos, como una línea partida
+        parrafos: list[list[Linea]] = []
+        anterior = None
+        for n, lineas in pieza:
+            if n == anterior:
+                parrafos[-1].extend(lineas)
+            else:
+                parrafos.append(list(lineas))
+            anterior = n
+        salida.append(parrafos)
+    return salida
+
+
 # ---------------------------------------------------------------------------
 # API pública
 # ---------------------------------------------------------------------------
@@ -194,6 +253,7 @@ def trocear(bloques: list[Bloque], doc_id: str, documento: str) -> list[Trozo]:
         # El encabezado ("Artículo 3° Cobertura") es su propio párrafo, no se pega al texto.
         parrafos = ([encabezado] if encabezado else []) + _parrafos(cuerpo)
         grupos = _empaquetar(_unidades(parrafos))
+        grupos = [p for g in grupos for p in (_partir_lista(g) if es_lista_larga(_componer(g)[0]) else [g])]
         for n, grupo in enumerate(grupos, start=1):
             texto, segmentos = _componer(grupo)
             trozos.append(

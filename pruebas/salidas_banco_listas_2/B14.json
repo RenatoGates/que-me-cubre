@@ -1,0 +1,483 @@
+{
+  "modo": "completo",
+  "pregunta": "En Cancún me dio un dolor de muela muy fuerte y tuve que ir al dentista de urgencia, ¿me cubre?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Como el dolor de muela fue urgente durante el viaje, la póliza cubre atención odontológica de urgencia, pero tiene un límite máximo que depende de la Solicitud-Certificado y no está en los pasajes revisados, por lo que el monto es incierto. Tampoco sabemos si la causa fue caries, lo que quedaría excluido.",
+  "limite": {
+    "descripcion": "Hasta un límite máximo que depende de la Solicitud-Certificado, cuyo monto no aparece en los pasajes.",
+    "cita": 4,
+    "cifra_en_otro_documento": {
+      "documento": "tu Solicitud-Certificado",
+      "aviso": "El tope existe, pero la cifra está en tu Solicitud-Certificado. Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza cubre la atención dental de urgencia durante el viaje por dolores intensos o infecciones. Esa cobertura tiene un límite máximo que depende de tu Solicitud-Certificado, y el monto no aparece en los textos que tengo. Debes llamar sin costo a la central de asistencia las 24 horas, y la atención por caries no está cubierta.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza cubre la atención dental de urgencia durante el viaje por dolores intensos o infecciones."
+  },
+  "condiciones": [
+    {
+      "descripcion": "La atención odontológica tiene que ser de urgencia por dolor intenso, infección u otro imprevisto; la cobertura de la muela es solo para ese tipo de atención.",
+      "citas": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "descripcion": "Debes comunicarte a la central de asistencia sin costo, las 24 horas, al número indicado en la póliza, para que la compañía brinde la atención.",
+      "citas": [
+        5
+      ]
+    },
+    {
+      "descripcion": "Si la atención es por proveedor en la zona, debes usar los centros en convenio, cubiertos al 100%.",
+      "citas": [
+        7
+      ]
+    },
+    {
+      "descripcion": "Los reembolsos dependen de cumplir el procedimiento de aviso de siniestro.",
+      "citas": [
+        6
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Las curaciones por tratamiento de caries no están cubiertas.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la muela tenía una enfermedad odontológica preexistente, esa parte no estaría cubierta.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 10 de 35)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "ASISTENCIA ODONTOLÓGICA DE URGENCIA POR ENFERMEDAD NO PREEXISTENTE En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0054",
+      "posicion": [
+        198,
+        457
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 10 de 35)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "LA COMPAÑÍA brindará a EL ASEGURADO atención odontológica en el transcurso del viaje siempre que sean derivadas de urgencias por dolores intensos, infecciones, o cualquier otro imprevisto.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0054",
+      "posicion": [
+        667,
+        855
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 10 de 35)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "Esta cobertura excluye curaciones por tratamiento de caries y toda enfermedad odontológica preexistente.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0054",
+      "posicion": [
+        856,
+        960
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 10 de 35)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "Este beneficio se brinda de acuerdo a la Solicitud-Certificado, hasta un límite máximo.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0054",
+      "posicion": [
+        961,
+        1048
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 5,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 10 de 35)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "La cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0054",
+      "posicion": [
+        1049,
+        1358
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 6,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS (parte 9 de 12)",
+      "pagina": 13,
+      "paginas": [
+        13,
+        14
+      ],
+      "texto_literal": "En caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura.",
+      "pasaje": "P4",
+      "trozo_id": "mapfre_viajes:0031",
+      "posicion": [
+        481,
+        590
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 7,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS (parte 9 de 12)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA.",
+      "pasaje": "P4",
+      "trozo_id": "mapfre_viajes:0031",
+      "posicion": [
+        0,
+        254
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 8,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 3°.- EXCLUSIONES: (parte 10 de 11)",
+      "pagina": 10,
+      "paginas": [
+        10
+      ],
+      "texto_literal": "w) L o s t r a t a m i e n t o s o d o n t o l ó g i c o s , o f t a l m o l ó g i c o s u otorrinolaringológicos, salvo la atención de urgencia descrita en las presentes Condiciones Generales.",
+      "pasaje": "P2",
+      "trozo_id": "mapfre_viajes:0021",
+      "posicion": [
+        298,
+        491
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+    "CONDICIONES GENERALES › Art. 3°.- EXCLUSIONES:",
+    "CONDICIONES GENERALES › Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0054",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        10,
+        35
+      ],
+      "paginas": [
+        24,
+        25
+      ],
+      "texto": "• Copia simple del DNI o carnet de extranjería de EL ASEGURADO, en caso EL BENEFICIARIO cuente con éste.\n• Original del billete aéreo (clase turista), que acredite el costo de traslado del féretro.\nASISTENCIA ODONTOLÓGICA DE URGENCIA POR ENFERMEDAD NO PREEXISTENTE En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA brindará a EL ASEGURADO atención odontológica en el transcurso del viaje siempre que sean derivadas de urgencias por dolores intensos, infecciones, o cualquier otro imprevisto.\nEsta cobertura excluye curaciones por tratamiento de caries y toda enfermedad odontológica preexistente.\nEste beneficio se brinda de acuerdo a la Solicitud-Certificado, hasta un límite máximo.\nLa cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0021",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 3°.- EXCLUSIONES:",
+      "parte": [
+        10,
+        11
+      ],
+      "paginas": [
+        10,
+        11
+      ],
+      "texto": "v) Prótesis y similares: Gastos de prótesis, órtesis, síntesis o ayudas mecánicas de todo tipo, ya sean de uso interno o externo, incluyendo pero no limitados a: artículos de ortopedia, prótesis dentales, audífonos, anteojos, lentes de contacto, férulas, muletas, nebulizadores, respiradores, etc.\nw) L o s t r a t a m i e n t o s o d o n t o l ó g i c o s , o f t a l m o l ó g i c o s u otorrinolaringológicos, salvo la atención de urgencia descrita en las presentes Condiciones Generales.\nx) Chequeos o exámenes de rutina: Los chequeos o exámenes médicos de rutina, incluso aquellos que no sean relacionados con uno enfermedad diagnosticada y comprobada, así como aquellos que no sean consecuencia directa de una enfermedad o accidente.\ny) Riesgos profesionales: Si el motivo del viaje del ASEGURADO fuese la ejecución de trabajos o tareas que involucren un riesgo profesional. En todos los casos, las coberturas descritas serán complementarios de los que deban prestarse por parte de entidades de seguros según las normas de segundad industrial y de riesgos laborales aplicables en el país donde se presente la enfermedad o accidente objeto del servicio.\nz) Gastos no autorizados: Gastos de hotel, restaurante, taxis, comunicaciones, etc. que no hayan sido expresamente autorizados por LA COMPAÑÍA."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0032",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "parte": [
+        10,
+        12
+      ],
+      "paginas": [
+        14
+      ],
+      "texto": "Previa evaluación del caso y una vez descartadas posibles exclusiones, LA COMPAÑÍA tomará a cargo los gastos producidos por la asistencia hasta los montos establecidos para la asistencia brindada, según el plan adquirido y siempre que los valores se ajusten a los de uso habitual en el país o región donde se produjo el evento. No se efectuará ningún reembolso de gastos devengados en situación de emergencia, si no se diera estricto cumplimiento al procedimiento indicado en las presentes Instrucciones de utilización de los servicios.\nLos gastos médicos realizados en situaciones de emergencia o en países donde LA COMPAÑÍA no cuente con proveedores, serán reembolsados al ASEGURADO siempre y cuando éste haya cumplido con el procedimiento de aviso de siniestro.\nD. Medicamentos Ambulatorios Para hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido o llamada por cobrar (collect call), y desde cualquier parte del mundo al Teléfono 56(22) 340 7000, (opción 2) las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, se darán vía crédito y sólo se realizarán reembolsos, cuando el medicamento no esté disponible y EL ASEGURADO lo requiera en situaciones de emergencia."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0031",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "parte": [
+        9,
+        12
+      ],
+      "paginas": [
+        13,
+        14
+      ],
+      "texto": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA.\nAtención por proveedores: Si en la zona del siniestro LA COMPAÑÍA no cuenta con proveedores, la Central de Asistencias autorizará al asegurado la opción a reembolso a fin de que busque una atención en situación de emergencia.\nEn caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura.\nREEMBOLSOS EL ASEGURADO deberá comunicar a LA COMPAÑÍA la emergencia sufrida y la asistencia recibida desde el lugar de ocurrencia, lo antes posible y siempre dentro de los siete (7) días siguientes a la fecha en que se tenga conocimiento de la ocurrencia o del beneficio, en cuyo caso deberá proveer las constancias y comprobantes originales que justifiquen tal situación.\nLA COMPAÑÍA efectuará el reembolso de gastos médicos realizados en dicha situación de emergencia, siempre y cuando hayan sido previamente autorizados por el Departamento Médico de LA COMPAÑÏA. Estos gastos le serán reembolsados por LA COMPAÑÍA contra la presentación de los comprobantes y hasta el límite indicado en su póliza y correspondiente al plan adquirido."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0072",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        28,
+        35
+      ],
+      "paginas": [
+        35,
+        36
+      ],
+      "texto": "LA COMPAÑÍA se hará cargo de Ia IocaIización y envío fuera deI Perú, de medicamentos imprescindibIes de uso habituaI de EL ASEGURADO, y siempre que no haya Ia posibiIidad de obtenerIos o reempIazarIos por otros en eI Iugar deI extranjero donde se encuentre.\nEL ASEGURADO cubrirá eI vaIor de Ios medicamentos y cuaIquier gasto, impuesto y derechos de aduana reIativa a Ia importación en eI país de destino.\nLa cobertura se otorga de acuerdo a Ia SoIicitud-Certificado de Ia póIiza.\nPara hacer uso de Ia cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cuaIquier parte deI mundo aI TeIéfono 56 (22) 27074590, Ias veinticuatro (24) horas deI día y Ios trescientos sesenta y cinco (365) días deI año, a fin de que LA COMPAÑÍA brinde su atención.\nINTERRUPCIÓN DE VIAJE POR FALLECIMIENTO DE UN FAMILIAR En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:"
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "ASISTENCIA ODONTOLÓGICA DE URGENCIA POR ENFERMEDAD NO PREEXISTENTE En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "LA COMPAÑÍA brindará a EL ASEGURADO atención odontológica en el transcurso del viaje siempre que sean derivadas de urgencias por dolores intensos, infecciones, o cualquier otro imprevisto."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "Esta cobertura excluye curaciones por tratamiento de caries y toda enfermedad odontológica preexistente."
+      },
+      {
+        "n": 4,
+        "pasaje": "P1",
+        "texto_literal": "Este beneficio se brinda de acuerdo a la Solicitud-Certificado, hasta un límite máximo."
+      },
+      {
+        "n": 5,
+        "pasaje": "P1",
+        "texto_literal": "La cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención."
+      },
+      {
+        "n": 6,
+        "pasaje": "P4",
+        "texto_literal": "En caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura."
+      },
+      {
+        "n": 7,
+        "pasaje": "P4",
+        "texto_literal": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA."
+      },
+      {
+        "n": 8,
+        "pasaje": "P2",
+        "texto_literal": "w) L o s t r a t a m i e n t o s o d o n t o l ó g i c o s , o f t a l m o l ó g i c o s u otorrinolaringológicos, salvo la atención de urgencia descrita en las presentes Condiciones Generales."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La atención odontológica tiene que ser de urgencia por dolor intenso, infección u otro imprevisto; la cobertura de la muela es solo para ese tipo de atención.",
+        "citas": [
+          1,
+          2,
+          8
+        ]
+      },
+      {
+        "descripcion": "Debes comunicarte a la central de asistencia sin costo, las 24 horas, al número indicado en la póliza, para que la compañía brinde la atención.",
+        "citas": [
+          5
+        ]
+      },
+      {
+        "descripcion": "Si la atención es por proveedor en la zona, debes usar los centros en convenio, cubiertos al 100%.",
+        "citas": [
+          7
+        ]
+      },
+      {
+        "descripcion": "Los reembolsos dependen de cumplir el procedimiento de aviso de siniestro.",
+        "citas": [
+          6
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Las curaciones por tratamiento de caries no están cubiertas.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la muela tenía una enfermedad odontológica preexistente, esa parte no estaría cubierta.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "Hasta un límite máximo que depende de la Solicitud-Certificado, cuyo monto no aparece en los pasajes.",
+      "cita": 4
+    },
+    "razonamiento": "Como el dolor de muela fue urgente durante el viaje, la póliza cubre atención odontológica de urgencia, pero tiene un límite máximo que depende de la Solicitud-Certificado y no está en los pasajes revisados, por lo que el monto es incierto. Tampoco sabemos si la causa fue caries, lo que quedaría excluido.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza cubre la atención dental de urgencia durante el viaje por dolores intensos o infecciones. Esa cobertura tiene un límite máximo que depende de tu Solicitud-Certificado, y el monto no aparece en los textos que tengo. Debes llamar sin costo a la central de asistencia las 24 horas, y la atención por caries no está cubierta."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8085,
+        "tokens_salida": 1605,
+        "tokens_razonamiento": 0,
+        "segundos": 6.3,
+        "costo_usd": 0.001611
+      }
+    ],
+    "tokens": 9690,
+    "costo_usd": 0.001611,
+    "segundos": 6.3
+  },
+  "prueba": {
+    "id": "B14",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Asistencia odontológica de urgencia por enfermedad no preexistente: cubre urgencias por dolor intenso hasta un límite máximo según la Solicitud-Certificado; excluye caries y lo preexistente."
+  }
+}

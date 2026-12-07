@@ -1,0 +1,308 @@
+{
+  "modo": "completo",
+  "pregunta": "Choqué el auto en Miami y me acusan de causar el accidente; necesito un abogado, ¿me lo pagan?",
+  "documento": "Interseguro · Seguro de Viaje Internacional",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu póliza dice que se pagan honorarios de defensa cuando te imputan responsabilidad por un accidente de tránsito, por lo que tu caso parece entrar. Pero el pago tiene un tope que depende del plan contratado y no aparece en los pasajes revisados.",
+  "limite": {
+    "descripcion": "hasta los topes indicados en el plan",
+    "cita": 1,
+    "cifra_en_otro_documento": {
+      "documento": "la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo)",
+      "aviso": "El tope existe, pero la cifra está en la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo). Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza dice que cubre los honorarios de defensa cuando te imputan la responsabilidad por un accidente de tránsito. El pago tiene un tope que depende del plan que contrataste, y ese monto no aparece en el texto que tengo. Revisa tu voucher para saber cuánto cubre.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "La asistencia legal por accidente de tránsito cubre los honorarios de defensa por imputación de responsabilidad, pero solo hasta los topes indicados en el plan contratado, que no están en el texto que tengo.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 18 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "texto_literal": "Asistencia legal por accidente de tránsito INTERSEGURO tomará a cargo hasta los topes indicados en el plan, los gastos de honorarios que ocasione la defensa civil, criminal o penal del Beneficiario, con motivo de imputársele o exculpársele la responsabilidad por un accidente de tránsito.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0055",
+      "posicion": [
+        664,
+        952
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 18 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "texto_literal": "Durante el viaje, si el Beneficiario fuese encarcelado como consecuencia de un accidente de tránsito, INTERSEGURO gestionará el envío de la cantidad especificada en estas condiciones generales de las asistencias para hacer frente al pago de la fianza penal, debiendo previamente ser depositado el monto referido en la oficina de INTERSEGURO por parte de la familia del Beneficiario.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0055",
+      "posicion": [
+        46,
+        428
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Generales",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Generales» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "condiciones generales",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 18 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0055",
+      "posicion": [
+        217,
+        238
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Tabla de Beneficios",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Tabla de Beneficios» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "tabla de beneficios",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 18 de 34)",
+      "pagina": 22,
+      "paginas": [
+        22
+      ],
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0055",
+      "posicion": [
+        1112,
+        1131
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 32. INTERSEGURO no tomará a su cargo costos por fisioterapias referidas para el tratamiento",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 29. Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "interseguro_viajes:0055",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        18,
+        34
+      ],
+      "paginas": [
+        22
+      ],
+      "texto": "Transferencia de fondos en caso de emergencia Durante el viaje, si el Beneficiario fuese encarcelado como consecuencia de un accidente de tránsito, INTERSEGURO gestionará el envío de la cantidad especificada en estas condiciones generales de las asistencias para hacer frente al pago de la fianza penal, debiendo previamente ser depositado el monto referido en la oficina de INTERSEGURO por parte de la familia del Beneficiario. El costo asumido por INTERSEGURO corresponderá únicamente al valor de la transferencia realizada al Beneficiario. Estas coberturas serán aplicadas una sola vez, cualquiera que sea el lapso de validez del plan de voucher de asistencia.\nAsistencia legal por accidente de tránsito INTERSEGURO tomará a cargo hasta los topes indicados en el plan, los gastos de honorarios que ocasione la defensa civil, criminal o penal del Beneficiario, con motivo de imputársele o exculpársele la responsabilidad por un accidente de tránsito.\nCompensación por pérdida de equipaje en línea aérea comercial INTERSEGURO compensará al Beneficiario de forma complementaria, hasta el tope especificado en la tabla de beneficios."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "interseguro_viajes:0031",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "parte": [
+        2,
+        8
+      ],
+      "paginas": [
+        11,
+        12
+      ],
+      "texto": "Nota: Los reembolsos pagados directamente por INTERSEGURO pueden hacerse a través de transferencia bancaria, giro postal o cheque. INTERSEGURO asumirá los gastos generados por la agencia de giro postal, el envío del cheque, así como los cobros directos de su entidad bancaria; cargos adicionales realizados por el banco del Beneficiario serán cubiertos por el mismo.\nIII. MONEDA DE ALCANCES Y SERVICIOS Los beneficios ofrecidos por INTERSEGURO se detallan en el punto IX. y sus límites de cobertura máximos están reflejados en el voucher contratado expresados en dólares americanos (USD) o euros (EUR), dependiendo del plan elegido y de su cobertura geográfica.\nIV. DEFINICIÓN DE LOS BENEFICIOS Algunos beneficios se encuentran incluidos solo en algunos productos de INTERSEGURO. Verifique en su voucher los beneficios y topes contratados. Si en su voucher no figura algún ítem, es porque el producto por usted elegido no dispone de este servicio.\nAsistencia médica por accidente/enfermedad o condición médica no preexistente\n- Consultas Médicas: Se prestarán en caso de accidente y enfermedad o condición médica aguda e imprevista no preexistente.\n- Atención por Especialistas: Se prestará únicamente cuando sea indicada y autorizada por el Departamento Médico de la Central de Servicios de Asistencia de INTERSEGURO o por el médico tratante de la central."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "interseguro_viajes:0103",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 32. INTERSEGURO no tomará a su cargo costos por fisioterapias referidas para el tratamiento",
+      "parte": [
+        6,
+        8
+      ],
+      "paginas": [
+        36
+      ],
+      "texto": "IX. RECURSO INTERSEGURO se reserva el derecho de exigir al Beneficiario el reembolso de cualquier gasto efectuado por éste en forma indebida, en caso de habérsele prestado servicios no contemplados por este contrato o fuera del período de vigencia del plan de asistencia contratado, así como cualquier pago realizado por cuenta del Beneficiario.\nX. RESPONSABILIDAD El servicio brindado por INTERSEGURO de conformidad a los términos de las presentes condiciones generales de las asistencias y al contrato de asistencia en viaje, se circunscribe única y exclusivamente a facilitar al Beneficiario el acceso a profesionales para la prestación por parte de éstos últimos, bajo su única y exclusiva responsabilidad, servicios médicos, odontológicos, farmacéuticos, legales y/o de asistencia en general. De esta forma, INTERSEGURO no será responsable en forma alguna, ya sea directa o indirectamente, de cualquier reclamo que pudiere realizar el Beneficiario por la prestación de los servicios llevada a cabo por cualquiera de los profesionales antes mencionados."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "interseguro_viajes:0100",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 32. INTERSEGURO no tomará a su cargo costos por fisioterapias referidas para el tratamiento",
+      "parte": [
+        3,
+        8
+      ],
+      "paginas": [
+        34,
+        35
+      ],
+      "texto": "VII. SUBROGACIÓN Y CESIÓN DE DERECHOS Hasta la concurrencia de las sumas desembolsadas en cumplimiento de las obligaciones emanadas de las presentes Condiciones Generales de las Asistencias de INTERSEGURO quedará automáticamente subrogada en los derechos y acciones que puedan corresponder al Titular o a sus herederos contra terceras personas físicas o jurídicas y/u organismo(s) público(s) u oficial(es) en virtud del evento que ocasionó la asistencia prestada.\nEl Titular se compromete a reembolsar en el acto a INTERSEGURO todo importe que haya recibido de parte del sujeto causante y/o responsable del accidente y/o de su(s) compañía(s) de seguro(s) en concepto de adelanto(s) a cuenta de la liquidación de la indemnización final a la cual el titular pudiere tener derecho. Ello a concurrencia de los importes a cargo de INTERSEGURO en el caso ocurrido.\nSin que la siguiente enunciación deba entenderse limitativa, quedan expresamente comprendidos en la subrogación los derechos y acciones susceptibles de ser ejercitados frente a las siguientes personas:\n1) Terceros responsables de un accidente (de tránsito o de cualquier otro tipo) y/o sus compañías de seguro.\n2) Empresas de transporte, en lo atinente a la restitución -total o parcial- del precio de pasajes no utilizados, cuando INTERSEGURO haya tomado a su cargo el traslado del titular o de sus restos."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "interseguro_viajes:0095",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 29. Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        33
+      ],
+      "texto": "29. Lesiones de conductor o pasajero por el uso de cualquier tipo de vehículos, incluidos\nbicicletas, motocicletas y velomotores sin licencia de conducir, o sin casco, o sin seguros contratados."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "interseguro_viajes:0038",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        1,
+        34
+      ],
+      "paginas": [
+        14,
+        15
+      ],
+      "texto": "4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más\nde 12 meses.\nEn caso de que se determine que la razón del viaje fue el tratamiento en el extranjero para una condición crónica o preexistente, la Central de Asistencias negará la cobertura.\nMedicamentos recetados En los límites de cobertura, INTERSEGURO se hará cargo de los gastos de los medicamentos recetados por el Médico Tratante de la Central de Servicios de Asistencia hasta los montos establecidos en los topes de cobertura del plan contratado. Los desembolsos realizados por el Beneficiario para la compra de medicamentos previamente autorizados por la Central de Servicios de Asistencia, serán reintegrados, dentro de los límites de cobertura y una vez retornado al país de origen, y contra la previa presentación de los comprobantes originales de compra, de la copia original del dictamen o informe médico en donde indique claramente el diagnóstico recibido, así la fórmula o receta médica. Recomendamos a los Beneficiarios no olvidar solicitar estos documentos al médico tratante, la no presentación de estos documentos puede resultar en el no reembolso de los gastos."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Asistencia legal por accidente de tránsito INTERSEGURO tomará a cargo hasta los topes indicados en el plan, los gastos de honorarios que ocasione la defensa civil, criminal o penal del Beneficiario, con motivo de imputársele o exculpársele la responsabilidad por un accidente de tránsito."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Durante el viaje, si el Beneficiario fuese encarcelado como consecuencia de un accidente de tránsito, INTERSEGURO gestionará el envío de la cantidad especificada en estas condiciones generales de las asistencias para hacer frente al pago de la fianza penal, debiendo previamente ser depositado el monto referido en la oficina de INTERSEGURO por parte de la familia del Beneficiario."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La asistencia legal por accidente de tránsito cubre los honorarios de defensa por imputación de responsabilidad, pero solo hasta los topes indicados en el plan contratado, que no están en el texto que tengo.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "plan contratado (tabla de topes)",
+        "por_que_importa": "Fija hasta cuánto se pagan los honorarios de abogado; sin esa cifra no sabes cuánto cubriría.",
+        "cita": 1
+      }
+    ],
+    "limite": {
+      "descripcion": "hasta los topes indicados en el plan",
+      "cita": 1
+    },
+    "razonamiento": "Tu póliza dice que se pagan honorarios de defensa cuando te imputan responsabilidad por un accidente de tránsito, por lo que tu caso parece entrar. Pero el pago tiene un tope que depende del plan contratado y no aparece en los pasajes revisados.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza dice que cubre los honorarios de defensa cuando te imputan la responsabilidad por un accidente de tránsito. El pago tiene un tope que depende del plan que contrataste, y ese monto no aparece en el texto que tengo. Revisa tu voucher para saber cuánto cubre."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "plan contratado (tabla de topes)",
+      "motivo": "el nombre no está en su cita"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7955,
+        "tokens_salida": 786,
+        "tokens_razonamiento": 0,
+        "segundos": 3.65,
+        "costo_usd": 0.001189
+      }
+    ],
+    "tokens": 8741,
+    "costo_usd": 0.001189,
+    "segundos": 3.65
+  },
+  "prueba": {
+    "id": "B08",
+    "poliza": "interseguro_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Asistencia legal por accidente de tránsito: paga los honorarios de la defensa hasta los topes indicados en el plan."
+  }
+}

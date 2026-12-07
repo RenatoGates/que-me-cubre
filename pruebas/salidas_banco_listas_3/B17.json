@@ -1,0 +1,625 @@
+{
+  "modo": "completo",
+  "pregunta": "La aerolínea perdió la maleta que despaché en mi vuelo a Madrid, ¿el seguro me paga?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Como la maleta se perdió despachada en la bodega de un vuelo internacional de línea regular, la cobertura de pérdida de equipaje la cubre. Lo que limita el pago es el monto máximo fijado fuera de este documento y el descuento de lo que pague la aerolínea; además no se paga el contenido.",
+  "limite": {
+    "descripcion": "Hasta el monto máximo indicado en las Condiciones Particulares y/o Certificado de Seguro, descontando lo que pague la aerolínea.",
+    "cita": 2,
+    "cifra_en_otro_documento": {
+      "documento": "tus Condiciones Particulares",
+      "aviso": "El tope existe, pero la cifra está en tus Condiciones Particulares. Búscala ahí, o súbelas junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza cubre la pérdida de equipaje en un vuelo internacional de línea regular cuando la maleta va despachada en la bodega. El pago tiene un tope que fija tu Certificado de Seguro o las Condiciones Particulares, que no aparecen en este documento, y se descuenta lo que pague la aerolínea. No se paga el contenido de la maleta, y debes avisar a la aerolínea y a PACIFICO SEGUROS dentro de 24 horas.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza cubre la pérdida de equipaje en un vuelo internacional de línea regular cuando la maleta va despachada en la bodega."
+  },
+  "condiciones": [
+    {
+      "descripcion": "La maleta despachada en la bodega de un vuelo internacional en avión de línea aérea regular, si se perdió, entra en la cobertura de pérdida de equipaje.",
+      "citas": [
+        1,
+        9
+      ]
+    },
+    {
+      "descripcion": "El pago tiene un tope máximo que fija tu póliza en las Condiciones Particulares o el Certificado de Seguro, y se descuenta lo que pague la aerolínea.",
+      "citas": [
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "descripcion": "No se paga el contenido ni el valor real de lo que había en la maleta.",
+      "citas": [
+        3
+      ]
+    },
+    {
+      "descripcion": "Debes avisar a la aerolínea de inmediato antes de salir del área de entregas, con un formulario escrito.",
+      "citas": [
+        7
+      ]
+    },
+    {
+      "descripcion": "Debes informar la falta de la maleta a PACIFICO SEGUROS, a través de tu operador internacional, dentro de las 24 horas.",
+      "citas": [
+        6
+      ]
+    },
+    {
+      "descripcion": "Debes presentar documentos, como el formulario, el pasaporte con sellos y la constancia de entrega del equipaje.",
+      "citas": [
+        8
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la maleta se perdió dentro del país donde se emitió la póliza o dentro de tu país de residencia, la cobertura no aplica, salvo pérdidas en vuelos internacionales que arriben a ese país.",
+      "citas": [
+        10
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE B. COBERTURAS",
+      "articulo": "2. COBERTURAS BÁSICAS › 2.2. PÉRDIDA DE EQUIPAJE › 2.2.2. RIESGOS ASEGURADOS",
+      "pagina": 12,
+      "paginas": [
+        12
+      ],
+      "texto_literal": "Pérdida y/o extravío del equipaje (bulto completo) durante transporte internacional en avión de línea aérea regular, y despachado en la bodega del mismo.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0042",
+      "posicion": [
+        245,
+        398
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 1 de 3)",
+      "pagina": 16,
+      "paginas": [
+        16
+      ],
+      "texto_literal": "El Titular tendrá derecho a percibir hasta el monto máximo indicado en las Condiciones Particulares y/o Certificado de Seguro, sin importar la cantidad de eventos (demora o pérdida) que pudieran ocurrir durante la vigencia de su póliza, incluso si la misma fuera de validez anual.",
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0055",
+      "posicion": [
+        603,
+        883
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 1 de 3)",
+      "pagina": 17,
+      "paginas": [
+        17
+      ],
+      "texto_literal": "No se tomará en consideración el contenido y/o valor real del equipaje extraviado.",
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0055",
+      "posicion": [
+        884,
+        966
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 2 de 3)",
+      "pagina": 17,
+      "paginas": [
+        17
+      ],
+      "texto_literal": "No será válida compensación alguna si la indemnización de la compañía aérea iguala o supera el límite máximo establecido en el Certificado de Seguro para este concepto.",
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0056",
+      "posicion": [
+        489,
+        657
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 5,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 2 de 3)",
+      "pagina": 17,
+      "paginas": [
+        17
+      ],
+      "texto_literal": "La indemnización al Titular será suplementaria o complementaria a la abonada por la línea aérea conforme a lo indicado en el Certificado de Seguro correspondiente al producto adquirido.",
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0056",
+      "posicion": [
+        0,
+        185
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 6,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES (parte 1 de 2)",
+      "pagina": 18,
+      "paginas": [
+        18
+      ],
+      "texto_literal": "f. Que la falta de localización del equipaje haya sido informada por el Titular a PACIFICO SEGUROS, a través de su operador internacional, dentro de las 24hs desde el momento en que se constató dicha falta.",
+      "pasaje": "P5",
+      "trozo_id": "pacifico_viajes:0059",
+      "posicion": [
+        1065,
+        1271
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 7,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES (parte 1 de 2)",
+      "pagina": 18,
+      "paginas": [
+        18
+      ],
+      "texto_literal": "e. Que la falta del equipaje haya sido informada de inmediato a la compañía aérea antes de abandonar el recinto de entregas obteniendo el Titular prueba por escrito de dicha falta, mediante el formulario P.I.R. (Property Irregularity Report) que debe ser emitido a nombre del Titular.",
+      "pasaje": "P5",
+      "trozo_id": "pacifico_viajes:0059",
+      "posicion": [
+        780,
+        1064
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 8,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 3 de 3)",
+      "pagina": 17,
+      "paginas": [
+        17
+      ],
+      "texto_literal": "Para la solicitud de cobertura, el ASEGURADO debe presentar a PACIFICO SEGUROS, a través de su operador internacional, el original o copia certificada notarialmente de los siguientes documentos, en cualquier momento:",
+      "pasaje": "P6",
+      "trozo_id": "pacifico_viajes:0057",
+      "posicion": [
+        420,
+        636
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 9,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 1 de 3)",
+      "pagina": 16,
+      "paginas": [
+        16
+      ],
+      "texto_literal": "PACIFICO SEGUROS indemnizará al Titular por kilogramo despachado, detallado en el talón de despacho de equipaje (bag tag), y bulto completo perdido, hasta el monto máximo indicado en su póliza.",
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0055",
+      "posicion": [
+        81,
+        274
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 10,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES (parte 1 de 2)",
+      "pagina": 18,
+      "paginas": [
+        18
+      ],
+      "texto_literal": "d. Que el equipaje se haya extraviado fuera del territorio del país en que se emitió la póliza y/o fuera del país de residencia habitual del Titular, salvo pérdidas producidas en vuelos internacionales que arriben al mismo.",
+      "pasaje": "P5",
+      "trozo_id": "pacifico_viajes:0059",
+      "posicion": [
+        556,
+        779
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 1 de 3)",
+      "pagina": 16,
+      "paginas": [
+        16
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0055",
+      "posicion": [
+        678,
+        702
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE (parte 1 de 3)",
+      "pagina": 16,
+      "paginas": [
+        16
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0055",
+      "posicion": [
+        707,
+        728
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE B. COBERTURAS › 2. COBERTURAS BÁSICAS › 2.2. PÉRDIDA DE EQUIPAJE › 2.2.2. RIESGOS ASEGURADOS",
+    "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO › 2. COBERTURA DE PÉRDIDA DE EQUIPAJE",
+    "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO › 2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.4. OTRAS CONDICIONES",
+    "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO › 2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0042",
+      "seccion": "PARTE B. COBERTURAS",
+      "articulo": "2. COBERTURAS BÁSICAS › 2.2. PÉRDIDA DE EQUIPAJE › 2.2.2. RIESGOS ASEGURADOS",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        12
+      ],
+      "texto": "2.2.2. RIESGOS ASEGURADOS\n• Demora en la entrega de equipaje\n• Demora en la entrega del equipaje durante su transporte internacional en avión de línea aérea regular siempre y cuando sea despachado en la bodega del mismo.\n• Pérdida de equipaje\n• Pérdida y/o extravío del equipaje (bulto completo) durante transporte internacional en avión de línea aérea regular, y despachado en la bodega del mismo."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0055",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "parte": [
+        1,
+        3
+      ],
+      "paginas": [
+        16,
+        17
+      ],
+      "texto": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE\n2.1. Indemnización por extravío del equipaje PACIFICO SEGUROS indemnizará al Titular por kilogramo despachado, detallado en el talón de despacho de equipaje (bag tag), y bulto completo perdido, hasta el monto máximo indicado en su póliza. En caso de que el peso del equipaje no pueda ser determinado, éste se calculará tomando la suma indemnizada por la línea aérea sobre el monto indemnizatorio por kilogramo que ésta utilice.\n2.2. Disposiciones generales para la indemnización Consulte en su póliza el valor por kilogramo despachado aplicable al producto adquirido El Titular tendrá derecho a percibir hasta el monto máximo indicado en las Condiciones Particulares y/o Certificado de Seguro, sin importar la cantidad de eventos (demora o pérdida) que pudieran ocurrir durante la vigencia de su póliza, incluso si la misma fuera de validez anual.\nNo se tomará en consideración el contenido y/o valor real del equipaje extraviado."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0056",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "parte": [
+        2,
+        3
+      ],
+      "paginas": [
+        17
+      ],
+      "texto": "La indemnización al Titular será suplementaria o complementaria a la abonada por la línea aérea conforme a lo indicado en el Certificado de Seguro correspondiente al producto adquirido. En caso de indemnización complementaria, el importe de la misma se determinará como la diferencia entre lo abonado por la línea aérea y el monto que se determine conforme a lo estipulado en el punto 2. precedente, y siempre hasta el límite máximo indicado por este concepto en el Certificado de Seguro. No será válida compensación alguna si la indemnización de la compañía aérea iguala o supera el límite máximo establecido en el Certificado de Seguro para este concepto.\nLa indemnización por demora o extravío de equipaje deberá ser tramitada por el Titular en cualquier central del operador internacional. Si el Titular se encontrara en un lugar donde el operador internacional no cuente con oficinas, deberá comunicarse con el mismo y seguir las instrucciones para solicitar formalmente la indemnización correspondiente, que quedará siempre supeditada a la presentación y verificación de la documentación pertinente.\nSi la constatación o el extravío del equipaje ocurre en el vuelo de regreso al país emisor y/o de residencia habitual del Titular, no se otorgará indemnización alguna por la demora en la localización y entrega del equipaje."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0058",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.4. OTRAS CONDICIONES",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        17,
+        18
+      ],
+      "texto": "2.4. OTRAS CONDICIONES\nLos daños al equipaje y/o faltantes parciales o totales de contenido no darán lugar a compensación ni indemnización alguna.\nLa indemnización por pérdida total de equipaje se abonará al Titular sólo en el país donde fuera emitida la póliza.\nCuando dos o más personas comparten el mismo bulto extraviado, se procederá a abonar las indemnizaciones indicadas más arriba a prorrata.\nTodas las indemnizaciones descriptas se abonarán en la moneda local del país en que se emitió la póliza. El tipo de cambio a aplicarse será el vigente al día de la fecha de transferencia."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0059",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE › 2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES",
+      "parte": [
+        1,
+        2
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "2.5. REQUISITOS PARA OBTENER LAS INDEMNIZACIONES\na. Que el equipaje se haya extraviado durante su transporte en vuelo internacional (Fuera del país de residencia) en un avión de línea aérea regular. b. Que el mencionado equipaje haya sido debidamente despachado a nombre del Titular y en la bodega del transporte aéreo indicado. c. Que la pérdida del equipaje haya ocurrido entre el momento en que el mismo fue entregado a personal autorizado de la compañía aérea para ser embarcado y el momento en que debió ser devuelto al Titular al finalizar el viaje. d. Que el equipaje se haya extraviado fuera del territorio del país en que se emitió la póliza y/o fuera del país de residencia habitual del Titular, salvo pérdidas producidas en vuelos internacionales que arriben al mismo. e. Que la falta del equipaje haya sido informada de inmediato a la compañía aérea antes de abandonar el recinto de entregas obteniendo el Titular prueba por escrito de dicha falta, mediante el formulario P.I.R. (Property Irregularity Report) que debe ser emitido a nombre del Titular. f. Que la falta de localización del equipaje haya sido informada por el Titular a PACIFICO SEGUROS, a través de su operador internacional, dentro de las 24hs desde el momento en que se constató dicha falta."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0057",
+      "seccion": "PARTE D. AVISO Y PROCEDIMIENTO PARA SOLICITAR LA COBERTURA EN CASO DE SINIESTRO",
+      "articulo": "2. COBERTURA DE PÉRDIDA DE EQUIPAJE",
+      "parte": [
+        3,
+        3
+      ],
+      "paginas": [
+        17
+      ],
+      "texto": "Monto declarado: En ningún caso la indemnización por pérdida de equipaje, sumada a la indemnización recibida de la línea aérea excederá el monto declarado oportunamente o reclamado en la denuncia presentada a la línea aérea por el Titular, y si así sucediera se limitará consecuentemente la compensación suplementaria o complementaria que corresponda según el tipo de producto adquirido.\n2.3. Documentos sustentatorios:\nPara la solicitud de cobertura, el ASEGURADO debe presentar a PACIFICO SEGUROS, a través de su operador internacional, el original o copia certificada notarialmente de los siguientes documentos, en cualquier momento: a. Formulario P.I.R. (Property Irregularity Report) b. Pasaporte, incluyendo sellos de entrada y salida c. Constancia de entrega del equipaje con fecha y hora emitida por la línea aérea o el tercero que ésta designe para su entrega. d. Documento emitido por la aerolínea que indique pérdida o cese de búsqueda (para la indemnización por pérdida total), el cual determina la indemnización que realizará la aerolínea al pasajero."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Pérdida y/o extravío del equipaje (bulto completo) durante transporte internacional en avión de línea aérea regular, y despachado en la bodega del mismo."
+      },
+      {
+        "n": 2,
+        "pasaje": "P2",
+        "texto_literal": "El Titular tendrá derecho a percibir hasta el monto máximo indicado en las Condiciones Particulares y/o Certificado de Seguro, sin importar la cantidad de eventos (demora o pérdida) que pudieran ocurrir durante la vigencia de su póliza, incluso si la misma fuera de validez anual."
+      },
+      {
+        "n": 3,
+        "pasaje": "P2",
+        "texto_literal": "No se tomará en consideración el contenido y/o valor real del equipaje extraviado."
+      },
+      {
+        "n": 4,
+        "pasaje": "P3",
+        "texto_literal": "No será válida compensación alguna si la indemnización de la compañía aérea iguala o supera el límite máximo establecido en el Certificado de Seguro para este concepto."
+      },
+      {
+        "n": 5,
+        "pasaje": "P3",
+        "texto_literal": "La indemnización al Titular será suplementaria o complementaria a la abonada por la línea aérea conforme a lo indicado en el Certificado de Seguro correspondiente al producto adquirido."
+      },
+      {
+        "n": 6,
+        "pasaje": "P5",
+        "texto_literal": "f. Que la falta de localización del equipaje haya sido informada por el Titular a PACIFICO SEGUROS, a través de su operador internacional, dentro de las 24hs desde el momento en que se constató dicha falta."
+      },
+      {
+        "n": 7,
+        "pasaje": "P5",
+        "texto_literal": "e. Que la falta del equipaje haya sido informada de inmediato a la compañía aérea antes de abandonar el recinto de entregas obteniendo el Titular prueba por escrito de dicha falta, mediante el formulario P.I.R. (Property Irregularity Report) que debe ser emitido a nombre del Titular."
+      },
+      {
+        "n": 8,
+        "pasaje": "P2",
+        "texto_literal": "Para la solicitud de cobertura, el ASEGURADO debe presentar a PACIFICO SEGUROS, a través de su operador internacional, el original o copia certificada notarialmente de los siguientes documentos, en cualquier momento:"
+      },
+      {
+        "n": 9,
+        "pasaje": "P2",
+        "texto_literal": "PACIFICO SEGUROS indemnizará al Titular por kilogramo despachado, detallado en el talón de despacho de equipaje (bag tag), y bulto completo perdido, hasta el monto máximo indicado en su póliza."
+      },
+      {
+        "n": 10,
+        "pasaje": "P5",
+        "texto_literal": "d. Que el equipaje se haya extraviado fuera del territorio del país en que se emitió la póliza y/o fuera del país de residencia habitual del Titular, salvo pérdidas producidas en vuelos internacionales que arriben al mismo."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La maleta despachada en la bodega de un vuelo internacional en avión de línea aérea regular, si se perdió, entra en la cobertura de pérdida de equipaje.",
+        "citas": [
+          1,
+          9
+        ]
+      },
+      {
+        "descripcion": "El pago tiene un tope máximo que fija tu póliza en las Condiciones Particulares o el Certificado de Seguro, y se descuenta lo que pague la aerolínea.",
+        "citas": [
+          2,
+          5,
+          4
+        ]
+      },
+      {
+        "descripcion": "No se paga el contenido ni el valor real de lo que había en la maleta.",
+        "citas": [
+          3
+        ]
+      },
+      {
+        "descripcion": "Debes avisar a la aerolínea de inmediato antes de salir del área de entregas, con un formulario escrito.",
+        "citas": [
+          7
+        ]
+      },
+      {
+        "descripcion": "Debes informar la falta de la maleta a PACIFICO SEGUROS, a través de tu operador internacional, dentro de las 24 horas.",
+        "citas": [
+          6
+        ]
+      },
+      {
+        "descripcion": "Debes presentar documentos, como el formulario, el pasaporte con sellos y la constancia de entrega del equipaje.",
+        "citas": [
+          8
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la maleta se perdió dentro del país donde se emitió la póliza o dentro de tu país de residencia, la cobertura no aplica, salvo pérdidas en vuelos internacionales que arriben a ese país.",
+        "citas": [
+          10
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Certificado de Seguro",
+        "por_que_importa": "Es donde se fija el monto máximo que puedes recibir por la maleta, y no aparece en este documento.",
+        "cita": 2
+      },
+      {
+        "nombre": "Condiciones Particulares",
+        "por_que_importa": "Puede fijar el monto máximo que puedes recibir por la maleta, y no aparece en este documento.",
+        "cita": 2
+      }
+    ],
+    "limite": {
+      "descripcion": "Hasta el monto máximo indicado en las Condiciones Particulares y/o Certificado de Seguro, descontando lo que pague la aerolínea.",
+      "cita": 2
+    },
+    "razonamiento": "Como la maleta se perdió despachada en la bodega de un vuelo internacional de línea regular, la cobertura de pérdida de equipaje la cubre. Lo que limita el pago es el monto máximo fijado fuera de este documento y el descuento de lo que pague la aerolínea; además no se paga el contenido.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza cubre la pérdida de equipaje en un vuelo internacional de línea regular cuando la maleta va despachada en la bodega. El pago tiene un tope que fija tu Certificado de Seguro o las Condiciones Particulares, que no aparecen en este documento, y se descuenta lo que pague la aerolínea. No se paga el contenido de la maleta, y debes avisar a la aerolínea y a PACIFICO SEGUROS dentro de 24 horas."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Certificado de Seguro",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    },
+    {
+      "tipo": "no_incluido",
+      "texto": "Condiciones Particulares",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7954,
+        "tokens_salida": 5611,
+        "tokens_razonamiento": 0,
+        "segundos": 22.06,
+        "costo_usd": 0.003601
+      }
+    ],
+    "tokens": 13565,
+    "costo_usd": 0.003601,
+    "segundos": 22.06
+  },
+  "prueba": {
+    "id": "B17",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Parte B, 2.2 Pérdida de equipaje: cubre la pérdida del bulto completo despachado en bodega en vuelo internacional regular; se paga por kilogramo hasta el monto máximo de las Condiciones Particulares (Parte D, 2.2)."
+  }
+}

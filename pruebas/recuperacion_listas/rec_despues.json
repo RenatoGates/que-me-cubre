@@ -1,0 +1,202 @@
+{
+ "B01": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 3,
+  "enviados": 6,
+  "caracteres": 6323,
+  "articulo": true
+ },
+ "B02": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 4,
+  "enviados": 6,
+  "caracteres": 6281,
+  "articulo": true
+ },
+ "B03": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 2,
+  "enviados": 6,
+  "caracteres": 5299,
+  "articulo": true
+ },
+ "B04": {
+  "top5": true,
+  "puesto": 4,
+  "veces": 1,
+  "enviados": 6,
+  "caracteres": 6282,
+  "articulo": true
+ },
+ "B06": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 3,
+  "enviados": 5,
+  "caracteres": 5986,
+  "articulo": true
+ },
+ "B07": {
+  "top5": true,
+  "puesto": 3,
+  "veces": 1,
+  "enviados": 6,
+  "caracteres": 5376,
+  "articulo": true
+ },
+ "B08": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 1,
+  "enviados": 6,
+  "caracteres": 6277,
+  "articulo": true
+ },
+ "B09": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 3,
+  "enviados": 6,
+  "caracteres": 5768,
+  "articulo": true
+ },
+ "B10": {
+  "top5": true,
+  "puesto": 5,
+  "veces": 1,
+  "enviados": 6,
+  "caracteres": 5970,
+  "articulo": false
+ },
+ "B12": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 2,
+  "enviados": 5,
+  "caracteres": 5336,
+  "articulo": true
+ },
+ "B13": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 3,
+  "enviados": 5,
+  "caracteres": 6568,
+  "articulo": true
+ },
+ "B14": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 1,
+  "enviados": 5,
+  "caracteres": 6469,
+  "articulo": true
+ },
+ "B15": {
+  "top5": false,
+  "puesto": null,
+  "veces": 0,
+  "enviados": 5,
+  "caracteres": 6452,
+  "articulo": false
+ },
+ "B17": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 5,
+  "enviados": 6,
+  "caracteres": 5616,
+  "articulo": true
+ },
+ "B18": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 1,
+  "enviados": 10,
+  "caracteres": 6385,
+  "articulo": true
+ },
+ "B19": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 3,
+  "enviados": 10,
+  "caracteres": 5732,
+  "articulo": true
+ },
+ "B20": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 3,
+  "enviados": 11,
+  "caracteres": 5592,
+  "articulo": true
+ },
+ "B21": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 1,
+  "enviados": 10,
+  "caracteres": 6300,
+  "articulo": true
+ },
+ "B23": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 2,
+  "enviados": 5,
+  "caracteres": 3408,
+  "articulo": true
+ },
+ "B24": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 1,
+  "enviados": 5,
+  "caracteres": 2336,
+  "articulo": true
+ },
+ "B25": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 10,
+  "enviados": 10,
+  "caracteres": 6020,
+  "articulo": true
+ },
+ "B26": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 5,
+  "enviados": 5,
+  "caracteres": 2591,
+  "articulo": true
+ },
+ "B27": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 3,
+  "enviados": 5,
+  "caracteres": 2996,
+  "articulo": true
+ },
+ "C01": {
+  "top5": true,
+  "puesto": 2,
+  "veces": 1,
+  "enviados": 6,
+  "caracteres": 5851,
+  "articulo": true
+ },
+ "C02": {
+  "top5": true,
+  "puesto": 1,
+  "veces": 1,
+  "enviados": 5,
+  "caracteres": 2966,
+  "articulo": true
+ }
+}

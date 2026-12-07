@@ -1,0 +1,264 @@
+{
+  "modo": "completo",
+  "pregunta": "Me internaron en Lisboa y no puedo llamar a mi familia, ¿pueden avisarles ustedes?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Como estás hospitalizado y necesitas avisar a tu familia, la póliza prevé que la compañía transmita mensajes urgentes y justificados a las personas que indiques, pero solo si el evento es una de las prestaciones cubiertas. Los pasajes no dicen si tu hospitalización en Lisboa está cubierta, por lo que eso queda incierto.",
+  "limite": {
+    "descripcion": "solo mensajes urgentes y justificados sobre eventos cubiertos por las prestaciones de la póliza",
+    "cita": 1
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza prevé que la compañía transmita mensajes urgentes y justificados a las personas que le indiques al momento de surgir la necesidad. El aviso solo aplica si tu hospitalización corresponde a una de las prestaciones cubiertas por la póliza. Si tu emergencia de salud te impidió llamar a la central antes, debes comunicar el evento dentro de las 24 horas e informar las razones.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza prevé que la compañía transmita mensajes urgentes y justificados a las personas que le indiques al momento de surgir la necesidad."
+  },
+  "condiciones": [
+    {
+      "descripcion": "La compañía puede avisar a tus familiares solo si el mensaje es urgente y justificado, y si se refiere a un evento que esté cubierto por las prestaciones de la póliza.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Tienes que indicar a la compañía qué personas deben recibir el aviso al momento en que surge la necesidad.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Si tu emergencia de salud te impidió comunicarte antes con la central de asistencia, debes comunicar el evento dentro de las 24 horas e informar las razones por las que no avisaste a tiempo.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+      "pagina": 8,
+      "paginas": [
+        8
+      ],
+      "texto_literal": "La COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0069",
+      "posicion": [
+        38,
+        293
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+      "pagina": 12,
+      "paginas": [
+        12
+      ],
+      "texto_literal": "Cuando se trate de un problema de salud, cuya emergencia imposibilite la comunicación previa a la central, el ASEGURADO se encuentra obligado a comunicar el evento dentro de las 24 horas, informando las razones que le impidieron dar el aviso en forma oportuna.",
+      "pasaje": "P2",
+      "trozo_id": "rimac_viajes:0105",
+      "posicion": [
+        219,
+        479
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+    "Condicionado General de la Póliza › ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+    "Cláusula Adicional de Asistencia Domiciliaria › 2. BENEFICIOS ADICIONALES",
+    "Cláusula Adicional de Asistencia Domiciliaria › 4. PROCEDIMIENTO EN CASO DE SINIESTROS",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.27. Línea de consulta"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0069",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.26. Transmisión de mensajes urgentes",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.26 Transmisión de mensajes urgentes\nLa COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0105",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.1. Cómo contactarse con la COMPAÑÍA:",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        12
+      ],
+      "texto": "25.1 Cómo contactarse con la COMPAÑÍA:\nDándose la necesidad de utilizar esta póliza, el ASEGURADO tendrá que contactar la Central de Asistencia de la COMPAÑÍA, mediante el número de teléfono que se indica en la Póliza. Cuando se trate de un problema de salud, cuya emergencia imposibilite la comunicación previa a la central, el ASEGURADO se encuentra obligado a comunicar el evento dentro de las 24 horas, informando las razones que le impidieron dar el aviso en forma oportuna.\nEn esta llamada el ASEGURADO deberá informar:\na) Su nombre y el número de la póliza;\nb) El lugar y el teléfono donde se encuentra;\nc) El problema y el tipo de información o ayuda necesarios."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0139",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "2. BENEFICIOS ADICIONALES",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "2. BENEFICIOS ADICIONALES\nBajo los alcances de esta cláusula, la COMPAÑÍA otorga los siguientes beneficios adicionales:\n2.1. Datos y Coordinaciones Si durante la vigencia de la Póliza, el ASEGURADO requiere información sobre florerías y/o restaurantes y/o teatros y/o museos y/o cines y/o eventos y/o servicios de ambulancias y/o médicos y/o clínicas y/o centros hospitalarios y/o veterinarias y/o técnicos de artefactos electrodomésticos y/o agencias de Empleados del Hogar y/o agencia de niñeras temporales y/o números de servicios de emergencia, ubicados en todo el Perú, la COMPAÑÍA proporcionará esta información verbalmente por vía telefónica.\nAsimismo, a solicitud del ASEGURADO, coordinará la entrega del producto o servicio requerido, siendo de cargo del ASEGURADO, el costo de dicho producto o servicio requerido."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0142",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "4. PROCEDIMIENTO EN CASO DE SINIESTROS",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        19
+      ],
+      "texto": "4. PROCEDIMIENTO EN CASO DE SINIESTROS\nEn caso de producirse un hecho fortuito amparado de acuerdo con lo estipulado por el numeral 1° de esta cláusula, el ASEGURADO deberá comunicarse con la COMPAÑÍA a los teléfonos detallados en las Condiciones Generales de Seguro."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0070",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.27. Línea de consulta",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.27 Línea de consulta\nHasta las veinticuatro (24) horas anteriores al día de su partida, los ASEGURADOS podrán pedir a la Central de Asistencia de su zona geográfica, informaciones relativas a obligaciones consulares, sanitarias, turísticas y otras concernientes al país de destino."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA transmitirá los mensajes urgentes y justificados, relativos a cualquiera de los eventos que son objeto de las prestaciones contempladas en las Condiciones Generales, a las personas que el ASEGURADO indique al momento de surgir dicha necesidad."
+      },
+      {
+        "n": 2,
+        "pasaje": "P2",
+        "texto_literal": "Cuando se trate de un problema de salud, cuya emergencia imposibilite la comunicación previa a la central, el ASEGURADO se encuentra obligado a comunicar el evento dentro de las 24 horas, informando las razones que le impidieron dar el aviso en forma oportuna."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La compañía puede avisar a tus familiares solo si el mensaje es urgente y justificado, y si se refiere a un evento que esté cubierto por las prestaciones de la póliza.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Tienes que indicar a la compañía qué personas deben recibir el aviso al momento en que surge la necesidad.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Si tu emergencia de salud te impidió comunicarte antes con la central de asistencia, debes comunicar el evento dentro de las 24 horas e informar las razones por las que no avisaste a tiempo.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "solo mensajes urgentes y justificados sobre eventos cubiertos por las prestaciones de la póliza",
+      "cita": 1
+    },
+    "razonamiento": "Como estás hospitalizado y necesitas avisar a tu familia, la póliza prevé que la compañía transmita mensajes urgentes y justificados a las personas que indiques, pero solo si el evento es una de las prestaciones cubiertas. Los pasajes no dicen si tu hospitalización en Lisboa está cubierta, por lo que eso queda incierto.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza prevé que la compañía transmita mensajes urgentes y justificados a las personas que le indiques al momento de surgir la necesidad. El aviso solo aplica si tu hospitalización corresponde a una de las prestaciones cubiertas por la póliza. Si tu emergencia de salud te impidió llamar a la central antes, debes comunicar el evento dentro de las 24 horas e informar las razones."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 6351,
+        "tokens_salida": 2336,
+        "tokens_razonamiento": 0,
+        "segundos": 10.25,
+        "costo_usd": 0.001803
+      }
+    ],
+    "tokens": 8687,
+    "costo_usd": 0.001803,
+    "segundos": 10.25
+  },
+  "prueba": {
+    "id": "B24",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "si"
+    ],
+    "que_deberia_pasar": "Art. 9°, 9.26 Transmisión de mensajes urgentes: transmite los mensajes urgentes y justificados relativos a eventos cubiertos a quien el asegurado indique; sin tope ni monto."
+  }
+}

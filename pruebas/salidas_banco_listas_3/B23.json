@@ -1,0 +1,240 @@
+{
+  "modo": "completo",
+  "pregunta": "Alquilé un auto en Chile, se malogró en la carretera y pagué la grúa, ¿me lo reembolsan?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Como alquilaste el auto durante tu viaje y se averió con necesidad de grúa, la cobertura de reembolso de traslado de vehículo de alquiler aplica. Pero el reembolso tiene un tope fijado en un documento que no tengo, y solo procede si la empresa de alquiler no te reconoció ese gasto.",
+  "limite": {
+    "descripcion": "hasta el monto establecido en el Plan de Beneficio",
+    "cita": 1,
+    "cifra_en_otro_documento": {
+      "documento": "la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo)",
+      "aviso": "El tope existe, pero la cifra está en la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo). Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza contempla el reembolso de la grúa para un auto alquilado durante tu viaje, siempre que pagaste tú el costo y la empresa de alquiler no lo reconoció. El reembolso tiene un tope de dinero que se fija en el Plan de Beneficio, documento que no aparece en tu póliza, así que tendrás que pedirlo a la aseguradora para saber cuánto te devuelven.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza contempla el reembolso de la grúa para un auto alquilado durante tu viaje, siempre que pagaste tú el costo y la empresa de alquiler no lo reconoció."
+  },
+  "condiciones": [
+    {
+      "descripcion": "El reembolso tiene un tope que está fijado en el Plan de Beneficio, documento que no está en este texto, por lo que no sabes el monto.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Solo se reembolsa si pagaste tú el costo y la empresa de alquiler no lo reconoce.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "Plan de Beneficio",
+      "por_que_importa": "Es donde se fija el monto máximo del reembolso de la grúa, que no aparece en los pasajes revisados.",
+      "cita": 1
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.14",
+      "pagina": 7,
+      "paginas": [
+        7
+      ],
+      "texto_literal": "Cuando el ASEGURADO durante su viaje, haya alquilado un vehículo en una empresa dedicada al rubro de alquiler de vehículos, legalmente constituida para ese fin y el mismo sufriera desperfecto mecánico que implique un traslado en grúa, la COMPAÑÍA reembolsará al ASEGURADO: hasta el monto establecido en el Plan de Beneficio, siempre que el costo sea asumido directamente por él y no sea reconocido por la empresa que le alquiló el vehículo.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0053",
+      "posicion": [
+        61,
+        501
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.14",
+    "Cláusula Adicional de Asistencia Domiciliaria › 6. REEMBOLSO",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.30. Servicio de traslado al aeropuerto con costo",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.17. Compensación de gastos por cancelación de viaje"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0053",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.14",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        7
+      ],
+      "texto": "9.14 Reembolso de gastos de traslado de vehículo de\nalquiler Cuando el ASEGURADO durante su viaje, haya alquilado un vehículo en una empresa dedicada al rubro de alquiler de vehículos, legalmente constituida para ese fin y el mismo sufriera desperfecto mecánico que implique un traslado en grúa, la COMPAÑÍA reembolsará al ASEGURADO: hasta el monto establecido en el Plan de Beneficio, siempre que el costo sea asumido directamente por él y no sea reconocido por la empresa que le alquiló el vehículo."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0144",
+      "seccion": "Cláusula Adicional de Asistencia Domiciliaria",
+      "articulo": "6. REEMBOLSO",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        19
+      ],
+      "texto": "6. REEMBOLSO\nSi el ASEGURADO solicitará alguna de las coberturas de Asistencia Domiciliaria amparadas bajo los alcances de lo estipulado por el numeral 1° de la presente cláusula, sea por la ubicación geográfica, o por carencia de infraestructura en la zona en donde está situado el Lugar del Seguro, o por circunstancias fuera de control de la COMPAÑÍA que le impidan a ésta otorgar la mencionada cobertura, la COMPAÑÍA reembolsará al ASEGURADO, los gastos previamente autorizados por la COMPAÑÍA."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0067",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.24 Interrupción de viaje por catástrofe\nEn caso de incendio, explosión, inundación o robo con daños y violencia en el domicilio del ASEGURADO, mientras éste se encuentre de viaje, si no hubiese ninguna persona que pueda hacerse cargo de la situación y si su pasaje original de regreso no le permitiera el cambio gratuito de fecha, La COMPAÑÍA tomará a su cargo la diferencia que correspondiese o el costo de un nuevo pasaje en clase turista desde el lugar en que el ASEGURADO se encuentre hasta su lugar de residencia. Esta Asistencia deberá acreditarse mediante la presentación en las oficinas de la COMPAÑÍA del original de la denuncia policial correspondiente, dentro de las veinticuatro horas (24) siguientes de producido el suceso y/o desde la fecha en que el ASEGURADO llegue a su lugar de residencia habitual."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0073",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.30. Servicio de traslado al aeropuerto con costo",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.30 Servicio de traslado al aeropuerto con costo\nLa COMPAÑÍA le brinda al cliente la opción de traslado al aeropuerto, previa coordinación con la empresa para poner a su disposición un vehículo con la cantidad de asientos que requiera el cliente o el tipo de movilidad. El costo de este servicio es asumido por el ASEGURADO."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0056",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.17. Compensación de gastos por cancelación de viaje",
+      "parte": [
+        1,
+        2
+      ],
+      "paginas": [
+        7
+      ],
+      "texto": "9.17 Compensación de gastos por cancelación de viaje\nCuando a consecuencia de accidente o enfermedad del ASEGURADO, y/o el fallecimiento de un familiar de primer grado de consanguinidad o afinidad, sea necesario cancelar el viaje, siempre que el deceso se haya producido en el país de procedencia del ASEGURADO, LA COMPAÑÍA indemnizará al ASEGURADO hasta el monto establecido en el Plan de Beneficio, en boletos aéreos, o hasta el monto establecido en el Plan de Beneficio en porción terrestre o marítima en los términos usualmente empleados en el mercado turístico, cuando el valor de los mismos no sea reembolsable por parte de la agencia de viajes u operador turístico. También se reconocerán los costos de cancelación de hoteles y cruceros, para lo cual es indispensable que el ASEGU RADO haya abonado la totalidad de estos importes y que estos no hayan sido reintegrados por el operador turístico, la línea aérea o la empresa hotelera seleccionada, según corresponda. El ASEGURADO deberá presentar el original de la liquidación de la cancelación de la prestación de servicios para ser reembolsados.\nPara acceder a este resarcimiento se deberá informar a LA COMPAÑÍA el impedimento del viaje dentro las veinticuatro (24) horas de ocurrido el hecho que lo motiva."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Cuando el ASEGURADO durante su viaje, haya alquilado un vehículo en una empresa dedicada al rubro de alquiler de vehículos, legalmente constituida para ese fin y el mismo sufriera desperfecto mecánico que implique un traslado en grúa, la COMPAÑÍA reembolsará al ASEGURADO: hasta el monto establecido en el Plan de Beneficio, siempre que el costo sea asumido directamente por él y no sea reconocido por la empresa que le alquiló el vehículo."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "El reembolso tiene un tope que está fijado en el Plan de Beneficio, documento que no está en este texto, por lo que no sabes el monto.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Solo se reembolsa si pagaste tú el costo y la empresa de alquiler no lo reconoce.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Plan de Beneficio",
+        "por_que_importa": "Es donde se fija el monto máximo del reembolso de la grúa, que no aparece en los pasajes revisados.",
+        "cita": 1
+      }
+    ],
+    "limite": {
+      "descripcion": "hasta el monto establecido en el Plan de Beneficio",
+      "cita": 1
+    },
+    "razonamiento": "Como alquilaste el auto durante tu viaje y se averió con necesidad de grúa, la cobertura de reembolso de traslado de vehículo de alquiler aplica. Pero el reembolso tiene un tope fijado en un documento que no tengo, y solo procede si la empresa de alquiler no te reconoció ese gasto.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza contempla el reembolso de la grúa para un auto alquilado durante tu viaje, siempre que pagaste tú el costo y la empresa de alquiler no lo reconoció. El reembolso tiene un tope de dinero que se fija en el Plan de Beneficio, documento que no aparece en tu póliza, así que tendrás que pedirlo a la aseguradora para saber cuánto te devuelven."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 6798,
+        "tokens_salida": 776,
+        "tokens_razonamiento": 0,
+        "segundos": 3.79,
+        "costo_usd": 0.001068
+      }
+    ],
+    "tokens": 7574,
+    "costo_usd": 0.001068,
+    "segundos": 3.79
+  },
+  "prueba": {
+    "id": "B23",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Art. 9°, 9.14 Reembolso de gastos de traslado de vehículo de alquiler: reembolsa la grúa por desperfecto mecánico hasta el monto del Plan de Beneficio, si no lo reconoce la empresa que alquiló el auto."
+  }
+}

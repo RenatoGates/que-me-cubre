@@ -1,0 +1,367 @@
+{
+  "modo": "completo",
+  "pregunta": "Me lesioné haciendo buceo en Cozumel, ¿me cubren la atención médica?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu lesión durante el buceo podría entrar en la asistencia médica por urgencias por lesiones, pero los pasajes revisados no mencionan el buceo ni lesiones de ese tipo específicamente, así que el caso es incierto. El monto máximo está en un documento que no tengo.",
+  "limite": {
+    "descripcion": "La atención médica tiene un límite máximo, que está indicado en la Solicitud-Certificado y no en estos pasajes.",
+    "cita": 2,
+    "cifra_en_otro_documento": {
+      "documento": "tu Solicitud-Certificado",
+      "aviso": "El tope existe, pero la cifra está en tu Solicitud-Certificado. Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": "límite tomado de la primera condición citada",
+  "respuesta": "Tu póliza tiene una cobertura de asistencia médica para urgencias por lesiones durante el viaje, pero tiene un límite máximo que aparece en tu Solicitud-Certificado, que no tengo a la vista. Debes avisar a la compañía dentro de los siete días siguientes a la emergencia, y si tenías una lesión preexistente, esa parte podría no estar cubierta.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "La atención médica tiene un límite máximo, que está indicado en la Solicitud-Certificado y no en estos pasajes.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Debes avisar a la compañía lo antes posible y siempre dentro de los siete días siguientes, con comprobantes originales.",
+      "citas": [
+        3,
+        4
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si tenías una lesión o enfermedad crónica o preexistente diagnosticada antes del viaje, esa parte no quedaría cubierta por la atención de enfermedades preexistentes.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO (parte 8 de 9)",
+      "pagina": 7,
+      "paginas": [
+        7
+      ],
+      "texto_literal": "E. Asistencia Médica por Enfermedad Preexistente Conocida por el Asegurado y no resuelta Esta cobertura provee atención médica especiaIizada para urgencias y emergencias médicas por Iesiones o enfermedades crónicas o preexistentes aI inicio de vigencia de Ia póIiza, asumiendo, Ios costos invoIucrados, hasta eI Iímite indicado en Ia soIicitud-certificado.",
+      "pasaje": "P2",
+      "trozo_id": "mapfre_viajes:0010",
+      "posicion": [
+        416,
+        772
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO (parte 8 de 9)",
+      "pagina": 7,
+      "paginas": [
+        7
+      ],
+      "texto_literal": "La cobertura se otorga de acuerdo a Ia SoIicitud-Certificado con un importe de Iímite máximo.",
+      "pasaje": "P2",
+      "trozo_id": "mapfre_viajes:0010",
+      "posicion": [
+        322,
+        415
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS (parte 9 de 12)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA.",
+      "pasaje": "P3",
+      "trozo_id": "mapfre_viajes:0031",
+      "posicion": [
+        0,
+        254
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS (parte 9 de 12)",
+      "pagina": 13,
+      "paginas": [
+        13,
+        14
+      ],
+      "texto_literal": "En caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura.",
+      "pasaje": "P3",
+      "trozo_id": "mapfre_viajes:0031",
+      "posicion": [
+        481,
+        590
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 5,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO (parte 7 de 9)",
+      "pagina": 6,
+      "paginas": [
+        6
+      ],
+      "texto_literal": "Los días compIementarios comprenderán única y excIusivamente gastos de internación hospitaIaria y siempre y cuando eI vaIor asegurado por asistencia médica de Ia modaIidad de seguro contratada no haya sido ya aIcanzado.",
+      "pasaje": "P5",
+      "trozo_id": "mapfre_viajes:0009",
+      "posicion": [
+        0,
+        219
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+    "CONDICIONES GENERALES › Art. 2°.- OBJETO DEL SEGURO",
+    "CONDICIONES GENERALES › Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0072",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        28,
+        35
+      ],
+      "paginas": [
+        35,
+        36
+      ],
+      "texto": "LA COMPAÑÍA se hará cargo de Ia IocaIización y envío fuera deI Perú, de medicamentos imprescindibIes de uso habituaI de EL ASEGURADO, y siempre que no haya Ia posibiIidad de obtenerIos o reempIazarIos por otros en eI Iugar deI extranjero donde se encuentre.\nEL ASEGURADO cubrirá eI vaIor de Ios medicamentos y cuaIquier gasto, impuesto y derechos de aduana reIativa a Ia importación en eI país de destino.\nLa cobertura se otorga de acuerdo a Ia SoIicitud-Certificado de Ia póIiza.\nPara hacer uso de Ia cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cuaIquier parte deI mundo aI TeIéfono 56 (22) 27074590, Ias veinticuatro (24) horas deI día y Ios trescientos sesenta y cinco (365) días deI año, a fin de que LA COMPAÑÍA brinde su atención.\nINTERRUPCIÓN DE VIAJE POR FALLECIMIENTO DE UN FAMILIAR En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:"
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0010",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO",
+      "parte": [
+        8,
+        9
+      ],
+      "paginas": [
+        7
+      ],
+      "texto": "Quedan excIuidos de esta cobertura Ios gastos médicos y compIicaciones por afecciones crónicas, preexistentes, congénitas o recurrentes que hayan sido diagnosticadas aI Asegurado.\nSe excIuyen Ias enfermedades benignas y heridas Ieves que no imposibiIiten Ia continuación normaI deI viaje no darán Iugar a esta asistencia.\nLa cobertura se otorga de acuerdo a Ia SoIicitud-Certificado con un importe de Iímite máximo.\nE. Asistencia Médica por Enfermedad Preexistente Conocida por el Asegurado y no resuelta Esta cobertura provee atención médica especiaIizada para urgencias y emergencias médicas por Iesiones o enfermedades crónicas o preexistentes aI inicio de vigencia de Ia póIiza, asumiendo, Ios costos invoIucrados, hasta eI Iímite indicado en Ia soIicitud-certificado.\nSi EL ASEGURADO presenta padecimiento de COVID-19 y necesita asistencia, deberá presentar una prueba seroIógica y/o moIecuIar con resuItado positivo.\nF. Medicamentos Ambulatorios Cubre Ia dotación de medicamentos y/o eI reemboIso de Ios gastos en Ia compra de medicamentos necesarios (en virtud de Ia atención médica u odontoIógica cubierta por Ia asistencia) hasta eI Iímite indicado en Ia soIicitudcertificado. Se brindará Ia cobertura siempre que Ios gastos hayan ocurrido durante eI viaje y hayan sido prescritos por un médico."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0031",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 4°.- PROCEDIMIENTO PARA EL AVISO DE SINIESTRO Y PAGO DE LAS",
+      "parte": [
+        9,
+        12
+      ],
+      "paginas": [
+        13,
+        14
+      ],
+      "texto": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA.\nAtención por proveedores: Si en la zona del siniestro LA COMPAÑÍA no cuenta con proveedores, la Central de Asistencias autorizará al asegurado la opción a reembolso a fin de que busque una atención en situación de emergencia.\nEn caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura.\nREEMBOLSOS EL ASEGURADO deberá comunicar a LA COMPAÑÍA la emergencia sufrida y la asistencia recibida desde el lugar de ocurrencia, lo antes posible y siempre dentro de los siete (7) días siguientes a la fecha en que se tenga conocimiento de la ocurrencia o del beneficio, en cuyo caso deberá proveer las constancias y comprobantes originales que justifiquen tal situación.\nLA COMPAÑÍA efectuará el reembolso de gastos médicos realizados en dicha situación de emergencia, siempre y cuando hayan sido previamente autorizados por el Departamento Médico de LA COMPAÑÏA. Estos gastos le serán reembolsados por LA COMPAÑÍA contra la presentación de los comprobantes y hasta el límite indicado en su póliza y correspondiente al plan adquirido."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0054",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        10,
+        35
+      ],
+      "paginas": [
+        24,
+        25
+      ],
+      "texto": "• Copia simple del DNI o carnet de extranjería de EL ASEGURADO, en caso EL BENEFICIARIO cuente con éste.\n• Original del billete aéreo (clase turista), que acredite el costo de traslado del féretro.\nASISTENCIA ODONTOLÓGICA DE URGENCIA POR ENFERMEDAD NO PREEXISTENTE En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA brindará a EL ASEGURADO atención odontológica en el transcurso del viaje siempre que sean derivadas de urgencias por dolores intensos, infecciones, o cualquier otro imprevisto.\nEsta cobertura excluye curaciones por tratamiento de caries y toda enfermedad odontológica preexistente.\nEste beneficio se brinda de acuerdo a la Solicitud-Certificado, hasta un límite máximo.\nLa cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0009",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 2°.- OBJETO DEL SEGURO",
+      "parte": [
+        7,
+        9
+      ],
+      "paginas": [
+        6,
+        7
+      ],
+      "texto": "Los días compIementarios comprenderán única y excIusivamente gastos de internación hospitaIaria y siempre y cuando eI vaIor asegurado por asistencia médica de Ia modaIidad de seguro contratada no haya sido ya aIcanzado.\nLa hospitaIización de EL ASEGURADO por COVID-19 es considerada una enfermedad cubierta dentro de Ios Iímites contratados, siempre y cuando este haya sido adquirido durante eI viaje y fuera deI territorio nacionaI.\nRequisito para Ia atención: Prueba seroIógica y/o moIecuIar con resuItado positivo.\nIntervenciones quirúrgicas: ExcIusivamente cuando eI Departamento Médico de LA COMPAÑIA Io autorice, esta cubrirá Ios gastos por intervenciones quirúrgicas a EL ASEGURADO en Ios casos de emergencia que urgentemente así Io requieran. Terapia intensiva (UCI) y unidad coronaria:\nCuando Ia naturaIeza de Ia enfermedad o Iesiones de ELASEGURADO así Io requieran, LA COMPAÑIA garantizará Ios gastos de tratamientos de terapia intensiva (UCI) y unidad coronaria.\nEn todos Ios casos deberá existir autorización deI Departamento Médico de LA COMPAÑIA como requisito indispensabIe para que éste asuma Ia responsabiIidad económica según eI vaIor asegurado de Ia modaIidad de seguro contratada para dichos tratamientos."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P2",
+        "texto_literal": "E. Asistencia Médica por Enfermedad Preexistente Conocida por el Asegurado y no resuelta Esta cobertura provee atención médica especiaIizada para urgencias y emergencias médicas por Iesiones o enfermedades crónicas o preexistentes aI inicio de vigencia de Ia póIiza, asumiendo, Ios costos invoIucrados, hasta eI Iímite indicado en Ia soIicitud-certificado."
+      },
+      {
+        "n": 2,
+        "pasaje": "P2",
+        "texto_literal": "La cobertura se otorga de acuerdo a Ia SoIicitud-Certificado con un importe de Iímite máximo."
+      },
+      {
+        "n": 3,
+        "pasaje": "P3",
+        "texto_literal": "Atención en centros médicos con Convenio: Se le indicará al asegurado acudir a los Centros Asistenciales u Hospitales en Convenio con LA COMPAÑÍA disponibles en el área de ocurrencia del evento; siendo estas asistencias cubiertas al 100% por LA COMPAÑÍA."
+      },
+      {
+        "n": 4,
+        "pasaje": "P3",
+        "texto_literal": "En caso el ASEGURADO no cumpla con el PROCEDIMIENTO DE AVISO DE SINIESTRO, LA COMPAÑÍA no otorgará cobertura."
+      },
+      {
+        "n": 5,
+        "pasaje": "P5",
+        "texto_literal": "Los días compIementarios comprenderán única y excIusivamente gastos de internación hospitaIaria y siempre y cuando eI vaIor asegurado por asistencia médica de Ia modaIidad de seguro contratada no haya sido ya aIcanzado."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La atención médica tiene un límite máximo, que está indicado en la Solicitud-Certificado y no en estos pasajes.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Debes avisar a la compañía lo antes posible y siempre dentro de los siete días siguientes, con comprobantes originales.",
+        "citas": [
+          3,
+          4
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si tenías una lesión o enfermedad crónica o preexistente diagnosticada antes del viaje, esa parte no quedaría cubierta por la atención de enfermedades preexistentes.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Solicitud-Certificado",
+        "por_que_importa": "Aquí se fija el límite máximo de la atención médica y si la cobertura de asistencia médica fue contratada.",
+        "cita": 2
+      }
+    ],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu lesión durante el buceo podría entrar en la asistencia médica por urgencias por lesiones, pero los pasajes revisados no mencionan el buceo ni lesiones de ese tipo específicamente, así que el caso es incierto. El monto máximo está en un documento que no tengo.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza tiene una cobertura de asistencia médica para urgencias por lesiones durante el viaje, pero tiene un límite máximo que aparece en tu Solicitud-Certificado, que no tengo a la vista. Debes avisar a la compañía dentro de los siete días siguientes a la emergencia, y si tenías una lesión preexistente, esa parte podría no estar cubierta."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Solicitud-Certificado",
+      "motivo": "el nombre no está en su cita"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8152,
+        "tokens_salida": 1192,
+        "tokens_razonamiento": 0,
+        "segundos": 4.89,
+        "costo_usd": 0.001411
+      }
+    ],
+    "tokens": 9344,
+    "costo_usd": 0.001411,
+    "segundos": 4.89
+  },
+  "prueba": {
+    "id": "B15",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Art. 3° Exclusiones: excluye la práctica de buceo o inmersión en mares, ríos y lagos, entre otros deportes."
+  }
+}
