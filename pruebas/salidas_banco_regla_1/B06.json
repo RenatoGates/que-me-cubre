@@ -1,0 +1,308 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi vuelo de regreso se retrasó 8 horas y no había otro vuelo; pagué hotel y comida en el aeropuerto, ¿me lo reembolsan?",
+  "documento": "Interseguro · Seguro de Viaje Internacional",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu demora de 8 horas supera las seis horas exigidas y no mencionaste otra alternativa de transporte, por lo que la compensación por vuelo demorado aplica. Sin embargo, el reembolso tiene un tope cuyo monto no aparece en los pasajes, y debe confirmarse que el vuelo partió fuera de tu ciudad de residencia.",
+  "limite": {
+    "descripcion": "Hasta el tope de cobertura convenido, cuyo monto no aparece en los pasajes revisados.",
+    "cita": 1,
+    "cifra_en_otro_documento": {
+      "documento": "la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo)",
+      "aviso": "El tope existe, pero la cifra está en la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo). Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Sí, tu póliza contempla reintegrar gastos de hotel, comidas y comunicaciones cuando un vuelo se demora más de seis horas y no hay otra alternativa de transporte. El reembolso llega solo hasta el tope de cobertura convenido en tu plan, cuyo monto no aparece en los pasajes que revisé. Necesitarás presentar los comprobantes originales y un certificado de la aerolínea que refleje la demora.",
+  "apertura_contradictoria": {
+    "palabra": "Sí",
+    "veredicto": "con_limites",
+    "oracion": "Sí, tu póliza contempla reintegrar gastos de hotel, comidas y comunicaciones cuando un vuelo se demora más de seis horas y no hay otra alternativa de transporte."
+  },
+  "condiciones": [
+    {
+      "descripcion": "El vuelo debe haberse demorado más de seis horas consecutivas respecto de la hora programada, sin otra alternativa de transporte durante ese tiempo.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "El reembolso es hasta el tope de cobertura convenido en tu plan, por gastos de hotel, comidas y comunicaciones, contra comprobantes originales y un certificado de la aerolínea.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si el aeropuerto estuviera cerca de tu ciudad de residencia habitual, este beneficio no se brinda.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "tope de cobertura convenido",
+      "por_que_importa": "El monto máximo del reembolso no está escrito en los pasajes revisados; depende de tu plan contratado.",
+      "cita": 1
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 27 de 34)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "Compensación por vuelo demorado o cancelado Si el vuelo del Beneficiario fuera demorado por más de seis (6) horas consecutivas a la programada originalmente, y siempre y cuando no exista otra alternativa de transporte durante ellas, INTERSEGURO reintegrará hasta el tope de cobertura convenido en razón de gastos de hotel, comidas y comunicaciones realizadas durante la demora y contra la presentación de sus comprobantes originales, acompañados de un certificado de la compañía aérea reflejando la demora o cancelación sufrida por el vuelo del Beneficiario.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0064",
+      "posicion": [
+        0,
+        558
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 27 de 34)",
+      "pagina": 25,
+      "paginas": [
+        25
+      ],
+      "texto_literal": "Este beneficio no se brindará si el vuelo fuese en un aeropuerto ubicado en las proximidades de la ciudad de residencia habitual.",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0064",
+      "posicion": [
+        559,
+        688
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Interseguro · Seguro de Viaje Internacional",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más (parte 27 de 34)",
+      "pagina": 26,
+      "paginas": [
+        26
+      ],
+      "texto_literal": "Nota: este beneficio solo aplica una vez se está fuera del país de residencia habitual",
+      "pasaje": "P1",
+      "trozo_id": "interseguro_viajes:0064",
+      "posicion": [
+        885,
+        971
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "interseguro_viajes:0064",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        27,
+        34
+      ],
+      "paginas": [
+        25,
+        26
+      ],
+      "texto": "Compensación por vuelo demorado o cancelado Si el vuelo del Beneficiario fuera demorado por más de seis (6) horas consecutivas a la programada originalmente, y siempre y cuando no exista otra alternativa de transporte durante ellas, INTERSEGURO reintegrará hasta el tope de cobertura convenido en razón de gastos de hotel, comidas y comunicaciones realizadas durante la demora y contra la presentación de sus comprobantes originales, acompañados de un certificado de la compañía aérea reflejando la demora o cancelación sufrida por el vuelo del Beneficiario.\nEste beneficio no se brindará si el vuelo fuese en un aeropuerto ubicado en las proximidades de la ciudad de residencia habitual. Tampoco si el beneficiario viajara con un pasaje sujeto a disponibilidad de espacio. Este servicio no se aplica si la cancelación se debe a la quiebra y/o cesación de servicios de la línea aérea.\nNota: este beneficio solo aplica una vez se está fuera del país de residencia habitual Deportes amateur Proporciona cobertura de los deportes ecuestres, deportes de nieve, deportes de equipo, deportes de fuerza, deportes de invierno, las artes marciales, campeonatos de tiro el deporte practicado en rangos reguladas; deportes acuáticos, esquí, surf, kitesurf recreativa, buceo recreativo (hasta 15 metros), natación, patinaje, snowboard, cuando se practica como actividades de aficionados."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "interseguro_viajes:0061",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        24,
+        34
+      ],
+      "paginas": [
+        24
+      ],
+      "texto": "Compensación por demora en devolución de equipaje INTERSEGURO reintegrará al Beneficiario cuyo plan de asistencia así lo establezca, mediante la presentación de los comprobantes originales de compras de elementos de primera necesidad, realizadas durante el lapso de demora en la entrega de su equipaje. Las compras deberán ser hechas después de haber sido realizado el reclamo pertinente con la aerolínea, así como de haber dado aviso a la Central de Servicios de Asistencia y proporcionado el número PIR correspondiente otorgado por la aerolínea. Esta prestación se brindará únicamente si el equipaje no es localizado dentro de las seis (6) horas contadas a partir del arribo del vuelo. El plazo de 6 horas se refiere exclusivamente al tiempo transcurrido hasta la localización del equipaje. El lapso posterior hasta la entrega física del mismo por parte de la aerolínea está fuera de la responsabilidad de INTERSEGURO y por tanto no será tenido en cuenta en el cómputo de las 6 horas.\nSi la demora o el extravío del equipaje ocurren en vuelos de conexión, en un vuelo de regreso al país de origen y/o de residencia habitual del Beneficiario, no se otorgará compensación alguna."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "interseguro_viajes:0065",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        28,
+        34
+      ],
+      "paginas": [
+        26
+      ],
+      "texto": "Nota: Queda excluida de cobertura cualquier lesión causada por prácticas profesionales y/o de torneos, competencias, etc.\nServicio AirHelp Los Beneficiarios de INTERSEGURO cuentan con la opción de realizar sus solicitudes para el estudio de su caso ante la compañía AirHelp por vuelos demorados o cancelados.\nNota: Todas las solicitudes están sujetas a los términos y condiciones de la compañía AirHelp\n– en el siguiente link: https://www.airhelp.com/es/terminos/ Demora de vuelo = Sala VIP (por retraso mayor de 60 minutos).\nLos beneficiarios de INTERSEGURO que presenten alguna demora de más de 60 minutos en el vuelo programado, podrán acceder a las salas VIP dispuestas en los aeropuertos.\nPara acceder y obtener el beneficio deben cumplirse los siguientes requisitos:"
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "interseguro_viajes:0062",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        25,
+        34
+      ],
+      "paginas": [
+        24,
+        25
+      ],
+      "texto": "En caso tal que el equipaje sea declarado como perdido totalmente por parte de la compañía aérea, se deducirá del monto a reembolsar por concepto de “Compensación por pérdida de equipaje”, el total reembolsado por los gastos del presente beneficio.\nEste servicio opera por reembolso previa autorización de la Central de Servicios de Asistencia y regido por los tiempos establecidos en los trámites de reembolso.\nEn caso de demora de equipaje, siga estas instrucciones:\n1. Inmediatamente constatada la falta de equipaje diríjase a la compañía aérea o persona responsable dentro del mismo recinto al que llegan los equipajes. Solicite y complete el formulario P.I.R Property Irregularity Report.\n2. Antes de abandonar el aeropuerto comuníquese telefónicamente con la Central de Asistencia a efectos de notificar el extravío de su equipaje.\nAl regresar a su país de origen el Beneficiario deberá presentar por el medio indicado por la central de Asistencias, ya sea link, canales oficiales u oficinas de INTERSEGURO la siguiente documentación:\n1. Formulario P.I.R 2. Comprobantes de pago en razón de gastos de artículos de primera necesidad (elementos de higiene y ropa de primera necesidad).\n3. Itinerario original de vuelo.\nNota: la compensación por demora en devolución de equipaje aplica por bulto o carga y no por persona."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "interseguro_viajes:0047",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        10,
+        34
+      ],
+      "paginas": [
+        18
+      ],
+      "texto": "Regreso anticipado por siniestro grave en domicilio En caso de incendio, explosión, inundación o robo con daños y violencia en el domicilio de un Beneficiario, mientras éste se encuentre de viaje, si no hubiese ninguna persona que pueda hacerse cargo de la situación y si su pasaje original de regreso no le permitiera el cambio gratuito de fecha, INTERSEGURO tomará a su cargo la diferencia que correspondiese o el costo de un nuevo pasaje en clase turista desde el lugar en que el Beneficiario se encuentre hasta el aeropuerto más cercano al hogar del Beneficiario en el país de residencia. Esta solicitud de asistencia deberá acreditarse mediante la presentación en la Central de Servicios de Asistencias el original de la denuncia policial correspondiente, dentro de las veinticuatro horas siguientes al suceso. El Beneficiario deberá indefectiblemente comunicarse con la Central de Servicios de Asistencias a fin de ser autorizado.\nNo serán aceptados pedidos de reembolso sin ninguna justificación.\nCancelación de viaje contratado INTERSEGURO cubrirá hasta el tope de cobertura y según el plan contratado, las penalidades que se presenten por cancelar anticipadamente un viaje conocido como tours, paquetes turísticos, excursiones, boletos aéreos y cruceros.\nPara ser acreedor de este beneficio, el Beneficiario del voucher deberá:"
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Compensación por vuelo demorado o cancelado Si el vuelo del Beneficiario fuera demorado por más de seis (6) horas consecutivas a la programada originalmente, y siempre y cuando no exista otra alternativa de transporte durante ellas, INTERSEGURO reintegrará hasta el tope de cobertura convenido en razón de gastos de hotel, comidas y comunicaciones realizadas durante la demora y contra la presentación de sus comprobantes originales, acompañados de un certificado de la compañía aérea reflejando la demora o cancelación sufrida por el vuelo del Beneficiario."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Este beneficio no se brindará si el vuelo fuese en un aeropuerto ubicado en las proximidades de la ciudad de residencia habitual."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "Nota: este beneficio solo aplica una vez se está fuera del país de residencia habitual"
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "El vuelo debe haberse demorado más de seis horas consecutivas respecto de la hora programada, sin otra alternativa de transporte durante ese tiempo.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "El reembolso es hasta el tope de cobertura convenido en tu plan, por gastos de hotel, comidas y comunicaciones, contra comprobantes originales y un certificado de la aerolínea.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si el aeropuerto estuviera cerca de tu ciudad de residencia habitual, este beneficio no se brinda.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "tope de cobertura convenido",
+        "por_que_importa": "El monto máximo del reembolso no está escrito en los pasajes revisados; depende de tu plan contratado.",
+        "cita": 1
+      }
+    ],
+    "limite": {
+      "descripcion": "Hasta el tope de cobertura convenido, cuyo monto no aparece en los pasajes revisados.",
+      "cita": 1
+    },
+    "razonamiento": "Tu demora de 8 horas supera las seis horas exigidas y no mencionaste otra alternativa de transporte, por lo que la compensación por vuelo demorado aplica. Sin embargo, el reembolso tiene un tope cuyo monto no aparece en los pasajes, y debe confirmarse que el vuelo partió fuera de tu ciudad de residencia.",
+    "cubre": "con_limites",
+    "respuesta": "Sí, tu póliza contempla reintegrar gastos de hotel, comidas y comunicaciones cuando un vuelo se demora más de seis horas y no hay otra alternativa de transporte. El reembolso llega solo hasta el tope de cobertura convenido en tu plan, cuyo monto no aparece en los pasajes que revisé. Necesitarás presentar los comprobantes originales y un certificado de la aerolínea que refleje la demora."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7814,
+        "tokens_salida": 1066,
+        "tokens_razonamiento": 0,
+        "segundos": 4.6,
+        "costo_usd": 0.001314
+      }
+    ],
+    "tokens": 8880,
+    "costo_usd": 0.001314,
+    "segundos": 4.6
+  },
+  "prueba": {
+    "id": "B06",
+    "poliza": "interseguro_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Compensación por vuelo demorado o cancelado: más de 6 horas sin otra alternativa de transporte; reintegra hotel, comidas y comunicaciones hasta el tope convenido, con comprobantes y certificado de la aerolínea."
+  }
+}

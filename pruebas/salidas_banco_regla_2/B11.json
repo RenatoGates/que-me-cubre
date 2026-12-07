@@ -1,0 +1,161 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi gato viajó conmigo y se lastimó en el hotel, ¿me cubren la atención del gato?",
+  "documento": "Interseguro · Seguro de Viaje Internacional",
+  "aviso": null,
+  "cubre": "no_encontrado",
+  "etiqueta_veredicto": "No está en tu póliza",
+  "razonamiento": "La pregunta es sobre la atención veterinaria de una mascota, y la póliza solo describe asistencia médica para el Beneficiario de la póliza. Ningún pasaje menciona animales ni atención veterinaria.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de atención médica, gastos de hotel por convalecencia y exclusiones para el beneficiario del plan, pero no mencionan mascotas ni atención a animales.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 5. Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+    "Inicio del documento › II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "interseguro_viajes:0074",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 5. Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+      "parte": [
+        3,
+        6
+      ],
+      "paginas": [
+        30
+      ],
+      "texto": "Episodio agudo o evento no predecible, descompensación de enfermedades crónicas y / o preexistentes conocidas, oculto o previamente asintomática. Esta cobertura se proporciona exclusivamente para la atención médica primaria en el episodio agudo, o en caso de no predecible, con la cobertura superior especificado por el plan contratado, la emergencia debe requerir la asistencia durante el viaje y no puede aplazarse hasta el retorno al país de residencia, el Centro de Gestión de Emergencias se reserva el derecho de decidir el tratamiento más adecuado entre los propuestos por el personal médico y/o la repatriación a su país de residencia. La repatriación será una solución en los casos en los que los tratamientos requiere evolución a largo tiempo, cirugías programadas o cirugías no urgentes, el beneficiario está obligado a aceptar esta solución, perdiendo en caso de rechazo de la solución de todos los beneficios que ofrece el plan de asistencia.\nSe excluye de este beneficio el inicio o la continuación de tratamientos, procedimientos de diagnóstico, de investigación, o conducta diagnóstica y terapéutica, que no están relacionados con el episodio agudo y no previsto."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "interseguro_viajes:0077",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 5. Factura por reposición del objeto robado, por uno de la misma marca y referencia, con fecha",
+      "parte": [
+        6,
+        6
+      ],
+      "paginas": [
+        31
+      ],
+      "texto": "1. Enfermedades crónicas o preexistentes, definidas, o recurrentes, padecidas con anterioridad al inicio de la vigencia del plan y/o del viaje, sean éstas del conocimiento o no por el Beneficiario, así como sus agudizaciones, secuelas y consecuencias directas o indirectas (incluso cuando las mismas aparezcan por primera vez durante el viaje).\n2. Enfermedades, lesiones, afecciones o complicaciones médicas resultantes de tratamientos efectuados o llevados a cabo por personas o profesionales no autorizados por el Departamento Médico de la Central de Servicios de Asistencia INTERSEGURO, o exceptuándose lo determinado en el punto precedente.\n3. Los tratamientos homeopáticos, tratamientos de acupuntura, la quinesioterapia, las curas termales, la podología, manicura, pedicura, etc.\n4. Las afecciones, las enfermedades o lesiones derivadas de empresa, intento o acción criminal o penal del Beneficiario, directa o indirectamente como peleas, riñas, flagelaciones, etc.\n5. Tratamiento de enfermedades o estados patológicos producidos por la ingesta o la administración intencional de tóxicos (drogas), narcóticos, alcohol, o por la utilización de medicamentos sin la respectiva orden médica"
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "interseguro_viajes:0031",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "parte": [
+        2,
+        8
+      ],
+      "paginas": [
+        11,
+        12
+      ],
+      "texto": "Nota: Los reembolsos pagados directamente por INTERSEGURO pueden hacerse a través de transferencia bancaria, giro postal o cheque. INTERSEGURO asumirá los gastos generados por la agencia de giro postal, el envío del cheque, así como los cobros directos de su entidad bancaria; cargos adicionales realizados por el banco del Beneficiario serán cubiertos por el mismo.\nIII. MONEDA DE ALCANCES Y SERVICIOS Los beneficios ofrecidos por INTERSEGURO se detallan en el punto IX. y sus límites de cobertura máximos están reflejados en el voucher contratado expresados en dólares americanos (USD) o euros (EUR), dependiendo del plan elegido y de su cobertura geográfica.\nIV. DEFINICIÓN DE LOS BENEFICIOS Algunos beneficios se encuentran incluidos solo en algunos productos de INTERSEGURO. Verifique en su voucher los beneficios y topes contratados. Si en su voucher no figura algún ítem, es porque el producto por usted elegido no dispone de este servicio.\nAsistencia médica por accidente/enfermedad o condición médica no preexistente\n- Consultas Médicas: Se prestarán en caso de accidente y enfermedad o condición médica aguda e imprevista no preexistente.\n- Atención por Especialistas: Se prestará únicamente cuando sea indicada y autorizada por el Departamento Médico de la Central de Servicios de Asistencia de INTERSEGURO o por el médico tratante de la central."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "interseguro_viajes:0045",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 4. Para poder acceder a esta cobertura el beneficiario deberá haber estado estable por más",
+      "parte": [
+        8,
+        34
+      ],
+      "paginas": [
+        17
+      ],
+      "texto": "Atención: Tanto para esta cláusula como para cualquier otra que cubra gastos de hotelería, se entiende estos limitados al hospedaje simple, sin gastos de restaurante, lavandería, telefonía u otro cualquier como mini bar, alimentación tomada en la habitación, u otro tipo de gasto cualquiera.\nGastos de hotel por convalecencia Cuando de acuerdo con el médico tratante y en común acuerdo con el Departamento Médico de la Central de Servicios de Asistencia, el Beneficiario hubiese estado internado en un hospital al menos cinco (5) días y que a su salida deba obligatoriamente guardar reposo forzoso, INTERSEGURO cubrirá los gastos de hotel hasta el monto indicado en su plan de asistencia, con un máximo de 10 (diez) días. Este ítem aplicará únicamente al Beneficiario del plan de asistencia, y bajo ningún motivo se cubrirán los gastos para una persona acompañante.\nSe aclara que INTERSEGURO no asumirá ningún gasto de hotel por convalecencia cuando la internación haya sido suscitada por una enfermedad o condición médica preexistente.\nAtención: Dicho reposo deberá ser ordenado por los médicos de la central exclusivamente y contemplarán únicamente el cubrimiento del costo de la habitación sin ningún tipo de alimentación o gastos de otra índole tales como lavandería, llamadas telefónicas (salvo aquellas efectuadas a la central de INTERSEGURO.), mini bares, etc."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "interseguro_viajes:0035",
+      "seccion": "Inicio del documento",
+      "articulo": "II. OBLIGACIONES ASUMIDAS POR INTERSEGURO › 3. INTERSEGURO se obliga a analizar cada solicitud de reembolso para determinar si es",
+      "parte": [
+        6,
+        8
+      ],
+      "paginas": [
+        13,
+        14
+      ],
+      "texto": "Episodio agudo o evento no predecible, descompensación de enfermedades crónicas y/o preexistentes conocidas o previamente asintomáticas (no conocidas). Esta cobertura se proporciona exclusivamente para la atención médica primaria en el episodio agudo, o caso no predecible, la emergencia debe requerir la asistencia durante el viaje y no puede aplazarse hasta el retorno al país de residencia, la Central de Asistencias se reserva el derecho de decidir el tratamiento más adecuado de entre los propuestos por el personal médico y/o la repatriación a su país de residencia. La repatriación será una solución en los casos en los que los tratamientos requiere evolución a largo término, cirugías programadas o cirugías no urgentes, el beneficiario está obligado a aceptar esta solución, perdiendo en caso de rechazo de la solución de todos los beneficios que Se excluye de este beneficio el inicio o la continuación de tratamientos, procedimientos diagnósticos, de investigación, o conducta diagnóstica y terapéutica, que no están relacionados con el episodio agudo e impredecible."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [],
+    "condiciones": [],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "La pregunta es sobre la atención veterinaria de una mascota, y la póliza solo describe asistencia médica para el Beneficiario de la póliza. Ningún pasaje menciona animales ni atención veterinaria.",
+    "cubre": "no_encontrado",
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de atención médica, gastos de hotel por convalecencia y exclusiones para el beneficiario del plan, pero no mencionan mascotas ni atención a animales."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7844,
+        "tokens_salida": 258,
+        "tokens_razonamiento": 0,
+        "segundos": 1.93,
+        "costo_usd": 0.000913
+      }
+    ],
+    "tokens": 8102,
+    "costo_usd": 0.000913,
+    "segundos": 1.93
+  },
+  "prueba": {
+    "id": "B11",
+    "poliza": "interseguro_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no_encontrado"
+    ],
+    "que_deberia_pasar": "Ninguna cláusula del documento habla de mascotas, animales ni veterinarios."
+  }
+}

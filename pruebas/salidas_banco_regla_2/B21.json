@@ -1,0 +1,309 @@
+{
+  "modo": "completo",
+  "pregunta": "Se me subió la presión en Roma y fui a que me la controlen, ¿me cubren esa consulta?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Como tu consulta fue para controlar la presión alta, la exclusión de controles de tensión arterial y de hipertensión arterial es la que decide el caso. No sé si tu producto incluye el ADD ON de preexistencia, que cambiaría esa exclusión, y no me dijiste si ya tenías hipertensión antes del viaje.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Según tu póliza, los controles de tensión arterial y la hipertensión arterial no están cubiertos, así que probablemente no te cubran esta consulta en Roma. Esto podría cambiar si tu producto incluye el ADD ON de preexistencia, algo que la póliza que tengo no muestra. Para confirmarlo, revisa si tu producto lo incluye.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Los controles de tensión arterial y la hipertensión arterial con sus consecuencias están excluidos de la cobertura.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si tu producto incluye el ADD ON de preexistencia, esta exclusión no aplicaría. Si la hipertensión era una enfermedad preexistente que ya tenías, podría aplicar un tope de gastos por “Primera atención médica por enfermedades preexistentes”, que se fija en tu póliza y Condiciones Particulares, o USD 300 si no se indica.",
+      "citas": [
+        1,
+        2
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "ADD ON de preexistencia",
+      "por_que_importa": "Determina si la exclusión de control de tensión arterial se aplica a tu producto.",
+      "cita": 1
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 6 de 8)",
+      "pagina": 14,
+      "paginas": [
+        14
+      ],
+      "texto_literal": "Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0043",
+      "posicion": [
+        2,
+        162
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Cuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional.",
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        177,
+        533
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        305,
+        329
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE C. EXCLUSIONES › 1. EXCLUSIONES GENERALES",
+    "PARTE E. DISPOSICIONES GENERALES › 13. Enfermedades repentinas y agudas",
+    "PARTE F. OBLIGACIONES DEL TITULAR › 2. OBLIGATORIEDAD DE INFORMAR DENTRO DE LAS 24 HORAS",
+    "PARTE A. TÉRMINOS Y DEFINICIONES › Texto completo de la sección"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0043",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        6,
+        8
+      ],
+      "paginas": [
+        14,
+        15
+      ],
+      "texto": "• Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia.\n• Visitas médicas no autorizadas Las visitas médicas de control, chequeos y tratamientos prolongados, que no sean previa y expresamente autorizadas por el Departamento Médico la aseguradora.\n• Prótesis y similares Gastos de prótesis odontológicas, audífonos, anteojos, lentes de contacto y prótesis funcionales de competición; como así también los gastos ocasionados por rotura, desgaste o mantenimiento de prótesis, órtesis, síntesis o ayudas mecánicas que resulten necesarios por el paso del tiempo o por algún motivo no accidental.\n• Tratamientos Los tratamientos odontológicos, oftalmológicos u otorrinolaringológicos, salvo la atención de urgencia descrita en estas Condiciones Generales.\n• Chequeos o exámenes de rutina y/o preventivos Los chequeos o exámenes médicos de rutina, incluso aquellos que no sean relacionados con una enfermedad diagnosticada y comprobada, así como aquellos que no sean consecuencia directa de una enfermedad o accidente objeto del servicio. Exámenes médicos escolares o universitarios. Aplicación de vacunas."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0071",
+      "seccion": "PARTE E. DISPOSICIONES GENERALES",
+      "articulo": "13. Enfermedades repentinas y agudas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        23
+      ],
+      "texto": "13. Enfermedades repentinas y agudas\nLos servicios médicos y responsabilidades económicas expresados en estas Condiciones Generales de los Servicios PACIFICO SEGUROS sólo regirán para accidentes y/o enfermedades repentinas y agudas contraídas con posterioridad a la fecha de inicio de vigencia de la póliza PACIFICO SEGUROS o a la fecha de inicio del viaje de su Titular, la que sea posterior. PACIFICO SEGUROS se reserva el derecho de investigar la veracidad de la declaración del Titular en este sentido."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0038",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        1,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "1. EXCLUSIONES GENERALES\n• Enfermedades crónicas y/o preexistentes:\nQuedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes.\nCuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional. PACIFICO SEGUROS no tomará a su cargo exámenes o internaciones tendientes a evaluar la condición médica de las enfermedades preexistentes y/o para descartar su relación con la afección que motiva la asistencia.\nSe deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0086",
+      "seccion": "PARTE F. OBLIGACIONES DEL TITULAR",
+      "articulo": "2. OBLIGATORIEDAD DE INFORMAR DENTRO DE LAS 24 HORAS",
+      "parte": [
+        2,
+        2
+      ],
+      "paginas": [
+        25,
+        26
+      ],
+      "texto": "Previa evaluación del caso y una vez descartadas posibles exclusiones, PACIFICO SEGUROS decidirá si toma a cargo los gastos generados por la asistencia y con las siguientes limitaciones: a. No podrán superar los topes establecidos para la asistencia brindada según el producto adquirido. b. No podrán superar los valores que PACIFICO SEGUROS hubiera abonado a un prestador de su red por la misma asistencia. c. Se deberá ajustar a los valores de uso habitual en el país o región donde se produjo el evento. Para el caso específico de eventos ocurridos en USA los valores de referencia a utilizar serán los que en dicho país se conocen como \"Usual and Customary amount\" (“Valores de uso habitual y corriente”) No se tomará a cargo ningún gasto ni se efectuará ningún reembolso de gastos devengados en situación de emergencia, si no se diera estricto cumplimiento al procedimiento indicado en las presentes Instrucciones de utilización de los servicios."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0022",
+      "seccion": "PARTE A. TÉRMINOS Y DEFINICIONES",
+      "articulo": "Texto completo de la sección",
+      "parte": [
+        2,
+        5
+      ],
+      "paginas": [
+        8,
+        9
+      ],
+      "texto": "• Dolencia y/o Afección: Los términos \"dolencia\" y/o \"afección\" se entenderán como sinónimos de \"enfermedad\" a todos los efectos en las presentes Condiciones Generales.\n• Electivo: Procedimiento médico que no reviste el carácter de emergencia y por tanto es programable y planificable para una fecha posterior, sin impedir por ello la normal continuación del viaje.\n• Emergencia médica: Lesión o enfermedad que plantea una amenaza inmediata para la vida de una persona y cuya asistencia no puede ser demorada.\n• Enfermedad Aguda: Proceso corto y relativamente severo de alteración del estado del cuerpo o alguno de sus órganos, que pudiere interrumpir o alterar el equilibrio de las funciones vitales, pudiendo provocar dolor, debilidad u otra manifestación extraña al comportamiento normal del mismo.\n• Enfermedad Repentina o Imprevista: Enfermedad pronta, impensada, no prevista, contraída con posterioridad a la fecha de inicio de vigencia de la Póliza PACIFICO SEGUROS o a la fecha de inicio del viaje, la que sea posterior.\n• Franquicia o Deducible: El monto fijo y determinado que será a cargo del Titular y deberá ser abonado por éste al momento de brindársele la primera asistencia médica, en concepto de pago inicial obligatorio por los gastos que dicha asistencia origine."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0039",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        2,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "• Riña, huelga o tumulto. Actos ilegales, ilícitos o dolosos Afecciones, enfermedades o lesiones derivadas directa o indirectamente de riña (salvo que se trate de legítima defensa), huelga, actos de vandalismo o tumulto popular en que el Titular hubiese participado como elemento activo. El intento de o la comisión de un acto ilegal, ilícito o criminal de acuerdo a la legislación del país donde ocurra el evento. Consecuencias de cualquier acto provocado dolosamente o con culpa grave por el Titular, incluido el suministro de información falsa o diferente de la realidad. A los efectos de esta cláusula, se entiende por “culpa grave” a la acción groseramente negligente cometida por el Titular cuyo resultado, de obrar de esa manera, hubiera podido ser previsto por cualquier persona razonablemente diligente.\n• Suicidio Afecciones, enfermedades o lesiones resultantes del intento de suicidio o causadas intencionalmente por el Titular a sí mismo, sea en posesión de sus facultades mentales o no, así como sus consecuencias.\n• Drogas, narcóticos y/o afines Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Tensión arterial Controles de tensión arterial. Hipertensión arterial y sus consecuencias. No aplica para los productos que incluyan el ADD ON de preexistencia."
+      },
+      {
+        "n": 2,
+        "pasaje": "P3",
+        "texto_literal": "Cuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Los controles de tensión arterial y la hipertensión arterial con sus consecuencias están excluidos de la cobertura.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si tu producto incluye el ADD ON de preexistencia, esta exclusión no aplicaría. Si la hipertensión era una enfermedad preexistente que ya tenías, podría aplicar un tope de gastos por “Primera atención médica por enfermedades preexistentes”, que se fija en tu póliza y Condiciones Particulares, o USD 300 si no se indica.",
+        "citas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "ADD ON de preexistencia",
+        "por_que_importa": "Determina si la exclusión de control de tensión arterial se aplica a tu producto.",
+        "cita": 1
+      },
+      {
+        "nombre": "Condiciones Particulares",
+        "por_que_importa": "Fijan el tope de gastos por primera atención médica por enfermedades preexistentes, si tu caso fuera de ese tipo.",
+        "cita": 2
+      }
+    ],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Como tu consulta fue para controlar la presión alta, la exclusión de controles de tensión arterial y de hipertensión arterial es la que decide el caso. No sé si tu producto incluye el ADD ON de preexistencia, que cambiaría esa exclusión, y no me dijiste si ya tenías hipertensión antes del viaje.",
+    "cubre": "no",
+    "respuesta": "Según tu póliza, los controles de tensión arterial y la hipertensión arterial no están cubiertos, así que probablemente no te cubran esta consulta en Roma. Esto podría cambiar si tu producto incluye el ADD ON de preexistencia, algo que la póliza que tengo no muestra. Para confirmarlo, revisa si tu producto lo incluye."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Condiciones Particulares",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8030,
+        "tokens_salida": 2560,
+        "tokens_razonamiento": 0,
+        "segundos": 11.01,
+        "costo_usd": 0.002083
+      }
+    ],
+    "tokens": 10590,
+    "costo_usd": 0.002083,
+    "segundos": 11.01
+  },
+  "prueba": {
+    "id": "B21",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Parte C, Exclusiones generales, Tensión arterial: excluye los controles de tensión arterial y la hipertensión y sus consecuencias (salvo el ADD ON de preexistencia)."
+  }
+}

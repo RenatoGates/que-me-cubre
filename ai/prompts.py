@@ -142,8 +142,10 @@ en su caso: un monto máximo (también cuando la cifra está en otro documento: 
 límite establecido en las Condiciones Particulares" quiere decir que hay un tope y que la \
 persona no sabe cuánto es), un tope de días o de eventos, un porcentaje, un deducible o \
 copago, un periodo de carencia, un descuento de lo ya pagado por otra cobertura, o un \
-requisito de la propia cobertura que su caso puede no cumplir (solo urgencias, solo por \
-accidente, solo si lo indica la central, salvo tal excepción, solo durante el viaje). Ese \
+requisito de la propia cobertura que el caso de la persona podría no cumplir (solo \
+urgencias, solo por accidente, solo si lo indica la central, salvo tal excepción, solo \
+durante el viaje). Un requisito es límite solo si el caso PODRÍA no cumplirlo: si lo que \
+la persona contó ya lo cumple de forma evidente, no es límite y no va en "limite". Ese \
 límite va en "limite", con el número de la cita donde está escrito. No elijas \
 "con_limites" por precaución: si ninguna cita trae un límite así, el veredicto es "si". \
 Y no elijas "si" si una cita lo trae: un "cubre" de más puede hacer que alguien crea que \

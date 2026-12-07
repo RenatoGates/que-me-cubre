@@ -1,0 +1,329 @@
+{
+  "modo": "completo",
+  "pregunta": "Tomé unos tragos de más en una fiesta en Cancún y me caí por las escaleras, ¿me cubren la atención?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Tu caída ocurrió después de tomar alcohol, y la póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas. No está claro si la caída fue causada por el alcohol o por otro motivo, y los pasajes revisados no tratan una caída en una fiesta de forma específica.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas, así que si la caída fue causada por el alcohol, no estaría cubierta. Si la caída no tuvo relación con el alcohol, esa exclusión no aplicaría, pero los pasajes que revisé no dicen nada específico sobre caídas. Te conviene revisar con tu aseguradora cómo se aplica esta exclusión en tu caso.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "La póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo. Tomar tragos y luego caerte por las escaleras podría quedar dentro de esta exclusión si la caída se produjo por el alcohol.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la caída fue consecuencia de un acto notoriamente peligroso o de grave imprudencia, también podría aplicar la exclusión de actos riesgosos, según lo que haya pasado.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones (parte 1 de 3)",
+      "pagina": 3,
+      "paginas": [
+        3
+      ],
+      "texto_literal": "Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo.",
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0010",
+      "posicion": [
+        458,
+        763
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 8 de 8)",
+      "pagina": 15,
+      "paginas": [
+        15
+      ],
+      "texto_literal": "Las enfermedades o lesiones derivadas de actos notoriamente peligrosos o riesgosos, de grave imprudencia del Titular, sean en forma directa o indirecta",
+      "pasaje": "P5",
+      "trozo_id": "pacifico_viajes:0045",
+      "posicion": [
+        44,
+        195
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        179,
+        203
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        214,
+        235
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE C. EXCLUSIONES › 1. EXCLUSIONES GENERALES",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones",
+    "PARTE B. COBERTURAS › 2. COBERTURAS BÁSICAS"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0039",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        2,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "• Riña, huelga o tumulto. Actos ilegales, ilícitos o dolosos Afecciones, enfermedades o lesiones derivadas directa o indirectamente de riña (salvo que se trate de legítima defensa), huelga, actos de vandalismo o tumulto popular en que el Titular hubiese participado como elemento activo. El intento de o la comisión de un acto ilegal, ilícito o criminal de acuerdo a la legislación del país donde ocurra el evento. Consecuencias de cualquier acto provocado dolosamente o con culpa grave por el Titular, incluido el suministro de información falsa o diferente de la realidad. A los efectos de esta cláusula, se entiende por “culpa grave” a la acción groseramente negligente cometida por el Titular cuyo resultado, de obrar de esa manera, hubiera podido ser previsto por cualquier persona razonablemente diligente.\n• Suicidio Afecciones, enfermedades o lesiones resultantes del intento de suicidio o causadas intencionalmente por el Titular a sí mismo, sea en posesión de sus facultades mentales o no, así como sus consecuencias.\n• Drogas, narcóticos y/o afines Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0009",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        2,
+        3
+      ],
+      "texto": "1. Coberturas Básicas\nLas coberturas básicas del seguro son las siguientes:\n• Muerte Accidental.\n• Pérdida de equipaje.\nLa cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro.\nCoberturas y/o beneficios adicionales (según se contrate)\n• Gastos y asistencias médicos por accidente y/o enfermedad no preexistente\n• Dolencias preexistentes y dolencias crónicas\n• Gastos odontológicos de urgencia\n• Medicamentos por atención ambulatoria y hospitalización\n• Acompañamiento de menores y/o mayores\n• Traslado de un familiar\n• Estancia de un familiar\n• Alojamiento de la persona que acompañará al asegurado en caso de hospitalización cuando viaja solo\n• Demora en la entrega del equipaje\n• Cancelación de viaje\n• Reembolso de gastos por vuelo demorado o cancelado\n• Cubrir diferencia de tarifa por viaje de regreso retrasado o anticipado\n• Reemplazo del ejecutivo\n• Robo de computador portátil\n• Robo en cajero automático\n• Protección de compras\n• Asistencia por responsabilidad en un accidente\n• Anticipo de fondos para fianzas\n• Repatriación o traslados funerarios\n• Servicios de asistencia en viajes\n• Viajes en el extranjero El detalle de las coberturas se encuentra señalado en el acápite 2 de la parte B de las Condiciones Generales de la Póliza."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0010",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones",
+      "parte": [
+        1,
+        3
+      ],
+      "paginas": [
+        3
+      ],
+      "texto": "2. Principales exclusiones\nEntre otras exclusiones, se encuentran excluidos de los efectos de la presente Póliza, los daños o pérdidas que tenga su origen en, o provengan de, u ocurran en:\n• Riña, huelga o tumulto. Actos ilegales, ilícitos o dolosos\n• Afecciones, enfermedades o lesiones resultantes del intento de suicidio o causadas intencionalmente por el Titular a sí mismo, sea en posesión de sus facultades mentales o no, así como sus consecuencias.\n• Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0027",
+      "seccion": "PARTE B. COBERTURAS",
+      "articulo": "2. COBERTURAS BÁSICAS",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        10
+      ],
+      "texto": "2. COBERTURAS BÁSICAS\nEl seguro cubre los daños personales y materiales que pueda sufrir el ASEGURADO con ocasión del viaje en el lugar declarado, hasta el límite de la suma asegurada contratada especificada en las Condiciones Particulares.\nLas coberturas básicas son las siguientes:"
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0045",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        8,
+        8
+      ],
+      "paginas": [
+        15
+      ],
+      "texto": "• Actos riesgosos, imprudencia, negligencia Las enfermedades o lesiones derivadas de actos notoriamente peligrosos o riesgosos, de grave imprudencia del Titular, sean en forma directa o indirecta, así como las derivadas de imprudencia, negligencia, impericia y/o acciones temerarias en la conducción de cualquier tipo de vehículos, contraviniendo normas de tránsito y/o seguridad internacional o del país del que se trate, tanto conducidos por el Titular como por un tercero, incluso excursiones contratadas.\n• Validez geográfica Están excluidos los países en guerra civil o extranjera (Ejemplos, incluyendo, pero no limitado a: Afganistán, Irak, Sudán, Somalia, Corea del Norte, etc.), y todo servicio originado dentro de una distancia menor a 100 km del lugar de residencia habitual del Beneficiario, salvo que el producto adquirido indique lo contrario.\nEn los países donde PACIFICO SEGUROS no presta asistencia, se limita únicamente al reembolso de gastos médicos en las circunstancias y condiciones establecidas en las Condiciones Generales de los servicios."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0038",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        1,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "1. EXCLUSIONES GENERALES\n• Enfermedades crónicas y/o preexistentes:\nQuedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes.\nCuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional. PACIFICO SEGUROS no tomará a su cargo exámenes o internaciones tendientes a evaluar la condición médica de las enfermedades preexistentes y/o para descartar su relación con la afección que motiva la asistencia.\nSe deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria."
+    },
+    {
+      "id": "P7",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0040",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        3,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "• Atención por personas o profesionales ajenos Enfermedades, lesiones, afecciones, consecuencias o complicaciones resultantes de tratamientos o asistencias recibidas por el Titular de parte de personas o profesionales no pertenecientes o autorizadas por la aseguradora."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+      },
+      {
+        "n": 2,
+        "pasaje": "P3",
+        "texto_literal": "Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+      },
+      {
+        "n": 3,
+        "pasaje": "P5",
+        "texto_literal": "Las enfermedades o lesiones derivadas de actos notoriamente peligrosos o riesgosos, de grave imprudencia del Titular, sean en forma directa o indirecta"
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "La póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo. Tomar tragos y luego caerte por las escaleras podría quedar dentro de esta exclusión si la caída se produjo por el alcohol.",
+        "citas": [
+          1,
+          2
+        ]
+      }
+    ],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la caída fue consecuencia de un acto notoriamente peligroso o de grave imprudencia, también podría aplicar la exclusión de actos riesgosos, según lo que haya pasado.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu caída ocurrió después de tomar alcohol, y la póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas. No está claro si la caída fue causada por el alcohol o por otro motivo, y los pasajes revisados no tratan una caída en una fiesta de forma específica.",
+    "cubre": "no",
+    "respuesta": "Tu póliza excluye las lesiones derivadas de la ingestión de bebidas alcohólicas, así que si la caída fue causada por el alcohol, no estaría cubierta. Si la caída no tuvo relación con el alcohol, esa exclusión no aplicaría, pero los pasajes que revisé no dicen nada específico sobre caídas. Te conviene revisar con tu aseguradora cómo se aplica esta exclusión en tu caso."
+  },
+  "descartes": [
+    {
+      "tipo": "cita",
+      "n": 1,
+      "texto": "Afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo.",
+      "motivo": "no está literal en ningún pasaje"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8048,
+        "tokens_salida": 853,
+        "tokens_razonamiento": 0,
+        "segundos": 3.98,
+        "costo_usd": 0.001231
+      }
+    ],
+    "tokens": 8901,
+    "costo_usd": 0.001231,
+    "segundos": 3.98
+  },
+  "prueba": {
+    "id": "B19",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Parte C, Exclusiones generales, Drogas, narcóticos y/o afines: excluye lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+  }
+}

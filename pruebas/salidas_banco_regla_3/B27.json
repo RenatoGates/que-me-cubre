@@ -1,0 +1,272 @@
+{
+  "modo": "completo",
+  "pregunta": "Perdí mi pasaporte en Roma, ¿el seguro me paga el trámite del pasaporte nuevo?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Tu pasaporte es un documento personal extraviado, y el artículo 9.29 dice expresamente que la compañía no paga los costos de reemplazarlo. Lo único que sí ofrece esa cobertura es asesoría sobre qué procedimientos seguir.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza no paga el trámite del pasaporte nuevo, porque dice que la compañía no se hace cargo de los gastos de reemplazar documentos personales extraviados o robados. Sí te asesora sobre los pasos a seguir, pero no realiza por ti esos trámites.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "La póliza no paga los gastos ni costos de reemplazar documentos personales extraviados o robados, como el pasaporte.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        404,
+        561
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0065",
+      "posicion": [
+        52,
+        230
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Plan de Beneficios",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Plan de Beneficios» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Plan de Beneficios",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.28. Transferencia de fondos para fianza legal",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "pasaje": "P2",
+      "trozo_id": "rimac_viajes:0064",
+      "posicion": [
+        302,
+        320
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Tabla de Beneficios",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Tabla de Beneficios» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Tabla de Beneficios",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.31. Envío de efectivo por emergencia",
+      "pagina": 9,
+      "paginas": [
+        9
+      ],
+      "pasaje": "P4",
+      "trozo_id": "rimac_viajes:0067",
+      "posicion": [
+        285,
+        304
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.28. Transferencia de fondos para fianza legal",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.31. Envío de efectivo por emergencia",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.25. Sustitución de ejecutivos"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0065",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.29. Asistencia por extravío y/o robo de documentos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.29 Asistencia por extravío y/o robo de documentos\nLa COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito. Dicho asesoramiento no comprenderá en ningún caso la realización de aquellos trámites personales que el ASEGURADO debiere realizar con motivo de robo y/o extravío ocurrido. La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0064",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.28. Transferencia de fondos para fianza legal",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.28 Transferencia de fondos para fianza legal\nDurante el viaje, en caso de necesidad imperiosa e imprevista y contra previo depósito en la oficina de la COMPAÑÍA, éste último gestionará la entrega al ASEGURADO, en el país donde se encuentre, de las sumas dinerarias hasta el límite especificado en el Plan de Beneficios. Esta cobertura será aplicada una sola vez por cada año de vigencia de la Póliza de Seguro. Si el ASEGURADO fuese encarcelado como consecuencia de un accidente de tránsito, la COMPAÑÍA gestionará el envío de los importes hasta el límite establecido en el Plan de Beneficios, para hacer frente al pago de la fianza penal, debiendo previamente ser depositado el monto referido en la oficina de la COMPAÑÍA."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0060",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.24. Interrupción de viaje por catástrofe",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.24 Interrupción de viaje por catástrofe\nEn caso de incendio, explosión, inundación o robo con daños y violencia en el domicilio del ASEGURADO, mientras éste se encuentre de viaje, si no hubiese ninguna persona que pueda hacerse cargo de la situación y si su pasaje original de regreso no le permitiera el cambio gratuito de fecha, La COMPAÑÍA tomará a su cargo la diferencia que correspondiese o el costo de un nuevo pasaje en clase turista desde el lugar en que el ASEGURADO se encuentre hasta su lugar de residencia. Esta Asistencia deberá acreditarse mediante la presentación en las oficinas de la COMPAÑÍA del original de la denuncia policial correspondiente, dentro de las veinticuatro horas (24) siguientes de producido el suceso y/o desde la fecha en que el ASEGURADO llegue a su lugar de residencia habitual."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0067",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.31. Envío de efectivo por emergencia",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        9
+      ],
+      "texto": "9.31 Envío de efectivo por emergencia\nDurante el viaje, en caso de necesidad imperiosa e imprevista y contra previo depósito en la oficina de la COMPAÑÍA, éste gestionará la entrega al ASEGURADO en el país donde se encuentre, de las sumas dinerarias hasta el límite especificado en la Tabla de Beneficios.\nEsta cobertura será aplicada una sola vez por cada año de vigencia de la Póliza de Seguro."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0061",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.25. Sustitución de ejecutivos",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.25 Sustitución de ejecutivos\nEn el caso de que el ASEGURADO se encontrara en viaje de negocios en el extranjero y fuese internado por una emergencia médica grave que le impida proseguir con su cometido profesional, la COMPAÑÍA se hará cargo del pasaje en clase turista, sujeto a disponibilidad de plazas, de la persona que su empresa designe como sustituto y de los gastos de hotel hasta un máximo de US$ 80.00 (Ochenta Dólares de los Estados Unidos de América) diarios durante cinco (05) días."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, boletos aéreos, tarjetas de créditos robadas o extraviados."
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "La COMPAÑÍA brindará asesoría al ASEGURADO sobre los procedimientos que debe seguir en caso de extravío y/o robo de documentos personales, boletos aéreos y/o tarjetas de crédito."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "La póliza no paga los gastos ni costos de reemplazar documentos personales extraviados o robados, como el pasaporte.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu pasaporte es un documento personal extraviado, y el artículo 9.29 dice expresamente que la compañía no paga los costos de reemplazarlo. Lo único que sí ofrece esa cobertura es asesoría sobre qué procedimientos seguir.",
+    "cubre": "no",
+    "respuesta": "Tu póliza no paga el trámite del pasaporte nuevo, porque dice que la compañía no se hace cargo de los gastos de reemplazar documentos personales extraviados o robados. Sí te asesora sobre los pasos a seguir, pero no realiza por ti esos trámites."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 6752,
+        "tokens_salida": 539,
+        "tokens_razonamiento": 0,
+        "segundos": 2.83,
+        "costo_usd": 0.000945
+      }
+    ],
+    "tokens": 7291,
+    "costo_usd": 0.000945,
+    "segundos": 2.83
+  },
+  "prueba": {
+    "id": "B27",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Art. 9°, 9.29 Asistencia por extravío y/o robo de documentos: solo asesoría; la compañía no se hace cargo de los gastos de reemplazo de documentos personales."
+  }
+}
