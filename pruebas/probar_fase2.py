@@ -167,11 +167,13 @@ def main_() -> int:
 
     # --- Superposiciones ---
     a, b = radiografia.guardada(CHUBB), radiografia.guardada("pacifico_viajes")
-    falso = Falso(superposicion={"pares": [{"a": "A1", "b": "B1", "por_que": "Las dos cubren lo mismo."},
-                                           {"a": "A1", "b": "A2", "por_que": "misma póliza"}, {"a": "A1", "b": "B99", "por_que": "inventada"},
-                                           {"a": "B1", "b": "A1", "por_que": "repetida"}]})
+    falso = Falso(superposicion={"pares": [{"a": "A1", "b": "B1", "mismo_riesgo": True, "por_que": "Las dos cubren lo mismo."},
+                                           {"a": "A1", "b": "A2", "mismo_riesgo": True, "por_que": "misma póliza"},
+                                           {"a": "A1", "b": "B99", "mismo_riesgo": True, "por_que": "inventada"},
+                                           {"a": "B1", "b": "A1", "mismo_riesgo": True, "por_que": "repetida"},
+                                           {"a": "A2", "b": "B2", "mismo_riesgo": False, "por_que": "No comparten el mismo riesgo."}]})
     r = radiografia.superposiciones([("Chubb", a), ("Pacífico", b)], falso)
-    caso("superposiciones: queda solo el par válido, con las citas verificadas de cada póliza",
+    caso("superposiciones: queda solo el par válido (sin el que el modelo marcó como otro riesgo), con las citas verificadas",
          r["modo"] == "superposicion" and len(r["pares"]) == 1 and r["pares"][0]["a"]["poliza"] == "Chubb"
          and r["pares"][0]["a"]["citas"] and r["pares"][0]["b"]["citas"], r.get("pares"))
     caso("superposiciones: con una sola póliza con coberturas no compara", radiografia.superposiciones([("Chubb", a)], falso)["modo"] == "sin_datos")

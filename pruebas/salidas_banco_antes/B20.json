@@ -1,0 +1,489 @@
+{
+  "modo": "completo",
+  "pregunta": "Tengo diabetes desde hace años y me descompensé en Miami, ¿me cubren la atención?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu diabetes desde hace años y la descompensación en Miami sugieren una enfermedad preexistente, que los pasajes excluyen salvo la primera atención con tope. No sé si la diabetes está declarada como preexistente ni cuál es el tope exacto, así que el resultado es incierto.",
+  "limite": {
+    "descripcion": "Para enfermedades preexistentes, solo la primera atención médica, hasta el tope de las Condiciones Particulares (o USD 300 si no se indica), y solo durante un viaje internacional.",
+    "cita": 3
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza excluye los estudios y tratamientos relacionados con enfermedades preexistentes, pero paga la primera atención médica hasta un tope que fijan tus Condiciones Particulares. La emergencia médica no está limitada por esa regla. El monto exacto no está en los pasajes que revisé, así que conviene revisar tus Condiciones Particulares.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "Si la diabetes se considera enfermedad preexistente, la aseguradora solo paga la primera atención médica hasta el tope de las Condiciones Particulares, y si estas no lo indican, USD 300, durante un viaje internacional.",
+      "citas": [
+        1,
+        3
+      ]
+    },
+    {
+      "descripcion": "La limitación de pago no alcanza a la atención médica por emergencia que resulte necesaria.",
+      "citas": [
+        4
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Los estudios y tratamientos relacionados con enfermedades preexistentes están excluidos, salvo el tope de primera atención.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si la diabetes no fue declarada o tiene una condición que la póliza trata como preexistente, aplicaría esta exclusión; la póliza menciona una cobertura de dolencias preexistentes y crónicas, cuyo límite está en las Condiciones Particulares o el Certificado de Seguro.",
+      "citas": [
+        5,
+        6
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Enfermedades crónicas y/o preexistentes:",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        27,
+        67
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Quedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        68,
+        176
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Cuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        177,
+        533
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 4,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "texto_literal": "Se deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        745,
+        972
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 5,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "texto_literal": "Dolencias preexistentes y dolencias crónicas",
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        373,
+        417
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 6,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "texto_literal": "La cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro.",
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        120,
+        236
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 1 de 8)",
+      "pagina": 13,
+      "paginas": [
+        13
+      ],
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0038",
+      "posicion": [
+        305,
+        329
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P2",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        214,
+        235
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE C. EXCLUSIONES › 1. EXCLUSIONES GENERALES",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+    "PARTE E. DISPOSICIONES GENERALES › 13. Enfermedades repentinas y agudas",
+    "PARTE E. DISPOSICIONES GENERALES › 11. Asistencias en curso",
+    "PARTE E. DISPOSICIONES GENERALES › 6. Adquisición del producto fuera del país de residencia"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0038",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        1,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "1. EXCLUSIONES GENERALES\n• Enfermedades crónicas y/o preexistentes:\nQuedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes.\nCuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional. PACIFICO SEGUROS no tomará a su cargo exámenes o internaciones tendientes a evaluar la condición médica de las enfermedades preexistentes y/o para descartar su relación con la afección que motiva la asistencia.\nSe deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0009",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        2,
+        3
+      ],
+      "texto": "1. Coberturas Básicas\nLas coberturas básicas del seguro son las siguientes:\n• Muerte Accidental.\n• Pérdida de equipaje.\nLa cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro.\nCoberturas y/o beneficios adicionales (según se contrate)\n• Gastos y asistencias médicos por accidente y/o enfermedad no preexistente\n• Dolencias preexistentes y dolencias crónicas\n• Gastos odontológicos de urgencia\n• Medicamentos por atención ambulatoria y hospitalización\n• Acompañamiento de menores y/o mayores\n• Traslado de un familiar\n• Estancia de un familiar\n• Alojamiento de la persona que acompañará al asegurado en caso de hospitalización cuando viaja solo\n• Demora en la entrega del equipaje\n• Cancelación de viaje\n• Reembolso de gastos por vuelo demorado o cancelado\n• Cubrir diferencia de tarifa por viaje de regreso retrasado o anticipado\n• Reemplazo del ejecutivo\n• Robo de computador portátil\n• Robo en cajero automático\n• Protección de compras\n• Asistencia por responsabilidad en un accidente\n• Anticipo de fondos para fianzas\n• Repatriación o traslados funerarios\n• Servicios de asistencia en viajes\n• Viajes en el extranjero El detalle de las coberturas se encuentra señalado en el acápite 2 de la parte B de las Condiciones Generales de la Póliza."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0071",
+      "seccion": "PARTE E. DISPOSICIONES GENERALES",
+      "articulo": "13. Enfermedades repentinas y agudas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        23
+      ],
+      "texto": "13. Enfermedades repentinas y agudas\nLos servicios médicos y responsabilidades económicas expresados en estas Condiciones Generales de los Servicios PACIFICO SEGUROS sólo regirán para accidentes y/o enfermedades repentinas y agudas contraídas con posterioridad a la fecha de inicio de vigencia de la póliza PACIFICO SEGUROS o a la fecha de inicio del viaje de su Titular, la que sea posterior. PACIFICO SEGUROS se reserva el derecho de investigar la veracidad de la declaración del Titular en este sentido."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0069",
+      "seccion": "PARTE E. DISPOSICIONES GENERALES",
+      "articulo": "11. Asistencias en curso",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        22
+      ],
+      "texto": "11. Asistencias en curso\nEn el caso de aquellas asistencias médicas autorizadas que se encuentren todavía en curso al momento del fin de la vigencia, y que impidan el retorno del Titular a su país de origen, se considerará extendida la vigencia del producto PACIFICO SEGUROS previa autorización del departamento médico de PACIFICO SEGUROS quien continuará prestando servicio hasta que el beneficiario se encuentre en condiciones de retornar al lugar de su residencia o hasta que se haya consumido el monto máximo global.\nÚnicamente para los servicios y gastos que guarden relación con la asistencia en curso y no así para las que se generen con posterioridad a la fecha original de finalización de vigencia."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0064",
+      "seccion": "PARTE E. DISPOSICIONES GENERALES",
+      "articulo": "6. Adquisición del producto fuera del país de residencia",
+      "parte": [
+        3,
+        3
+      ],
+      "paginas": [
+        21
+      ],
+      "texto": "Cuando un producto PACIFICO SEGUROS sea adquirido luego de comenzado el viaje y sea solicitada asistencia, PACIFICO SEGUROS no asumirá ninguna responsabilidad económica derivada de la misma si de los reportes médicos obtenidos se estableciera que los síntomas, en caso de asistencia médica en particular o, en general, que el evento que da origen a la asistencia, fue anterior a la fecha de emisión del producto, aun cuando se haya originado o manifestado estando en viaje."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0039",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        2,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "• Riña, huelga o tumulto. Actos ilegales, ilícitos o dolosos Afecciones, enfermedades o lesiones derivadas directa o indirectamente de riña (salvo que se trate de legítima defensa), huelga, actos de vandalismo o tumulto popular en que el Titular hubiese participado como elemento activo. El intento de o la comisión de un acto ilegal, ilícito o criminal de acuerdo a la legislación del país donde ocurra el evento. Consecuencias de cualquier acto provocado dolosamente o con culpa grave por el Titular, incluido el suministro de información falsa o diferente de la realidad. A los efectos de esta cláusula, se entiende por “culpa grave” a la acción groseramente negligente cometida por el Titular cuyo resultado, de obrar de esa manera, hubiera podido ser previsto por cualquier persona razonablemente diligente.\n• Suicidio Afecciones, enfermedades o lesiones resultantes del intento de suicidio o causadas intencionalmente por el Titular a sí mismo, sea en posesión de sus facultades mentales o no, así como sus consecuencias.\n• Drogas, narcóticos y/o afines Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+    },
+    {
+      "id": "P7",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0040",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        3,
+        8
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "• Atención por personas o profesionales ajenos Enfermedades, lesiones, afecciones, consecuencias o complicaciones resultantes de tratamientos o asistencias recibidas por el Titular de parte de personas o profesionales no pertenecientes o autorizadas por la aseguradora."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Enfermedades crónicas y/o preexistentes:"
+      },
+      {
+        "n": 2,
+        "pasaje": "P1",
+        "texto_literal": "Quedan expresamente excluidos los estudios y/o los tratamientos relacionados con enfermedades Preexistentes."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "Cuando se trate de enfermedades excluidas, PACIFICO SEGUROS sólo tomará a su cargo gastos hasta el tope indicado en su póliza y Condiciones Particulares en concepto de “Primera atención médica por enfermedades preexistentes”, cuando no se indique esta cláusula, el tope será de USD 300, siempre y cuando la misma se produzca durante un viaje internacional."
+      },
+      {
+        "n": 4,
+        "pasaje": "P1",
+        "texto_literal": "Se deja expresa constancia que la limitación indicada en el párrafo precedente se refiere única y exclusivamente a la responsabilidad económica de PACIFICO SEGUROS y no a la atención médica por emergencia que resulte necesaria."
+      },
+      {
+        "n": 5,
+        "pasaje": "P2",
+        "texto_literal": "Dolencias preexistentes y dolencias crónicas"
+      },
+      {
+        "n": 6,
+        "pasaje": "P2",
+        "texto_literal": "La cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "Si la diabetes se considera enfermedad preexistente, la aseguradora solo paga la primera atención médica hasta el tope de las Condiciones Particulares, y si estas no lo indican, USD 300, durante un viaje internacional.",
+        "citas": [
+          1,
+          3
+        ]
+      },
+      {
+        "descripcion": "La limitación de pago no alcanza a la atención médica por emergencia que resulte necesaria.",
+        "citas": [
+          4
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Los estudios y tratamientos relacionados con enfermedades preexistentes están excluidos, salvo el tope de primera atención.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si la diabetes no fue declarada o tiene una condición que la póliza trata como preexistente, aplicaría esta exclusión; la póliza menciona una cobertura de dolencias preexistentes y crónicas, cuyo límite está en las Condiciones Particulares o el Certificado de Seguro.",
+        "citas": [
+          5,
+          6
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Condiciones Particulares",
+        "por_que_importa": "Fijan el tope de 'Primera atención médica por enfermedades preexistentes' y el límite de las dolencias preexistentes y crónicas.",
+        "cita": 3
+      },
+      {
+        "nombre": "Certificado de Seguro",
+        "por_que_importa": "Puede fijar el límite de la cobertura de dolencias preexistentes y crónicas.",
+        "cita": 6
+      }
+    ],
+    "limite": {
+      "descripcion": "Para enfermedades preexistentes, solo la primera atención médica, hasta el tope de las Condiciones Particulares (o USD 300 si no se indica), y solo durante un viaje internacional.",
+      "cita": 3
+    },
+    "razonamiento": "Tu diabetes desde hace años y la descompensación en Miami sugieren una enfermedad preexistente, que los pasajes excluyen salvo la primera atención con tope. No sé si la diabetes está declarada como preexistente ni cuál es el tope exacto, así que el resultado es incierto.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza excluye los estudios y tratamientos relacionados con enfermedades preexistentes, pero paga la primera atención médica hasta un tope que fijan tus Condiciones Particulares. La emergencia médica no está limitada por esa regla. El monto exacto no está en los pasajes que revisé, así que conviene revisar tus Condiciones Particulares."
+  },
+  "descartes": [
+    {
+      "tipo": "no_incluido",
+      "texto": "Condiciones Particulares",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    },
+    {
+      "tipo": "no_incluido",
+      "texto": "Certificado de Seguro",
+      "motivo": "ya está en el bloque de mencionadas pero ausentes"
+    }
+  ],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7752,
+        "tokens_salida": 1359,
+        "tokens_razonamiento": 0,
+        "segundos": 5.9,
+        "costo_usd": 0.001455
+      }
+    ],
+    "tokens": 9111,
+    "costo_usd": 0.001455,
+    "segundos": 5.9
+  },
+  "primer_intento": {
+    "modo": "solo_clausulas",
+    "error": "SalidaInvalida",
+    "error_detalle": "Claude: la respuesta se cortó al llegar al tope de 8000 tokens."
+  },
+  "prueba": {
+    "id": "B20",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Parte C, Enfermedades crónicas y/o preexistentes: excluidas, salvo la primera atención médica hasta el tope de las Condiciones Particulares, o USD 300 si no se indica."
+  }
+}

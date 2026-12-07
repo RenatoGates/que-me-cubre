@@ -14,6 +14,11 @@ class Textos {
       'texto en la mano. No es asesoría legal ni de seguros, puede equivocarse, y no reemplaza lo que diga tu aseguradora.';
 
   static const botonPremium = 'Desbloquear funciones premium';
+  /// En la pantalla de subida: el condicionado general y las condiciones particulares o el
+  /// certificado son dos documentos distintos, y los montos suelen estar en el segundo.
+  static const dosDocumentos =
+      'Elige juntos el condicionado general y tus condiciones particulares o certificado: cuentan como una sola póliza y con '
+      'los dos te puedo decir los montos.';
   static const masDetalles = 'Mientras más detalles des, mejor te puedo responder.';
   static const ejemploPregunta = 'Escribe o dicta tu pregunta. Por ejemplo: me robaron las maletas en el aeropuerto, ¿me cubre?';
   static const funcionesPremium = [
@@ -23,6 +28,9 @@ class Textos {
     'Más consultas para tus casos',
   ];
   static const sinConexion = 'No pude conectarme. Vuelve a intentar en un momento.';
+  static const subidaLenta = 'Tu póliza está tardando demasiado en leerse. Si tiene muchas páginas, sube solo el '
+      'condicionado y tus condiciones particulares, o vuelve a intentar en un minuto.';
+  static const servidorReiniciando = 'El servicio se está reiniciando. Vuelve a intentar en un minuto.';
   static const consentimiento =
       'Acepto la política de privacidad y que se guarde el texto de mi póliza y mis consultas, que pueden incluir datos de salud.';
   static const privacidadCorta =

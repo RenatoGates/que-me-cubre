@@ -1,0 +1,299 @@
+{
+  "modo": "completo",
+  "pregunta": "Viajaba con un pasaje sujeto a espacio disponible, porque mi papá trabaja en la aerolínea, y el vuelo se demoró 8 horas, ¿me reembolsan la comida y el hotel?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Viajaste con pasaje sujeto a disponibilidad de espacio, y los pasajes revisados excluyen expresamente ese caso de este beneficio de reembolso por demora. El hecho de que tu papá trabaje en la aerolínea no aparece en los pasajes como un factor relevante.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza no te reembolsa la comida ni el hotel en este caso. Excluye de este beneficio a quienes viajan con pasaje sujeto a disponibilidad de espacio. Solo respondo sobre lo que dice la póliza cargada.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "El vuelo debe ser de línea aérea regular y demorado por más de seis horas; el reembolso es contra comprobantes de comidas, hotelería y comunicaciones.",
+      "citas": [
+        3
+      ]
+    },
+    {
+      "descripcion": "La cobertura se otorga según la Solicitud-Certificado de la póliza, que fija un límite máximo.",
+      "citas": [
+        2
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Quedan excluidos los viajes con pasaje sujeto a disponibilidad de espacio.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "Solicitud-Certificado de la póliza",
+      "por_que_importa": "Es donde se indica si esta cláusula está contratada y cuál es el límite máximo de reembolso.",
+      "cita": 2
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 16 de 30)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "Queda excluido de este beneficio, la condición de EL ASEGURADO que viaja con pasaje aéreo sujeto a disponibilidad de espacio, o si la demora cancelación o negación de embarque se producen por caso fortuito o de fuerza mayor, o a la quiebra y /o cesación de servicios de la línea aérea.",
+      "pasaje": "P4",
+      "trozo_id": "mapfre_viajes:0052",
+      "posicion": [
+        0,
+        285
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 16 de 30)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "La cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza con un límite máximo.",
+      "pasaje": "P4",
+      "trozo_id": "mapfre_viajes:0052",
+      "posicion": [
+        286,
+        381
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 15 de 30)",
+      "pagina": 29,
+      "paginas": [
+        29
+      ],
+      "texto_literal": "LA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original.",
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0051",
+      "posicion": [
+        209,
+        611
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0051",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        15,
+        30
+      ],
+      "paginas": [
+        29
+      ],
+      "texto": "Las Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original.\nPara acceder a este beneficio, EL ASEGURADO deberá comunicarse, inmediatamente después de confirmarse la demora o cancelación de su vuelo original, con la central de LA COMPAÑÍA sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56(22) 340 7000 (opción 2), las veinticuatro\n(24) horas del día y los trescientos sesenta y cinco (365) días del año, de forma posterior deberá a LA COMPAÑÍA, el original de la constancia escrita de la línea aérea que certifique la demora o cancelación sufrida."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0057",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        21,
+        30
+      ],
+      "paginas": [
+        33
+      ],
+      "texto": "En el evento de producirse una demora en la localización del equipaje del ASEGURADO durante el transporte internacional en avión de línea aérea regular, y siempre que éste se hubiere consignado en el mismo vuelo de EL ASEGURADO; LA COMPAÑÍA reembolsará al ASEGURADO, hasta el monto indicado en su póliza, por gastos derivados de la compra de artículos de primera necesidad efectuados en el lapso de la demora en la localización de su equipaje y únicamente si éste no es encontrado dentro de las treinta y seis (36) horas siguientes contadas a partir del momento de recibir LA COMPAÑÍA la notificación de la falta de dicho equipaje.\nProcedimiento:\nSe entenderá por artículos de primera necesidad aquellos elementos básicos e indispensables de vestimenta y aseo que le permitan al ASEGURADO superar momentáneamente la situación de emergencia.\nPara estos efectos, sólo se reembolsará los gastos asociados a una muda básica de ropa y los artículos mínimos de aseo personal. Quedará expresamente excluido de reembolso cualquier otro artículo que no cumpla estos criterios.\nLA COMPAÑÍA se reserva el derecho a calificar la efectividad de tratarse de artículos de primera necesidad antes de proceder al reembolso de los gastos asociados a éstos.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0061",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        25,
+        30
+      ],
+      "paginas": [
+        36,
+        37,
+        38
+      ],
+      "texto": "Cuando se haya brindado esta cobertura, El ASEGURADO deberá transferir a LA COMPAÑÍA el (los) cupón(es) correspondiente(s) al (a los) tramo(s) no utilizado(s) del boleto aéreo original o su contravalor.\n340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin de que LA COMPAÑÍA brinde su atención.\nDIFERENCIA DE TARIFA POR VIAJE DE REGRESO RETRASADO O ANTICIPADO En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA sólo se hará cargo de la diferencia del costo del pasaje aéreo de regreso de EL ASEGURADO en clase turista o económica, cuando su pasaje original sea de ida y vuelta, de tarifa reducida, con fecha fija o fecha limitada de regreso, y no se pueda respetar dicha fecha a raíz de enfermedad o accidente de EL ASEGURADO.\nEste beneficio sólo será aplicable cuando EL ASEGURADO hubiere sido asistido médicamente con autorización de la central de asistencia.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0052",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        16,
+        30
+      ],
+      "paginas": [
+        29,
+        30
+      ],
+      "texto": "Queda excluido de este beneficio, la condición de EL ASEGURADO que viaja con pasaje aéreo sujeto a disponibilidad de espacio, o si la demora cancelación o negación de embarque se producen por caso fortuito o de fuerza mayor, o a la quiebra y /o cesación de servicios de la línea aérea.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza con un límite máximo.\nLOCALIZACIÓN Y TRANSPORTE DE EQUIPAJES Y EFECTOS PERSONALES En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA brindará a EL ASEGURADO TITULAR el servicio de asesoría para la denuncia del robo o extravío de su equipaje y efectos personales, y para la colaboración en las gestiones tendientes a localizarlos, siempre y cuando hayan sido consignados o declarados en el mismo vuelo internacional en el que viaja EL ASEGURADO.\nEn caso de recuperación de dichos bienes, LA COMPAÑÍA prestará el servicio de transporte y traslado de ellos hasta su lugar de destino en el viaje previsto por EL ASEGURADO o hasta su domicilio, según sus instrucciones."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0050",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        14,
+        30
+      ],
+      "paginas": [
+        28,
+        29
+      ],
+      "texto": "TRANSMISIÓN DE MENSAJES URGENTES En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nDurante el viaje de EL ASEGURADO, LA COMPAÑÍA se encargará de transmitir los mensajes urgentes y justificados, relativos a cualquiera de los eventos objeto de las prestaciones contempladas en las Condiciones Generales de la póliza y de sus Cláusulas Adicionales contratadas por servicios de asistencia.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza.\nPara hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nREEMBOLSO DE GASTOS POR VUELO DEMORADO (MÁS DE 6 HORAS) O CANCELADO En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P4",
+        "texto_literal": "Queda excluido de este beneficio, la condición de EL ASEGURADO que viaja con pasaje aéreo sujeto a disponibilidad de espacio, o si la demora cancelación o negación de embarque se producen por caso fortuito o de fuerza mayor, o a la quiebra y /o cesación de servicios de la línea aérea."
+      },
+      {
+        "n": 2,
+        "pasaje": "P4",
+        "texto_literal": "La cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza con un límite máximo."
+      },
+      {
+        "n": 3,
+        "pasaje": "P1",
+        "texto_literal": "LA COMPAÑÍA reembolsará a EL ASEGURADO, contra presentación de comprobantes fehacientes de gastos de comidas, hotelería y comunicaciones, realizados en el lapso de la demora, si su vuelo de línea aérea regular es demorado por más de seis (6) horas, siempre y cuando no tenga ninguna otra alternativa de transporte dentro de las seis (6) horas desde la hora de partida programada para su vuelo original."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "El vuelo debe ser de línea aérea regular y demorado por más de seis horas; el reembolso es contra comprobantes de comidas, hotelería y comunicaciones.",
+        "citas": [
+          3
+        ]
+      },
+      {
+        "descripcion": "La cobertura se otorga según la Solicitud-Certificado de la póliza, que fija un límite máximo.",
+        "citas": [
+          2
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Quedan excluidos los viajes con pasaje sujeto a disponibilidad de espacio.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Solicitud-Certificado de la póliza",
+        "por_que_importa": "Es donde se indica si esta cláusula está contratada y cuál es el límite máximo de reembolso.",
+        "cita": 2
+      }
+    ],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Viajaste con pasaje sujeto a disponibilidad de espacio, y los pasajes revisados excluyen expresamente ese caso de este beneficio de reembolso por demora. El hecho de que tu papá trabaje en la aerolínea no aparece en los pasajes como un factor relevante.",
+    "cubre": "no",
+    "respuesta": "Tu póliza no te reembolsa la comida ni el hotel en este caso. Excluye de este beneficio a quienes viajan con pasaje sujeto a disponibilidad de espacio. Solo respondo sobre lo que dice la póliza cargada."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8069,
+        "tokens_salida": 924,
+        "tokens_razonamiento": 0,
+        "segundos": 4.02,
+        "costo_usd": 0.001269
+      }
+    ],
+    "tokens": 8993,
+    "costo_usd": 0.001269,
+    "segundos": 4.02
+  },
+  "prueba": {
+    "id": "B13",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Vuelo demorado: queda excluido el asegurado que viaja con pasaje aéreo sujeto a disponibilidad de espacio."
+  }
+}

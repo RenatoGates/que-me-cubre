@@ -19,7 +19,9 @@ Al cliente va solo lo verificado: se quitan la salida cruda del modelo y los des
 
 from __future__ import annotations
 
+import asyncio
 import datetime as dt
+import io
 import hashlib
 import hmac
 import os
@@ -42,7 +44,7 @@ from pydantic import BaseModel, Field  # noqa: E402
 from starlette.formparsers import MultiPartParser  # noqa: E402
 
 from ai import consulta as flujo  # noqa: E402
-from ai import clinicas, embeddings, pasos, radiografia, renipress, subida  # noqa: E402
+from ai import clinicas, embeddings, farmacias, pasos, radiografia, renipress, subida  # noqa: E402
 from ai.llm import ErrorLLM, LimiteAlcanzado, ProveedorNoDisponible, config, obtener_proveedor  # noqa: E402
 from ai.recuperacion import metodo_efectivo  # noqa: E402
 from ai.respuesta import Poliza, responder  # noqa: E402
@@ -53,6 +55,14 @@ VERSION = "1.4.0"
 POLITICA = config("QMC_POLITICA_URL") or "https://renatogates.github.io/que-me-cubre/privacidad/"
 TERMINOS = config("QMC_TERMINOS_URL") or "https://renatogates.github.io/que-me-cubre/terminos/"
 MAX_ARCHIVOS = 6
+# Leer un PDF con los dos extractores cuesta ~1,2 s por página en el plan gratuito de Render
+# (11 páginas: 16 s, medido el 2026-12-06). La app espera 150 s: con este tope, una póliza
+# entra con margen. Un PDF de cientos de páginas ocupaba la CPU varios minutos y las demás
+# subidas se quedaban esperando hasta «no pude conectarme».
+MAX_PAGINAS = int(os.environ.get("QMC_MAX_PAGINAS", "90"))
+# Una lectura a la vez: la siguiente espera hasta ESPERA_LECTURA segundos y si no, se avisa.
+_lectura = asyncio.Semaphore(1)
+ESPERA_LECTURA = 40
 MAX_BYTES = 20 * 1024 * 1024  # por archivo
 MultiPartParser.spool_max_size = MAX_BYTES + 1
 
@@ -313,6 +323,16 @@ def pdf_de_ejemplo(poliza_id: str) -> FileResponse:
     return FileResponse(almacen.ruta_pdf(poliza_id), media_type="application/pdf", filename=f"{poliza_id}.pdf")
 
 
+def _contar_paginas(nombre: str, datos: bytes) -> int:
+    """Cuántas páginas trae el PDF, sin leer su texto (es rápido aun en uno grande)."""
+    from pypdf import PdfReader
+
+    try:
+        return len(PdfReader(io.BytesIO(datos)).pages)
+    except Exception as e:  # noqa: BLE001 - PDF dañado o protegido
+        raise error(422, "poliza_ilegible", f"{nombre}: no pude leer ese PDF; puede estar dañado o protegido.") from e
+
+
 @api.post("/polizas", status_code=201)
 async def subir_poliza(request: Request, archivos: list[UploadFile] = File(...),
                        x_dispositivo: str | None = Header(default=None)) -> dict:
@@ -327,15 +347,26 @@ async def subir_poliza(request: Request, archivos: list[UploadFile] = File(...),
         if not datos.startswith(b"%PDF"):
             raise error(400, "no_es_pdf", f"{a.filename}: no es un PDF.")
         pares.append((a.filename or "poliza.pdf", datos))
+    paginas = sum(_contar_paginas(n, d) for n, d in pares)
+    if paginas > MAX_PAGINAS:
+        raise error(413, "demasiadas_paginas",
+                    f"Son {paginas} páginas y puedo leer hasta {MAX_PAGINAS}. Sube solo el condicionado general "
+                    "y tus condiciones particulares o certificado.")
     lim = limites()
     if not lim.tomar("s" + clave_dispositivo(dispositivo), lim.limite_subidas):
         raise error(429, "limite_subidas", f"Alcanzaste el límite de pólizas subidas por hoy. Se renuevan el {lim.renueva_manana()}.")
+    try:
+        await asyncio.wait_for(_lectura.acquire(), ESPERA_LECTURA)
+    except asyncio.TimeoutError:
+        raise error(503, "leyendo_otra", "Estoy terminando de leer otra póliza. Vuelve a intentar en un minuto.") from None
     try:
         poliza = await run_in_threadpool(subida.poliza_de_pdfs, pares)
     except subida.PolizaIlegible as e:
         raise error(422, "poliza_ilegible", str(e)) from e
     except Exception as e:  # noqa: BLE001 - PDF dañado o protegido
         raise error(422, "poliza_ilegible", "No pude leer ese PDF: puede estar dañado o protegido.") from e
+    finally:
+        _lectura.release()
     return resumen_poliza(subidas.guardar(poliza, clave_dispositivo(dispositivo)), poliza)
 
 
@@ -892,6 +923,19 @@ def mapa_con_internamiento() -> dict:
     qué distrito está la persona, sin enviar la ubicación a nadie."""
     return {"aviso": "Son establecimientos registrados en SUSALUD, no la red de tu aseguradora.",
             "fuente": renipress.fuente(), "establecimientos": _con_internamiento()}
+
+
+@lru_cache(maxsize=1)
+def _farmacias() -> list:
+    return farmacias.cargar()
+
+
+@api.get("/mapa/farmacias")
+def mapa_farmacias() -> dict:
+    """Farmacias y boticas de todo el país según OpenStreetMap: [nombre o null, lat, lon]. Como
+    con los hospitales, el cliente calcula las cercanas sin enviar la ubicación a nadie."""
+    return {"aviso": "Son las farmacias que figuran en OpenStreetMap: puede faltar alguna o haber cerrado.",
+            "fuente": farmacias.fuente(), "farmacias": _farmacias()}
 
 
 @lru_cache(maxsize=1)

@@ -60,7 +60,8 @@ def main() -> int:
     caso("dos PDF: mismos trozos y mismo texto que el PDF entero",
          [t.texto for t in partida.indice.trozos] == [t.texto for t in una.indice.trozos],
          f"{len(partida.indice.trozos)} frente a {len(una.indice.trozos)}")
-    caso("dos PDF: el nombre dice cuántos archivos son", partida.nombre == "Tu póliza (2 archivos)", partida.nombre)
+    caso("el nombre es el de sus archivos, sin «.pdf»", (una.nombre, subida.nombre_de([("mi_seguro_BCP.PDF", b"")])) == ("chubb", "mi seguro BCP"),
+         (una.nombre, partida.nombre))
     caso("dos PDF: la huella cambia si cambia el orden",
          subida.huella([parte1, parte2]) != subida.huella([parte2, parte1]))
 

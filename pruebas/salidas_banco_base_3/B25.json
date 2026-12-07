@@ -1,0 +1,218 @@
+{
+  "modo": "completo",
+  "pregunta": "Quiero aprovechar el viaje para hacerme una cirugía estética en Colombia, ¿me la cubre el seguro?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Lo que planeas es una cirugía estética, y la póliza excluye expresamente los tratamientos de cirugía estética, sin distinguir el país donde se realicen.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza no cubre los tratamientos cosméticos ni de cirugía estética, así que una cirugía estética en Colombia tampoco estaría cubierta. Solo respondo sobre lo que dice la póliza cargada.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "Los tratamientos de cirugía estética no están cubiertos por la póliza.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS (parte 3 de 5)",
+      "pagina": 4,
+      "paginas": [
+        4
+      ],
+      "texto_literal": "n) Tratamientos cosméticos, de cirugía estética y reconstrucción.",
+      "pasaje": "P1",
+      "trozo_id": "rimac_viajes:0031",
+      "posicion": [
+        398,
+        463
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.1. Asistencia médica por accidente y por Enfermedad"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0031",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "parte": [
+        3,
+        5
+      ],
+      "paginas": [
+        4,
+        5
+      ],
+      "texto": "l) Afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo. m ) Controles de tensión arterial o enfermedades relacionadas con la hipertensión o hipotensión arterial, sincopes o secuelas glandulares y sus consecuencias, salvo en cuanto a atención inicial de urgencia con compromiso vital hasta la estabilización de los signos vitales del Beneficiario.\nn) Tratamientos cosméticos, de cirugía estética y reconstrucción.\no) Síndrome de inmuno deficiencia adquirida, SIDA y HIV en todas sus formas, secuelas y consecuencias.\nEnfermedades venéreas y/o en general todo tipo de prestación, examen y/o tratamiento que no haya recibido la autorización previa de la Central de Asistencia.\nEn caso de constatarse que el motivo del viaje fuera el tratamiento en el extranjero de una enfermedad de base, y que el tratamiento actual tiene alguna vinculación directa o indirecta con la dolencia previa motivo del viaje, la COMPAÑÍA quedará relevada de otorgar cobertura. A tal fin la COMPAÑÍA se reserva el derecho de investigar la conexión del hecho actual con la dolencia previa."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0036",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.1. Asistencia médica por accidente y por Enfermedad",
+      "parte": [
+        2,
+        2
+      ],
+      "paginas": [
+        5
+      ],
+      "texto": "E. Intervenciones quirúrgicas: Cuando sean autorizadas por el Departamento Médico de la Central de Asistencia y en los casos de emergencia que requieran en forma inmediata este tratamiento, y que no puedan ser diferidas hasta el retorno del ASEGURADO a su país de origen. Si a juicio del Departamento Médico de la Central de Asistencia fuese posible el regreso al país de origen para sufrir en él, el tratamiento quirúrgico necesario, se procederá a la repatriación del ASEGURADO, quien está obligado a aceptar tal solución, perdiendo en caso de rechazo, todos los beneficios consignados en la Póliza."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0029",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "parte": [
+        1,
+        5
+      ],
+      "paginas": [
+        4
+      ],
+      "texto": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS\n- La presente Póliza no cubre causas, consecuencias ni complicaciones de un tratamiento médico y/o quirúrgi co no cubiertos por este plan, así como los gastos relacionados con lo siguiente:\na) Enfermedades crónicas o preexistentes, congénitas y recurrentes, padecidas con anterioridad al inicio de\n- la vigencia del Plan y/o del viaje, conocidas o no por el ASEGURADO, así como sus agudizaciones y consecuencias, incluso cuando las mismas aparez\n- can durante el viaje.\n-\nb) Enfermedades, lesiones, afecciones o complicacio nes resultantes de tratamientos médicos y farmacéu ticos efectuados por personas o profesionales no autorizados por el Departamento Médico de la\n- Central de Asistencia.\nc) Tratamientos homeopáticos, acupuntura, quinesiote rapia, curas termales, podología, quiroprácticos, tratamiento por medio de medicina no convencional, tratamientos experimentales o investigativos.\nd) Enfermedades o lesiones resultantes de intento de suicidio o causadas intencionalmente por el ASEGURADO a sí mismo.\ne) Afecciones, enfermedades o lesiones derivadas de accidentes de trabajo, intento o acción criminal o penal del ASEGURADO, directa o indirectamente.\nf) Afecciones o lesiones consecuentes a la exposición al sol."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0030",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "parte": [
+        2,
+        5
+      ],
+      "paginas": [
+        4
+      ],
+      "texto": "g) Tratamiento de enfermedades o estados patológicos producidos por ingestión o administración intencional de tóxicos (drogas), narcóticos, o por la utilización de medicamentos, sin orden médica.\nh) Gastos incurridos en cualquier tipo de prótesis, incluidas las dentales, lentes, audífonos, anteojos, ortesis, síntesis o ayudas mecánicas o artificiales.\ni) Eventos ocurridos como consecuencia de entrenamiento, práctica o participación activa en competencias deportivas (profesionales o amateurs). Además quedan expresamente excluidas las ocurrencias consecuentes a la práctica de deportes peligrosos tales como: uso de vehículos de carrera de cualquier tipo sea como conductor o pasajero, competencia en autos, motos terrestres o acuáticas, motocross, andinismo o alpinismo o escalamiento de montañas, cacería de fieras, pesca submarina, box, rodeo, puenting, ala delta, parapente, downhill, prácticas hípicas.\nj) Cobertura de maternidad.\nk) Las enfermedades psicológicas, mentales, psicosis, neurosis y cualquiera de sus consecuencias mediatas o inmediatas."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0035",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.1. Asistencia médica por accidente y por Enfermedad",
+      "parte": [
+        1,
+        2
+      ],
+      "paginas": [
+        5
+      ],
+      "texto": "9.1 Asistencia médica por accidente y por Enfermedad\nA. Consultas médicas: Se prestarán en caso de accidente o enfermedad aguda e imprevista, incluyendo la opción de repatriación del ASEGURADO a su país de origen si su estado de salud lo permite. La Central de Asistencia se reserva el derecho de decidir el más adecuado de entre los tratamientos propuestos por el Departamento Médico.\nB. Atención por especialistas: Cuando sea indicada por el Departamento Médico de la Central de Asistencia del área donde se encuentre el ASEGURADO.\nC. Exámenes médicos complementarios: Cuando sean indicados por el Departamento Médico de la Central de Asistencia.\nD. Internaciones: De acuerdo a la naturaleza de la lesión o enfermedad, y siempre que el Departamento Médico de la Central de Asistencia así lo prescriba, se procederá a la internación del ASEGURADO en el Centro Hospitalario más próximo al lugar donde éste se encuentre."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "rimac_viajes:0032",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 8º.- ENFERMEDADES, TRATAMIENTOS Y OTROS GASTOS NO CUBIERTOS",
+      "parte": [
+        4,
+        5
+      ],
+      "paginas": [
+        5
+      ],
+      "texto": "p) Eventos y/o consecuencias de desencadenamiento de fuerzas naturales, radiación nuclear y radioactividad, así como cualquier otro fenómeno con carácter extraordinario o evento que debido a sus proporciones o gravedad, sea considerado como desastre nacional regional o local o catástrofe, así como eventos ocasionados por la manipulación o uso de químicos o productos nocivos para la salud así como también efectos producidos por exposición a altos niveles de radiación.\nq) Eventos como consecuencia de actos de guerra, invasión, actos cometidos por enemigos extranjeros, hostilidades u operaciones de guerra (sea que haya sido declarada o no la guerra) guerra civil, rebelión, insurrección o poder militar, naval o usurpado, la intervención del ASEGURADO en motines, tumultos que tengan o no carácter de guerra civil, o sea que la intervención sea personal o como miembro de una organización civil o militar; terrorismo u otra alteración grave del orden público.\nr) Los actos intencionados y de mala fe del ASEGURADO.\ns) Alistarse en el servicio militar con cualquier fuerza armada de país u organismo internacional."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "n) Tratamientos cosméticos, de cirugía estética y reconstrucción."
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "Los tratamientos de cirugía estética no están cubiertos por la póliza.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Lo que planeas es una cirugía estética, y la póliza excluye expresamente los tratamientos de cirugía estética, sin distinguir el país donde se realicen.",
+    "cubre": "no",
+    "respuesta": "Tu póliza no cubre los tratamientos cosméticos ni de cirugía estética, así que una cirugía estética en Colombia tampoco estaría cubierta. Solo respondo sobre lo que dice la póliza cargada."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8024,
+        "tokens_salida": 330,
+        "tokens_razonamiento": 0,
+        "segundos": 2.08,
+        "costo_usd": 0.000967
+      }
+    ],
+    "tokens": 8354,
+    "costo_usd": 0.000967,
+    "segundos": 2.08
+  },
+  "prueba": {
+    "id": "B25",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Art. 8°, n): excluye los tratamientos cosméticos, de cirugía estética y reconstrucción."
+  }
+}

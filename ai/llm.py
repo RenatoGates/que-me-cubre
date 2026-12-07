@@ -67,7 +67,14 @@ def mensaje_seguro(texto: str | None, limite: int = 400) -> str:
 
 
 class ErrorLLM(RuntimeError):
-    """El proveedor no devolvió una salida utilizable."""
+    """El proveedor no devolvió una salida utilizable.
+
+    `tokens` (entrada, salida) y `uso`: lo que el proveedor cobró aunque la salida no sirva
+    (un corte por tope se paga entero). Quien atrapa el error lo suma al gasto, para que el
+    tope global cuente también las llamadas fallidas."""
+
+    tokens: tuple[int, int] | None = None
+    uso: "Uso | None" = None
 
 
 class LimiteAlcanzado(ErrorLLM):
@@ -164,8 +171,13 @@ class Proveedor(ABC):
                     datos = json.loads(texto)
                 except json.JSONDecodeError as e:
                     log.warning("%s %s: JSON ilegible | %d caracteres | %d+%d tokens", self.nombre, tarea, len(texto), t_in, t_out)
-                    raise SalidaInvalida("El modelo devolvió un JSON inválido.") from e
+                    error = SalidaInvalida("El modelo devolvió un JSON inválido.")
+                    error.tokens = (t_in, t_out)
+                    raise error from e
             except ErrorLLM as e:
+                if e.tokens:
+                    e.uso = Uso(self.nombre, modelo, e.tokens[0], e.tokens[1], time.perf_counter() - t0, 0, self.precios)
+                    anotar(uso=e.uso)
                 anotar(error=type(e).__name__, detalle=str(e))
                 raise
             uso = Uso(self.nombre, modelo, t_in, t_out, time.perf_counter() - t0, t_razon, self.precios)
@@ -176,6 +188,23 @@ class Proveedor(ABC):
 # ---------------------------------------------------------------------------
 # Claude (por defecto)
 # ---------------------------------------------------------------------------
+
+
+def uso_fallido(e: ErrorLLM) -> dict:
+    """El bloque "uso" de una salida sin modelo: lo que se cobró por la llamada que no sirvió
+    (0 si el proveedor no cobró nada), para que el tope global de gasto lo cuente."""
+    if e.uso is None:
+        return {"llamadas": 0, "costo_usd": 0.0, "segundos": 0.0, "detalle": []}
+    return {"llamadas": 1, "costo_usd": round(e.uso.costo_usd, 6), "segundos": round(e.uso.segundos, 2),
+            "detalle": [e.uso.a_dict()]}
+
+
+def _json_completo(texto: str) -> bool:
+    """¿El texto es un objeto JSON entero? (con json_schema, si cierra, cumple el esquema)."""
+    try:
+        return isinstance(json.loads(texto), dict)
+    except (json.JSONDecodeError, TypeError):
+        return False
 
 
 class ProveedorClaude(Proveedor):
@@ -244,12 +273,19 @@ class ProveedorClaude(Proveedor):
         u = r.usage
         entrada = (u.input_tokens + (getattr(u, "cache_read_input_tokens", 0) or 0)
                    + (getattr(u, "cache_creation_input_tokens", 0) or 0))
+        texto = next((b.text for b in r.content if b.type == "text"), "")
+        if r.stop_reason == "max_tokens" and _json_completo(texto):
+            # Visto en el banco congelado: el JSON sale entero y después el modelo sigue
+            # razonando hasta el tope. La respuesta está completa: se usa (y se paga igual).
+            log.warning("claude %s: stop_reason max_tokens con el JSON ya completo | %d+%d tokens | tope %d",
+                        tarea, entrada, u.output_tokens, tope)
+            return texto, entrada, u.output_tokens, 0
         if r.stop_reason in ("max_tokens", "refusal"):
             log.warning("claude %s: stop_reason %s | %d+%d tokens | tope %d", tarea, r.stop_reason, entrada, u.output_tokens, tope)
-            if r.stop_reason == "max_tokens":
-                raise SalidaInvalida(f"Claude: la respuesta se cortó al llegar al tope de {tope} tokens.")
-            raise SalidaInvalida("Claude declinó responder esta consulta.")
-        texto = next((b.text for b in r.content if b.type == "text"), "")
+            error = SalidaInvalida(f"Claude: la respuesta se cortó al llegar al tope de {tope} tokens."
+                                   if r.stop_reason == "max_tokens" else "Claude declinó responder esta consulta.")
+            error.tokens = (entrada, u.output_tokens)
+            raise error
         return texto, entrada, u.output_tokens, 0
 
 

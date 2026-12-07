@@ -20,10 +20,7 @@ class PantallaHistorial extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 760),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Semantics(header: true, child: Text('Historial', style: Theme.of(context).textTheme.headlineMedium)),
-              const SizedBox(height: 4),
-              const Text('Vuelve a leer una respuesta completa, con sus citas. No cuenta como consulta.',
-                  style: TextStyle(color: Paleta.textoSecundario)),
+              const Cabecera(etiqueta: 'Tus respuestas', titulo: 'Historial', destacado: 'Vuelve a leer una respuesta completa, con sus citas. No cuenta como consulta.'),
               const SizedBox(height: 16),
               Tarjeta(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -133,10 +130,38 @@ class _HistorialGuardadaState extends State<_HistorialGuardada> {
             const Text('Sin consultas todavía.', style: TextStyle(color: Paleta.textoSecundario))
           else
             for (final c in _consultas!)
-              FilaRespuesta(c, detalle: _fecha('${c['creado'] ?? ''}'), alTocar: () => abrirRespuesta(context, c, poliza)),
+              Row(children: [
+                Expanded(child: FilaRespuesta(c, detalle: _fecha('${c['creado'] ?? ''}'), alTocar: () => abrirRespuesta(context, c, poliza))),
+                IconButton(
+                  tooltip: 'Borrar esta consulta',
+                  icon: const Icon(Icons.delete_outline_rounded, color: Paleta.textoSecundario),
+                  onPressed: () => _borrarConsulta(c),
+                ),
+              ]),
         ],
       ),
     );
+  }
+
+  Future<void> _borrarConsulta(Mapa c) async {
+    final si = await showDialog<bool>(
+      context: context,
+      builder: (d) => AlertDialog(
+        title: const Text('¿Borrar esta consulta?'),
+        content: Text('Se borra de tu cuenta «${c['pregunta'] ?? ''}» con su respuesta. No se puede deshacer.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(d, false), child: const Text('Cancelar')),
+          FilledButton(onPressed: () => Navigator.pop(d, true), child: const Text('Borrar')),
+        ],
+      ),
+    );
+    if (si != true || !mounted) return;
+    try {
+      await EstadoScope.of(context).api.delete('/consultas/${c['consulta_id']}');
+      if (mounted) setState(() => _consultas!.remove(c));
+    } catch (err) {
+      if (mounted) mostrarError(context, err);
+    }
   }
 
   static String _fecha(String iso) {
@@ -210,6 +235,19 @@ class _PantallaRespuesta extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('Pregunta: ${r['pregunta'] ?? ''}', style: const TextStyle(color: Paleta.textoSecundario)),
                   if (poliza != null) Text('Póliza: ${poliza!.nombre}', style: const TextStyle(color: Paleta.textoSecundario)),
+                  if (poliza != null) ...[
+                    const SizedBox(height: 12),
+                    FilledButton.icon(
+                      onPressed: () {
+                        final falta = EstadoScope.of(context).retomar(poliza!, r);
+                        final mensajero = ScaffoldMessenger.of(context);
+                        Navigator.of(context).popUntil((ruta) => ruta.isFirst);
+                        if (falta != null) mensajero.showSnackBar(SnackBar(content: Text(falta)));
+                      },
+                      icon: const Icon(Icons.forum_rounded),
+                      label: const Text('Seguir preguntando'),
+                    ),
+                  ],
                   const SizedBox(height: 14),
                   for (final (i, s) in partes.indexed) ...[
                     if (i > 0) const Padding(padding: EdgeInsets.symmetric(vertical: 16), child: Divider()),

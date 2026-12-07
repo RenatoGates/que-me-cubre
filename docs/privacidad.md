@@ -127,7 +127,8 @@ Cada proveedor recibe solo lo necesario para su parte del servicio, con o sin cu
 - **OpenStreetMap** (mapa): si usas el mapa, recibe los pedidos de las imágenes del mapa de la
   zona que miras. En la web, si concedes tu ubicación, recibe también las coordenadas de la
   consulta de centros cercanos. En la app de Android, tu ubicación se usa solo en el teléfono
-  para ordenar los centros por distancia.
+  para ordenar por distancia los centros y las farmacias: la app baja del servidor la lista
+  completa del país, sin enviar dónde estás.
 
 ## 5. Cuánto tiempo los guardamos
 
@@ -158,7 +159,8 @@ llave. No lee ese contenido como parte del funcionamiento de la app, pero técni
 
 La Ley N.° 29733 te da derecho a:
 
-- **Acceso:** saber qué datos tuyos se guardan. Los ves en "Mi cuenta".
+- **Acceso:** saber qué datos tuyos se guardan. Los ves en "Mi cuenta", en "Tus pólizas
+  guardadas" y en "Historial".
 - **Rectificación:** corregir los que estén mal.
 - **Cancelación:** pedir que se borren. Lo puedes hacer tú mismo (sección 8).
 - **Oposición:** oponerte a que se usen para algo concreto.
@@ -169,14 +171,20 @@ Nacional de Protección de Datos Personales del Ministerio de Justicia y Derecho
 
 ## 8. Cómo borrar tu cuenta y todos tus datos
 
-Desde "Mi cuenta", en la app o en la web:
+En la app de Android:
 
 - Tu historial en el teléfono: botón "Borrar historial", en "Historial".
-- Una consulta: botón "Borrar" junto a ella.
-- Una póliza guardada, con todo su historial: botón "Borrar esta póliza".
-- Todo: "Borrar mi cuenta y todo". Borra la cuenta, las pólizas, el historial, las sesiones,
-  los registros de compra y los contadores, y con ellos las consultas pagadas que te queden.
-  Es inmediato y no se puede deshacer.
+- Una consulta de una póliza guardada: botón "Borrar esta consulta" junto a ella, en
+  "Historial".
+- Una póliza guardada, con todas sus consultas: "Borrar esta póliza", en el menú de la póliza
+  dentro de "Tus pólizas guardadas", en "Tu póliza".
+- Todo: "Borrar mi cuenta", en "Mi cuenta". Borra tu cuenta (tu correo y tu acceso), tus pólizas
+  guardadas y todas sus consultas, tu plan premium y las consultas pagadas que te queden, tus
+  sesiones, los registros de compra y los contadores; y en ese teléfono, tu historial y las
+  copias de tus PDF. Es inmediato y no se puede deshacer. Los recibos de tus compras siguen en
+  Google Play.
+
+En la web, lo mismo está en "Mi cuenta".
 
 Si ya no puedes entrar a tu cuenta, escribe al correo de la sección 1 y la borramos.
 

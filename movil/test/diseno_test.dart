@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
@@ -11,6 +12,7 @@ import 'package:quecubre/estado.dart';
 import 'package:quecubre/pantalla_historial.dart';
 import 'package:quecubre/pantalla_mapa.dart';
 import 'package:quecubre/pantalla_poliza.dart';
+import 'package:quecubre/polizas_guardadas.dart';
 import 'package:quecubre/resultado.dart';
 import 'package:quecubre/tema.dart';
 import 'package:quecubre/textos.dart';
@@ -74,6 +76,23 @@ void main() {
     expect(find.text('Límite: hasta USD 30 000 por gastos médicos (cita 1)'), findsOneWidget);
   });
 
+  testWidgets('si la cifra del tope está en otro documento, dice dónde buscarla', (tester) async {
+    const aviso = 'El tope existe, pero la cifra está en tus Condiciones Particulares. '
+        'Búscala ahí, o súbelas junto con esta póliza y te digo el monto.';
+    final r = {
+      ...leer('P01'),
+      'cubre': 'con_limites',
+      'etiqueta_veredicto': 'Cubre con límites',
+      'limite': {
+        'descripcion': 'hasta el tope que indiquen las Condiciones Particulares',
+        'cita': 1,
+        'cifra_en_otro_documento': {'documento': 'Condiciones Particulares', 'aviso': aviso},
+      },
+    };
+    await montar(tester, SingleChildScrollView(child: VistaRespuesta(r, null)), estado());
+    expect(find.text(aviso), findsOneWidget);
+  });
+
   for (final (nombre, tamano) in [('vertical', const Size(800, 1280)), ('horizontal', const Size(1280, 800))]) {
     testWidgets('inicio en tableta $nombre: sin desbordes, sin «prueba con un ejemplo», descargo al final', (tester) async {
       final e = estado()..poliza = PolizaActual(id: 'chubb_viajes_jetsmart', nombre: 'Chubb', tipo: 'ejemplo');
@@ -98,7 +117,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(tester.takeException(), isNull);
     expect(find.textContaining('Elige tu departamento y distrito'), findsOneWidget);
-    expect(find.text('Usar mi ubicación'), findsOneWidget);
+    expect(find.text('Clínicas cerca de mí'), findsOneWidget);
+    expect(find.text('Farmacias cerca de mí'), findsOneWidget);
+    expect(find.textContaining('Otros establecimientos'), findsNothing);
     expect(find.text('Buscar un distrito'), findsOneWidget);
     expect(find.textContaining('Tarapoto'), findsNothing);
   });
@@ -110,6 +131,27 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Tarapoto'), findsOneWidget);
     expect(sinTildes('San Martín'), 'san martin');
+  });
+
+  test('el mapa dibuja un solo alfiler por sitio, aunque el registro lo tenga dos veces', () {
+    final rp = Lugar('CLINICA RICARDO PALMA', '', const LatLng(-12.090368, -77.018137), internamiento: true);
+    final rpSa = Lugar('Clínica Ricardo Palma S.A.', '', const LatLng(-12.090400, -77.018200), internamiento: true);
+    final laser = Lugar('LASER VISION CENTER', '', const LatLng(-12.090558, -77.018334), internamiento: true);
+    final lejos = Lugar('CLINICA SAN BORJA', '', const LatLng(-12.092, -77.009), internamiento: true);
+    final sitios = unoPorSitio([rp, rpSa, laser, lejos]);
+    expect(sitios.length, 2);
+    expect(sitios.first.nombres, ['CLINICA RICARDO PALMA', 'LASER VISION CENTER']);
+    expect(sitios.first.etiqueta, 'CLINICA RICARDO PALMA y 1 más en la misma cuadra');
+    expect(mismoNombre('CLINICA RICARDO PALMA SA', 'Clínica Ricardo Palma'), isTrue);
+    expect(mismoNombre('Clínica San Borja', 'Clínica Internacional'), isFalse);
+  });
+
+  test('al alejar el mapa, las clínicas que se taparían van en un grupo; al acercar se separan', () {
+    final a = Sitio(Lugar('A', '', const LatLng(-12.0900, -77.0300)));
+    final b = Sitio(Lugar('B', '', const LatLng(-12.0935, -77.0300))); // ~390 m al sur
+    double metros(double zoom) => separacionPx * metrosPorPixel(-12.09, zoom);
+    expect(agrupar([a, b], metros(13)).length, 1);
+    expect(agrupar([a, b], metros(16)).length, 2);
   });
 
   testWidgets('historial vacío: lo dice con texto', (tester) async {
@@ -128,6 +170,29 @@ void main() {
     e.nuevaConversacion(p);
     expect(e.turnos(p), isEmpty);
     expect(e.sesion, hasLength(5), reason: 'el historial no se borra al empezar otra conversación');
+  });
+
+  test('desde el historial se retoma la conversación para seguir preguntando', () {
+    final e = estado();
+    final p = PolizaActual(id: 'x', nombre: 'X', tipo: 'ejemplo', documento: 'doc');
+    final r1 = {'modo': 'completo', 'pregunta': 'p1', 'etiqueta_veredicto': 'Cubre', 'razonamiento': 'r1'};
+    final r2 = {'modo': 'completo', 'pregunta': 'p2', 'etiqueta_veredicto': 'No cubre', 'razonamiento': 'r2'};
+    e.registrarRespuesta(p, r1);
+    e.registrarRespuesta(p, r2);
+    e.elegir(null);
+    e.irA(Estado.pestanaHistorial);
+    expect(e.retomar(p, r1), isNull);
+    expect(e.poliza?.id, 'x');
+    expect(e.pestana, Estado.pestanaPoliza);
+    expect(e.turnos(p).map((t) => t['pregunta']), ['p1', 'p2'], reason: 'vuelve la conversación entera');
+    expect(e.retomada?['pregunta'], 'p2', reason: 'arriba, su última respuesta');
+
+    // Una subida sin guardar: el servidor ya la olvidó, hay que volver a subir el PDF.
+    final s = PolizaActual(id: 's_1', nombre: 'mi.pdf', tipo: 'subida', documento: 'huella');
+    final falta = e.retomar(s, {'modo': 'completo', 'pregunta': 'q', 'etiqueta_veredicto': 'Cubre', 'razonamiento': 'x'});
+    expect(falta, contains('Vuelve a subir el PDF de «mi.pdf»'));
+    expect(e.poliza, isNull);
+    expect(e.turnos(s).map((t) => t['pregunta']), ['q'], reason: 'la conversación espera al mismo PDF');
   });
 
   test('el historial y la conversación siguen al volver a abrir la app; lo de más de 30 días no', () async {
@@ -160,5 +225,10 @@ void main() {
     await vacio.cargarHistorial();
     expect(vacio.sesion, isEmpty);
     expect(vacio.turnos(p), isEmpty);
+  });
+
+  test('¿Pagas doble?: el tope no repite «hasta» si ya lo trae', () {
+    expect(hastaDe('USD 500'), 'hasta USD 500');
+    expect(hastaDe('Hasta el número de eventos del Condicionado Particular'), 'hasta el número de eventos del Condicionado Particular');
   });
 }

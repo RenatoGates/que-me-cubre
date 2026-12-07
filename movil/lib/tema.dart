@@ -1,20 +1,33 @@
 import 'package:material_ui/material_ui.dart';
 
-/// La paleta clara (crema y azul) decidida para ¿Qué Cubre?. Los contrastes están medidos en
-/// pruebas/medir_contraste.py. «Con límites» se oscureció de #B06A00 a #A36200: el original no
-/// llegaba a 4,5:1 sobre el fondo crema.
+/// La paleta de ¿Qué Cubre?: los colores y el formato del tablero de referencia (encabezado azul
+/// marino en degradé, fondo gris azulado, tarjetas blancas, acentos cian, rosado y amarillo). Los
+/// contrastes están medidos en pruebas/medir_contraste.py.
 class Paleta {
-  static const fondo = Color(0xFFFBF7F2);
+  static const fondo = Color(0xFFEEF2F8); // gris azulado de la página
   static const superficie = Color(0xFFFFFFFF); // tarjetas
-  static const borde = Color(0xFFE8DFD4);
-  static const texto = Color(0xFF2E2620);
-  static const textoSecundario = Color(0xFF7A6E62);
-  static const accion = Color(0xFF2D6BE5); // botón primario, con texto blanco
+  static const borde = Color(0xFFDCE3EF);
+  static const texto = Color(0xFF121C4A); // azul marino casi negro
+  static const textoSecundario = Color(0xFF59627E);
+  static const accion = Color(0xFF1434A4); // botón primario, con texto blanco
   static const sobreAccion = Color(0xFFFFFFFF);
-  static const cubierto = Color(0xFF1E7A4D);
-  static const noCubierto = Color(0xFFC0392B); // reservado para «no cubre»
-  static const parcial = Color(0xFFA36200); // «con límites»
-  static const citaFondo = Color(0xFFF3EDE4); // el bloque del texto citado, con barra lateral en `accion`
+  static const marino = Color(0xFF0A1A6B); // encabezado: degradé de marino a accion (el cian se lee en todo el ancho)
+  static const cian = Color(0xFF45C2EC); // barras y detalles; nunca texto sobre blanco
+  static const cianSuave = Color(0xFFE3F5FC); // fondo de íconos y píldoras
+  static const rosaSuave = Color(0xFFFCE4F0); // fondo de las píldoras de alerta
+  static const amarillo = Color(0xFFFFD21F); // insignias, con texto marino
+  static const cubierto = Color(0xFF0F7B5A);
+  static const farmacia = Color(0xFF0B7A3E); // alfileres de farmacias y boticas, con la cruz blanca
+  static const noCubierto = Color(0xFFC2185B); // el rosado del tablero, reservado para «no cubre»
+  static const parcial = Color(0xFF9A5C00); // «con límites»
+  static const citaFondo = Color(0xFFEEF3FF); // el bloque del texto citado, con barra lateral en `accion`
+  static const sombra = Color(0x140A1A6B);
+  // El logo de Google, con sus colores oficiales (solo en el botón «Continuar con Google»).
+  static const googleAzul = Color(0xFF4285F4);
+  static const googleRojo = Color(0xFFEA4335);
+  static const googleAmarillo = Color(0xFFFBBC05);
+  static const googleVerde = Color(0xFF34A853);
+  static const googleBorde = Color(0xFFDADCE0);
 }
 
 ThemeData temaQueCubre() {
@@ -44,9 +57,11 @@ ThemeData temaQueCubre() {
     appBarTheme: const AppBarTheme(backgroundColor: Paleta.fondo, foregroundColor: Paleta.texto, elevation: 0, centerTitle: false),
     cardTheme: CardThemeData(
       color: Paleta.superficie,
-      elevation: 0,
+      elevation: 3,
+      shadowColor: Paleta.sombra,
+      surfaceTintColor: Colors.transparent,
       margin: EdgeInsets.zero,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20), side: const BorderSide(color: Paleta.borde)),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
@@ -55,7 +70,7 @@ ThemeData temaQueCubre() {
         minimumSize: const Size(48, 52),
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
         textStyle: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       ),
     ),
     outlinedButtonTheme: OutlinedButtonThemeData(
@@ -89,6 +104,9 @@ ThemeData temaQueCubre() {
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: Paleta.superficie,
+      surfaceTintColor: Colors.transparent,
+      shadowColor: Paleta.sombra,
+      elevation: 6,
       indicatorColor: Paleta.accion,
       labelTextStyle: WidgetStateProperty.all(const TextStyle(color: Paleta.texto, fontWeight: FontWeight.w600, fontSize: 13)),
       iconTheme: WidgetStateProperty.resolveWith((estados) =>
