@@ -62,7 +62,7 @@ def triage(texto: str, proveedor: Proveedor) -> tuple[dict, Uso | None]:
     try:
         datos, uso = proveedor.json("triage", SISTEMA_TRIAGE, f"<texto_del_asegurado>\n{texto}\n</texto_del_asegurado>", ESQUEMA_TRIAGE)
     except ErrorLLM as e:
-        return {"preguntas": [texto], "falta_informacion": False, "repreguntas": [], "error": type(e).__name__}, None
+        return {"preguntas": [texto], "falta_informacion": False, "repreguntas": [], "error": type(e).__name__}, e.uso
     preguntas = list(dict.fromkeys(p.strip() for p in datos["preguntas"] if p.strip()))[:MAX_PREGUNTAS]
     repreguntas = [r.strip() for r in datos["repreguntas"] if r.strip()][:3]
     falta = bool(datos["falta_informacion"]) and bool(repreguntas)

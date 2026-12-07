@@ -16,7 +16,7 @@ from __future__ import annotations
 from datetime import date
 
 from ai.fechas import fecha_en_texto, fecha_limite, numero_en_texto
-from ai.llm import ErrorLLM, Proveedor, obtener_proveedor
+from ai.llm import ErrorLLM, Proveedor, obtener_proveedor, uso_fallido
 from ai.prompts import SEGURIDAD, nueva_marca
 from ai.recuperacion import Pasaje, pasajes_xml, recuperar
 from ai.respuesta import Poliza, citas_verificadas, mencionadas_ausentes
@@ -146,7 +146,7 @@ def que_hacer(poliza: Poliza, situacion: str = "", fecha_hecho: date | None = No
                        "pasajes": [{"id": p.id, "seccion": p.trozo.seccion, "articulo": p.trozo.articulo, "paginas": p.trozo.paginas,
                                     "texto": p.trozo.texto} for p in pasajes],
                        "plazos": [], "sin_plazo": None, "a_quien_avisar": [], "documentos": [], "pasos": [], "citas": [],
-                       "uso": {"llamadas": 0, "costo_usd": 0.0, "segundos": 0.0, "detalle": []}}
+                       "uso": uso_fallido(e)}
     return base | {"modo": "pasos", "aviso": None} | validar(crudo, pasajes, poliza, fecha_hecho) | {
         "modelo_crudo": crudo,
         "uso": {"llamadas": 1, "costo_usd": round(uso.costo_usd, 6), "segundos": round(uso.segundos, 2), "detalle": [uso.a_dict()]}}

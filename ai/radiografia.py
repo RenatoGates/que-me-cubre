@@ -16,7 +16,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from ai.llm import ErrorLLM, Proveedor, obtener_proveedor
+from ai.llm import ErrorLLM, Proveedor, obtener_proveedor, uso_fallido
 from ai.prompts import SEGURIDAD, nueva_marca
 from ai import embeddings
 from ai.recuperacion import Pasaje, metodo_efectivo, pasajes_xml, rankear, recuperar
@@ -183,7 +183,7 @@ def generar(poliza: Poliza, proveedor: Proveedor | None = None) -> dict:
         return _base(poliza) | {"modo": "sin_modelo", "aviso": "No pude redactar el resumen ahora: te muestro el índice de tu póliza y "
                                 "lo que menciona pero no trae.", "error": type(e).__name__, "coberturas": [], "exclusiones": [],
                                 "deducibles": [], "carencias": [], "citas": [], "no_encontrado": {},
-                                "uso": {"llamadas": 0, "costo_usd": 0.0, "segundos": 0.0}}
+                                "uso": uso_fallido(e)}
     return _base(poliza) | {"modo": "radiografia", "aviso": None} | validar(crudo, pasajes, poliza) | {
         "pasajes_revisados": len(pasajes),
         "uso": {"llamadas": 1, "costo_usd": round(uso.costo_usd, 6), "segundos": round(uso.segundos, 2),
@@ -247,7 +247,8 @@ def superposiciones(radiografias: list[tuple[str, dict]], proveedor: Proveedor |
     try:
         crudo, uso = proveedor.json("superposicion", SISTEMA_SUPERPOSICION, "\n\n".join(bloques), ESQUEMA_SUPERPOSICION)
     except ErrorLLM as e:
-        return base | {"modo": "sin_modelo", "pares": [], "error": type(e).__name__, "aviso": "No pude comparar tus pólizas ahora."}
+        return base | {"modo": "sin_modelo", "pares": [], "error": type(e).__name__, "aviso": "No pude comparar tus pólizas ahora.",
+                       "uso": uso_fallido(e)}
 
     def lado(clave: str) -> dict:
         _, etiqueta, c, citas = indice[clave]

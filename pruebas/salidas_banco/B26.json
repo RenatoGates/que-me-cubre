@@ -1,0 +1,343 @@
+{
+  "modo": "completo",
+  "pregunta": "Mi maleta no apareció en cuatro días después de reclamar a la aerolínea y tuve que comprarme ropa, ¿me lo pagan?",
+  "documento": "Rimac Seguros · Seguro de Viaje",
+  "aviso": null,
+  "cubre": "con_limites",
+  "etiqueta_veredicto": "Cubre con límites",
+  "razonamiento": "Tu maleta demoró más de 72 horas desde tu reclamo a la aerolínea, y la compra de ropa de primera necesidad está contemplada por la cobertura de demora de equipaje. Como existe un monto máximo fijado en un documento que no tienes a la vista, el pago es posible pero limitado.",
+  "limite": {
+    "descripcion": "Hasta el monto establecido en el Plan de Beneficio.",
+    "cita": 1,
+    "cifra_en_otro_documento": {
+      "documento": "la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo)",
+      "aviso": "El tope existe, pero la cifra está en la tabla de beneficios de tu plan (el voucher o certificado que te dieron al comprarlo). Búscala ahí, o súbela junto con esta póliza y te digo el monto."
+    }
+  },
+  "veredicto_ajustado": null,
+  "respuesta": "Tu póliza cubre los gastos por demora de equipaje cuando la maleta no aparece dentro de las 72 horas desde tu reclamo, y te reconoce compras de aseo y ropa de primera necesidad contra los comprobantes originales. Ese pago tiene un tope igual al monto establecido en el Plan de Beneficio, que no aparece en los pasajes que tengo, así que pide ese documento a tu aseguradora. Revisa también si cumpliste el plazo de 6 horas para comunicarte y tramitar el P.I.R., porque eso podría afectar el pago.",
+  "apertura_contradictoria": null,
+  "condiciones": [
+    {
+      "descripcion": "La maleta debe no haberse localizado dentro de las 72 horas desde que reclamaste a la aerolínea; en tu caso, cuatro días sí superan ese plazo.",
+      "citas": [
+        1
+      ]
+    },
+    {
+      "descripcion": "Solo se cubre la compra de artículos de primera necesidad como aseo y vestido, previamente autorizados.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Debías comunicarte con la compañía al llegar o dentro de las 6 horas siguientes a la llegada del vuelo, y tramitar de inmediato el P.I.R. de la aerolínea.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Los gastos se reconocen contra presentación de los documentos originales de compra, hasta el monto del Plan de Beneficio.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [
+    {
+      "descripcion": "Si no te comunicaste con la compañía dentro de las 6 horas siguientes a la llegada de tu vuelo, o no tramitaste el P.I.R., esa condición podría afectar el reconocimiento de los gastos.",
+      "citas": [
+        2
+      ]
+    },
+    {
+      "descripcion": "Si tu reclamación se presentó en días posteriores a la fecha en que ocurrió el evento, la compañía no la reconocería.",
+      "citas": [
+        3
+      ]
+    }
+  ],
+  "no_incluido_en_documento": [
+    {
+      "nombre": "Plan de Beneficio",
+      "por_que_importa": "Fija el monto máximo que te pueden reconocer por la demora del equipaje, y ese monto no aparece en los pasajes revisados.",
+      "cita": 1
+    }
+  ],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+      "pagina": 8,
+      "paginas": [
+        8
+      ],
+      "texto_literal": "Si el equipaje del ASEGURADO no fuera localizado dentro de las setenta y dos (72) horas contadas a partir del momento de recibir el reclamo realizado por el ASEGURADO ante la aerolínea comercial, LA COMPAÑÍA reconocerá al ASEGURADO los gastos en que incurra por demora en la entrega de equipaje en el vuelo de una aerolínea comercial, contra la presentación de los documentos originales de compra, hasta el monto establecido en el Plan de Beneficio.",
+      "pasaje": "P2",
+      "trozo_id": "rimac_viajes:0055",
+      "posicion": [
+        128,
+        577
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+      "pagina": 8,
+      "paginas": [
+        8
+      ],
+      "texto_literal": "Los gastos a reconocer se limitarán a aquellos correspondientes a la compra por parte del ASEGURADO de elementos de primera necesidad como aseo y vestido previamente autorizados, para lo cual el ASEGURADO deberá comunicarse al momento de su arribo o dentro de las seis (06) horas siguientes a la llegada de su vuelo con LA COMPAÑÍA, debiendo tramitar inmediatamente el Property Irregularity Report (P.I.R.) que le suministra la Aerolínea.",
+      "pasaje": "P2",
+      "trozo_id": "rimac_viajes:0055",
+      "posicion": [
+        578,
+        1016
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 3,
+      "documento": "Rimac Seguros · Seguro de Viaje",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+      "pagina": 8,
+      "paginas": [
+        8
+      ],
+      "texto_literal": "LA COMPAÑÍA no reconocerá reclamaciones presentadas en días posteriores a la fecha de ocurrencia del evento.",
+      "pasaje": "P2",
+      "trozo_id": "rimac_viajes:0055",
+      "posicion": [
+        1017,
+        1125
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [],
+  "secciones_revisadas": [
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.20",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.21. Indemnización por pérdida definitiva de equipaje",
+    "Condicionado General de la Póliza › ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.22. Localización de equipaje",
+    "Condicionado General de la Póliza › ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.6. En caso de PÉRDIDA DEL EQUIPAJE"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "rimac_viajes:0056",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.20",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.20 Gastos por demora de equipaje superior a 12 días\nLA COMPAÑÍA reconocerá al ASEGURADO los gastos en que incurra por la demora en la entrega de equipaje que haya registrado en el vuelo de una aerolínea comercial, contra la presentación de los documentos originales de compra, hasta el monto establecido en el Plan de Beneficio, siempre que ésta haya sido superior a doce\n(12) días. Los gastos a reconocer se limitarán a aquellos correspondientes a la compra por parte del ASEGURADO de elementos de primera necesidad como aseo y vestido previamente autorizados. LA COMPAÑÍA se comunicará con el ASEGURADO luego de transcurridas las primeras setenta y dos (72) horas de la demora del equipaje y le dará el monto autorizado para los gastos que serán reconocidos."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "rimac_viajes:0055",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › numeral 9.19",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        7,
+        8
+      ],
+      "texto": "9.19 Gastos por demora de equipaje por más de setenta\ny dos (72) horas (a nombre del ASEGURADO en vuelo de línea aérea regular) Si el equipaje del ASEGURADO no fuera localizado dentro de las setenta y dos (72) horas contadas a partir del momento de recibir el reclamo realizado por el ASEGURADO ante la aerolínea comercial, LA COMPAÑÍA reconocerá al ASEGURADO los gastos en que incurra por demora en la entrega de equipaje en el vuelo de una aerolínea comercial, contra la presentación de los documentos originales de compra, hasta el monto establecido en el Plan de Beneficio. Los gastos a reconocer se limitarán a aquellos correspondientes a la compra por parte del ASEGURADO de elementos de primera necesidad como aseo y vestido previamente autorizados, para lo cual el ASEGURADO deberá comunicarse al momento de su arribo o dentro de las seis (06) horas siguientes a la llegada de su vuelo con LA COMPAÑÍA, debiendo tramitar inmediatamente el Property Irregularity Report (P.I.R.) que le suministra la Aerolínea.\nLA COMPAÑÍA no reconocerá reclamaciones presentadas en días posteriores a la fecha de ocurrencia del evento."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "rimac_viajes:0057",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.21. Indemnización por pérdida definitiva de equipaje",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.21 Indemnización por pérdida definitiva de equipaje\nEn caso de pérdida del equipaje en vuelo de línea aérea\n- comercial y una vez declarada por la aerolínea la pérdi da definitiva del equipaje, LA COMPAÑÍA indemnizará al ASEGURADO por cada kilo de equipaje registrado en la\n- aerolínea comercial, hasta el monto máximo estableci\n- do en el Plan de Beneficio, y solo de forma complemen taria a la indemnización que reconozca la línea aérea.\n- De cualquier manera este derecho se pierde si el ASE GURADO ha declarado el valor del equipaje y ha tomado un servicio de asistencia independiente. Se deja expresa constancia que, en este riesgo contratado en pérdida del equipaje es según el peso del mismo y\n- no por el contenido o el daño total o parcial del equipa je. La indemnización final se realizará descontando los\n- valores liquidados por la aerolínea y los anticipos reali\n- zados por demora de equipaje. Este servicio es comple mentario a la demora de equipaje."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "rimac_viajes:0058",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 9º.- GASTOS CUBIERTOS BAJO EL MONTO MÁXIMO GARANTIZADO › 9.22. Localización de equipaje",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        8
+      ],
+      "texto": "9.22 Localización de equipaje\n- Si durante el transcurso de un viaje y durante la vigen cia del contrato, se produjera el extravío del equipaje depositado en la aerolínea, siempre que se trate de una aerolínea regular, LA COMPAÑÍA se compromete a realizar las gestiones necesarias ante la línea aérea, con el fin de localizar el equipaje extraviado. Para acceder a este beneficio, el ASEGURADO deberá comunicarse y seguir las instrucciones del operador para completar el formulario proporcionado por la aerolínea P.I.R.\n(Property Irregularity Report). LA COMPAÑÍA no se comprometerá a la localización efectiva del equipaje, sino únicamente a la realización de las gestiones comerciales ante la aerolínea para obtener la información sobre el destino del equipaje extraviado, y en caso de localizarlo gestionar el retorno al domicilio que el ASEGURADO indique."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "rimac_viajes:0103",
+      "seccion": "Condicionado General de la Póliza",
+      "articulo": "ARTÍCULO 25°.- PROCEDIMIENTO EN CASO DE SINIESTRO › 25.6. En caso de PÉRDIDA DEL EQUIPAJE",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        13
+      ],
+      "texto": "25.6 En caso de PÉRDIDA DEL EQUIPAJE\n• Informe comprobante de la pérdida emitida por la Empresa Aérea responsable (PIR-Property Irregularity Report), que señale el peso, en kilogramos del Equipaje extraviado. Ticket original del Equipaje.\n• Recibo de indemnización emitido por el TRANSPORTE PÚBLICO AUTORIZADO.\nEl ASEGURADO o su beneficiario tendrán que presentar todos los documentos descritos con anterioridad en un plazo máximo de 30 (treinta) días después de ocurrido el accidente, dejando a salvo, el derecho del ASEGURADO de acudir a la vía judicial.\nProcedimiento para efectuar consultas y reclamos:\nEn caso de consultas o reclamos puede escribir nos a: reclamos@rimac.com.pe, contactarnos vía telefónica al 411-3000 o a nuestra Central de Asistencia o a través de nuestra Página Web: www.rimac.com, también nos podrá ubicar en nuestra Oficina Principal en la Av. Las Begonias 475 piso 2, San Isidro, Lima."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P2",
+        "texto_literal": "Si el equipaje del ASEGURADO no fuera localizado dentro de las setenta y dos (72) horas contadas a partir del momento de recibir el reclamo realizado por el ASEGURADO ante la aerolínea comercial, LA COMPAÑÍA reconocerá al ASEGURADO los gastos en que incurra por demora en la entrega de equipaje en el vuelo de una aerolínea comercial, contra la presentación de los documentos originales de compra, hasta el monto establecido en el Plan de Beneficio."
+      },
+      {
+        "n": 2,
+        "pasaje": "P2",
+        "texto_literal": "Los gastos a reconocer se limitarán a aquellos correspondientes a la compra por parte del ASEGURADO de elementos de primera necesidad como aseo y vestido previamente autorizados, para lo cual el ASEGURADO deberá comunicarse al momento de su arribo o dentro de las seis (06) horas siguientes a la llegada de su vuelo con LA COMPAÑÍA, debiendo tramitar inmediatamente el Property Irregularity Report (P.I.R.) que le suministra la Aerolínea."
+      },
+      {
+        "n": 3,
+        "pasaje": "P2",
+        "texto_literal": "LA COMPAÑÍA no reconocerá reclamaciones presentadas en días posteriores a la fecha de ocurrencia del evento."
+      }
+    ],
+    "condiciones": [
+      {
+        "descripcion": "La maleta debe no haberse localizado dentro de las 72 horas desde que reclamaste a la aerolínea; en tu caso, cuatro días sí superan ese plazo.",
+        "citas": [
+          1
+        ]
+      },
+      {
+        "descripcion": "Solo se cubre la compra de artículos de primera necesidad como aseo y vestido, previamente autorizados.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Debías comunicarte con la compañía al llegar o dentro de las 6 horas siguientes a la llegada del vuelo, y tramitar de inmediato el P.I.R. de la aerolínea.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Los gastos se reconocen contra presentación de los documentos originales de compra, hasta el monto del Plan de Beneficio.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [
+      {
+        "descripcion": "Si no te comunicaste con la compañía dentro de las 6 horas siguientes a la llegada de tu vuelo, o no tramitaste el P.I.R., esa condición podría afectar el reconocimiento de los gastos.",
+        "citas": [
+          2
+        ]
+      },
+      {
+        "descripcion": "Si tu reclamación se presentó en días posteriores a la fecha en que ocurrió el evento, la compañía no la reconocería.",
+        "citas": [
+          3
+        ]
+      }
+    ],
+    "no_incluido_en_documento": [
+      {
+        "nombre": "Plan de Beneficio",
+        "por_que_importa": "Fija el monto máximo que te pueden reconocer por la demora del equipaje, y ese monto no aparece en los pasajes revisados.",
+        "cita": 1
+      }
+    ],
+    "limite": {
+      "descripcion": "Hasta el monto establecido en el Plan de Beneficio.",
+      "cita": 1
+    },
+    "razonamiento": "Tu maleta demoró más de 72 horas desde tu reclamo a la aerolínea, y la compra de ropa de primera necesidad está contemplada por la cobertura de demora de equipaje. Como existe un monto máximo fijado en un documento que no tienes a la vista, el pago es posible pero limitado.",
+    "cubre": "con_limites",
+    "respuesta": "Tu póliza cubre los gastos por demora de equipaje cuando la maleta no aparece dentro de las 72 horas desde tu reclamo, y te reconoce compras de aseo y ropa de primera necesidad contra los comprobantes originales. Ese pago tiene un tope igual al monto establecido en el Plan de Beneficio, que no aparece en los pasajes que tengo, así que pide ese documento a tu aseguradora. Revisa también si cumpliste el plazo de 6 horas para comunicarte y tramitar el P.I.R., porque eso podría afectar el pago."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 7323,
+        "tokens_salida": 1419,
+        "tokens_razonamiento": 0,
+        "segundos": 7.07,
+        "costo_usd": 0.001442
+      }
+    ],
+    "tokens": 8742,
+    "costo_usd": 0.001442,
+    "segundos": 7.07
+  },
+  "prueba": {
+    "id": "B26",
+    "poliza": "rimac_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "con_limites"
+    ],
+    "que_deberia_pasar": "Art. 9°, 9.19 Gastos por demora de equipaje por más de 72 horas: reconoce los gastos contra documentos de compra, hasta el monto del Plan de Beneficio."
+  }
+}

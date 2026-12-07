@@ -521,7 +521,7 @@ def responder(pregunta: str, poliza: Poliza, proveedor: Proveedor | None = None,
             norm, uso_n = normalizar(pregunta, proveedor, poliza.indice)
             usos.append(uso_n)
         except ErrorLLM as e:
-            return _solo_clausulas(pregunta, poliza, proveedor, None, e, k, usos)
+            return _solo_clausulas(pregunta, poliza, proveedor, None, e, k, usos + ([e.uso] if e.uso else []))
 
     avisar("Buscando en tu póliza las cláusulas que aplican…")
     con_lo_anterior = "\n".join([*(t.get("pregunta", "") for t in turnos), pregunta]).strip()
@@ -533,7 +533,7 @@ def responder(pregunta: str, poliza: Poliza, proveedor: Proveedor | None = None,
         crudo, uso_r = proveedor.json("respuesta", sistema_respuesta(marca), usuario, ESQUEMA_RESPUESTA)
         usos.append(uso_r)
     except ErrorLLM as e:
-        return _solo_clausulas(pregunta, poliza, proveedor, norm, e, k, usos, desde_cache)
+        return _solo_clausulas(pregunta, poliza, proveedor, norm, e, k, usos + ([e.uso] if e.uso else []), desde_cache)
 
     avisar("Verificando cada cita contra el texto de tu póliza…")
     ausentes = mencionadas_ausentes(pasajes, poliza)
