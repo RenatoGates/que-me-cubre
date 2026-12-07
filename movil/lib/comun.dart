@@ -243,15 +243,18 @@ class InsigniaBorrado extends StatelessWidget {
 }
 
 /// Una función premium bloqueada: se muestra, no se oculta.
+/// Una fila que lleva a Mi cuenta. Con candado amarillo, lo premium; con [cuentaGratis], lo
+/// que solo pide crear una cuenta (gratis): otro ícono, para que no se confunda con pagar.
 class Bloqueada extends StatelessWidget {
-  const Bloqueada({super.key, required this.texto, this.alTocar});
+  const Bloqueada({super.key, required this.texto, this.alTocar, this.cuentaGratis = false});
   final String texto;
   final VoidCallback? alTocar;
+  final bool cuentaGratis;
 
   @override
   Widget build(BuildContext context) => Semantics(
         button: alTocar != null,
-        label: 'Función premium bloqueada. $texto',
+        label: cuentaGratis ? 'Necesita una cuenta gratis. $texto' : 'Función premium bloqueada. $texto',
         excludeSemantics: true,
         child: InkWell(
           onTap: alTocar,
@@ -262,8 +265,10 @@ class Bloqueada extends StatelessWidget {
             child: Row(children: [
               Container(
                 padding: const EdgeInsets.all(6),
-                decoration: BoxDecoration(color: Paleta.marino, borderRadius: BorderRadius.circular(10)),
-                child: const Icon(Icons.lock_rounded, color: Paleta.amarillo, size: 18),
+                decoration: BoxDecoration(color: cuentaGratis ? Paleta.accion : Paleta.marino, borderRadius: BorderRadius.circular(10)),
+                child: cuentaGratis
+                    ? const Icon(Icons.person_add_alt_1_rounded, color: Paleta.superficie, size: 18)
+                    : const Icon(Icons.lock_rounded, color: Paleta.amarillo, size: 18),
               ),
               const SizedBox(width: 12),
               Expanded(child: Text(texto, style: const TextStyle(color: Paleta.texto, fontWeight: FontWeight.w600))),

@@ -12,6 +12,7 @@ import 'package:quecubre/estado.dart';
 import 'package:quecubre/pantalla_historial.dart';
 import 'package:quecubre/pantalla_mapa.dart';
 import 'package:quecubre/pantalla_poliza.dart';
+import 'package:quecubre/polizas_guardadas.dart';
 import 'package:quecubre/resultado.dart';
 import 'package:quecubre/tema.dart';
 import 'package:quecubre/textos.dart';
@@ -171,6 +172,29 @@ void main() {
     expect(e.sesion, hasLength(5), reason: 'el historial no se borra al empezar otra conversación');
   });
 
+  test('desde el historial se retoma la conversación para seguir preguntando', () {
+    final e = estado();
+    final p = PolizaActual(id: 'x', nombre: 'X', tipo: 'ejemplo', documento: 'doc');
+    final r1 = {'modo': 'completo', 'pregunta': 'p1', 'etiqueta_veredicto': 'Cubre', 'razonamiento': 'r1'};
+    final r2 = {'modo': 'completo', 'pregunta': 'p2', 'etiqueta_veredicto': 'No cubre', 'razonamiento': 'r2'};
+    e.registrarRespuesta(p, r1);
+    e.registrarRespuesta(p, r2);
+    e.elegir(null);
+    e.irA(Estado.pestanaHistorial);
+    expect(e.retomar(p, r1), isNull);
+    expect(e.poliza?.id, 'x');
+    expect(e.pestana, Estado.pestanaPoliza);
+    expect(e.turnos(p).map((t) => t['pregunta']), ['p1', 'p2'], reason: 'vuelve la conversación entera');
+    expect(e.retomada?['pregunta'], 'p2', reason: 'arriba, su última respuesta');
+
+    // Una subida sin guardar: el servidor ya la olvidó, hay que volver a subir el PDF.
+    final s = PolizaActual(id: 's_1', nombre: 'mi.pdf', tipo: 'subida', documento: 'huella');
+    final falta = e.retomar(s, {'modo': 'completo', 'pregunta': 'q', 'etiqueta_veredicto': 'Cubre', 'razonamiento': 'x'});
+    expect(falta, contains('Vuelve a subir el PDF de «mi.pdf»'));
+    expect(e.poliza, isNull);
+    expect(e.turnos(s).map((t) => t['pregunta']), ['q'], reason: 'la conversación espera al mismo PDF');
+  });
+
   test('el historial y la conversación siguen al volver a abrir la app; lo de más de 30 días no', () async {
     final carpeta = await Directory.systemTemp.createTemp('qmc_historial');
     addTearDown(() => carpeta.delete(recursive: true));
@@ -201,5 +225,10 @@ void main() {
     await vacio.cargarHistorial();
     expect(vacio.sesion, isEmpty);
     expect(vacio.turnos(p), isEmpty);
+  });
+
+  test('¿Pagas doble?: el tope no repite «hasta» si ya lo trae', () {
+    expect(hastaDe('USD 500'), 'hasta USD 500');
+    expect(hastaDe('Hasta el número de eventos del Condicionado Particular'), 'hasta el número de eventos del Condicionado Particular');
   });
 }

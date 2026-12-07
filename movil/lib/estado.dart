@@ -266,6 +266,38 @@ class Estado extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Una respuesta del historial que la persona retomó: «Tu póliza» la muestra arriba, una vez.
+  Map<String, dynamic>? retomada;
+
+  /// Vuelve a una respuesta del historial para seguir preguntando: trae de vuelta su
+  /// conversación y abre «Tu póliza» con su póliza. Devuelve null si se puede
+  /// seguir ya, o qué falta: una subida sin guardar hay que volver a subirla (al subir el mismo
+  /// PDF, la conversación sigue donde quedó); una guardada que se borró ya no está.
+  String? retomar(PolizaActual p, Map<String, dynamic> r) {
+    PolizaActual? elegida;
+    if (p.esEjemplo || (poliza != null && poliza!.conversacionId == p.conversacionId)) {
+      elegida = p.esEjemplo ? p : poliza;
+    } else if (p.tipo == 'guardada') {
+      final g = guardadas.where((g) => '${g['poliza_id']}' == p.id);
+      if (g.isEmpty) return 'Esa póliza ya no está en tu cuenta.';
+      elegida = polizaGuardada(g.first);
+    }
+    // Si la respuesta sigue en su conversación, se retoma la conversación entera (arriba, su
+    // última respuesta); si no (ya salió de las últimas 10), la conversación empieza en ella.
+    final partes = [for (final s in r['modo'] == 'varias' ? (r['respuestas'] as List) : [r]) Map<String, dynamic>.from(s as Map)];
+    final c = _conversaciones[p.conversacionId];
+    final sigue = c != null && c.any((x) => x['pregunta'] == partes.last['pregunta']);
+    if (!sigue) _conversaciones[p.conversacionId] = partes;
+    _actividad[p.conversacionId] = DateTime.now();
+    poliza = elegida;
+    if (elegida != null) _ultima = elegida;
+    retomada = elegida == null ? null : (sigue ? c.last : r);
+    pestana = pestanaPoliza;
+    unawaited(_guardarHistorial());
+    notifyListeners();
+    return elegida == null ? 'Vuelve a subir el PDF de «${p.nombre}»: la conversación sigue donde quedó.' : null;
+  }
+
   void nuevaConversacion(PolizaActual p) {
     _conversaciones.remove(p.conversacionId);
     _actividad.remove(p.conversacionId);

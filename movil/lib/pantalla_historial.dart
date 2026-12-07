@@ -235,6 +235,19 @@ class _PantallaRespuesta extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('Pregunta: ${r['pregunta'] ?? ''}', style: const TextStyle(color: Paleta.textoSecundario)),
                   if (poliza != null) Text('Póliza: ${poliza!.nombre}', style: const TextStyle(color: Paleta.textoSecundario)),
+                  if (poliza != null) ...[
+                    const SizedBox(height: 12),
+                    FilledButton.icon(
+                      onPressed: () {
+                        final falta = EstadoScope.of(context).retomar(poliza!, r);
+                        final mensajero = ScaffoldMessenger.of(context);
+                        Navigator.of(context).popUntil((ruta) => ruta.isFirst);
+                        if (falta != null) mensajero.showSnackBar(SnackBar(content: Text(falta)));
+                      },
+                      icon: const Icon(Icons.forum_rounded),
+                      label: const Text('Seguir preguntando'),
+                    ),
+                  ],
                   const SizedBox(height: 14),
                   for (final (i, s) in partes.indexed) ...[
                     if (i > 0) const Padding(padding: EdgeInsets.symmetric(vertical: 16), child: Divider()),

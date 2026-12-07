@@ -28,6 +28,9 @@ class Textos {
     'Más consultas para tus casos',
   ];
   static const sinConexion = 'No pude conectarme. Vuelve a intentar en un momento.';
+  static const subidaLenta = 'Tu póliza está tardando demasiado en leerse. Si tiene muchas páginas, sube solo el '
+      'condicionado y tus condiciones particulares, o vuelve a intentar en un minuto.';
+  static const servidorReiniciando = 'El servicio se está reiniciando. Vuelve a intentar en un minuto.';
   static const consentimiento =
       'Acepto la política de privacidad y que se guarde el texto de mi póliza y mis consultas, que pueden incluir datos de salud.';
   static const privacidadCorta =

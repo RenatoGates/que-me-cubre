@@ -89,12 +89,19 @@ def main_() -> int:
         r = api.post("/polizas", files=[("archivos", ("nota.pdf", b"hola", "application/pdf"))],
                      headers=cabecera("dispositivo-b-0001"))
         caso("subir algo que no es PDF: 400", r.status_code == 400 and r.json()["detail"]["codigo"] == "no_es_pdf", r.text[:200])
+        import time as _t
+        inicio = _t.perf_counter()
+        r = api.post("/polizas", files=[("archivos", (f"p{i}.pdf", entero, "application/pdf")) for i in range(2)],
+                     headers=cabecera("dispositivo-b-0001"))
+        caso(f"subir más de {main.MAX_PAGINAS} páginas: 413 al instante, sin leerlas",
+             r.status_code == 413 and r.json()["detail"]["codigo"] == "demasiadas_paginas" and _t.perf_counter() - inicio < 5,
+             f"{r.status_code} {_t.perf_counter() - inicio:.1f}s {r.text[:200]}")
 
         # Una póliza subida no tiene normalización en la caché y sin red no hay modelo: salen las cláusulas.
         r = api.post("/preguntar", json={"poliza_id": subida["poliza_id"], "pregunta": P02}, headers=cabecera("dispositivo-b-0001"))
         d = r.json()
         caso("póliza subida: se puede consultar (sin red: las cláusulas encontradas, sin veredicto)",
-             r.status_code == 200 and d.get("modo") == "solo_clausulas" and len(d["pasajes"]) > 0 and d["documento"].startswith("Tu póliza"),
+             r.status_code == 200 and d.get("modo") == "solo_clausulas" and len(d["pasajes"]) > 0 and d["documento"] == "generales + clausulas",
              (r.status_code, d.get("modo"), d.get("error_detalle")))
 
         borrada = api.delete(f"/polizas/{subida['poliza_id']}", headers=cabecera("dispositivo-b-0001")).json()

@@ -1,6 +1,9 @@
+import 'dart:convert';
+import 'dart:io' show gzip;
 import 'dart:math' as math;
 
 import 'package:flutter/scheduler.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_map/flutter_map.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
@@ -123,6 +126,7 @@ class _PantallaMapaState extends State<PantallaMapa> {
   final _busqueda = TextEditingController();
   final _focoBusqueda = FocusNode();
   bool _mapaListo = false;
+  double _zoomInicial = 13; // el que se pidió antes de que el mapa exista (por ejemplo, «Farmacias cerca de mí»)
   List<Mapa> _departamentos = [];
   List<Mapa> _distritos = [];
   List<Mapa> _todosLosDistritos = [];
@@ -229,7 +233,11 @@ class _PantallaMapaState extends State<PantallaMapa> {
 
   void _mover(LatLng p, double zoom) {
     _centro ??= p;
-    if (_mapaListo) _mapa.move(p, zoom);
+    if (_mapaListo) {
+      _mapa.move(p, zoom);
+    } else {
+      _zoomInicial = zoom;
+    }
   }
 
   /// La ubicación del teléfono, o null si no hay permiso (y se lo dice a la persona).
@@ -245,11 +253,14 @@ class _PantallaMapaState extends State<PantallaMapa> {
   }
 
   /// Baja una vez la lista de farmacias y boticas del país (nombre y coordenadas).
+  /// Las farmacias vienen dentro de la app (44 KB, copia de data/farmacias/): no dependen del
+  /// servidor ni de la conexión, y la ubicación de la persona no sale del teléfono.
   Future<void> _cargarFarmacias() async {
     if (_farmacias != null) return;
-    final r = await EstadoScope.of(context).api.get('/mapa/farmacias');
-    _farmacias = (r['farmacias'] as List).map((x) => x as List).toList();
-    _fuenteFarmacias = Map<String, dynamic>.from(r['fuente'] as Map);
+    final datos = await rootBundle.load('assets/farmacias_osm.json.gz');
+    final lista = jsonDecode(utf8.decode(gzip.decode(datos.buffer.asUint8List()))) as List;
+    _farmacias = lista.map((x) => x as List).toList();
+    _fuenteFarmacias = Map<String, dynamic>.from(jsonDecode(await rootBundle.loadString('assets/farmacias_fuente.json')) as Map);
   }
 
   Lugar _farmacia(List<dynamic> f, {LatLng? desde}) {
@@ -532,7 +543,7 @@ class _PantallaMapaState extends State<PantallaMapa> {
             mapController: _mapa,
             options: MapOptions(
               initialCenter: centro,
-              initialZoom: 13,
+              initialZoom: _zoomInicial,
               onMapReady: () {
                 _mapaListo = true;
                 _camara.value = _mapa.camera;
@@ -558,27 +569,45 @@ class _PantallaMapaState extends State<PantallaMapa> {
                               .map((f) => _farmacia(f))
                               .where((l) => c.visibleBounds.contains(l.punto) && !_farmaciasCerca.any((x) => x.punto == l.punto))
                               .take(300), metros: 15),
-                          math.max(15, 36 * metrosPorPixel(c.center.latitude, c.zoom))))
+                          math.max(15, 42 * metrosPorPixel(c.center.latitude, c.zoom))))
                         if (g.length == 1)
-                          Marker(point: g.first.lugar.punto, width: 28, height: 28,
-                              child: Tooltip(message: g.first.etiqueta, child: const _PinFarmacia(tamano: 26)))
+                          Marker(point: g.first.lugar.punto, width: 34, height: 34,
+                              child: Tooltip(message: g.first.etiqueta, child: const _PinFarmacia(tamano: 32)))
                         else
-                          Marker(point: centroDe(g), width: 36, height: 36,
+                          Marker(point: centroDe(g), width: 42, height: 42,
                               child: Semantics(
                                 button: true,
                                 label: '${g.length} farmacias juntas. Toca para acercar.',
                                 child: GestureDetector(
                                   onTap: () => _mapa.move(centroDe(g), math.min(c.zoom + 2, 18)),
-                                  child: _ConCuenta(cuantos: g.length, tamano: 32, child: const _PinFarmacia(tamano: 26)),
+                                  child: _ConCuenta(cuantos: g.length, tamano: 38, child: const _PinFarmacia(tamano: 32)),
                                 ),
                               )),
                   ]),
                 ),
-              MarkerLayer(markers: [
-                for (final s in farmaciasCerca)
-                  Marker(point: s.lugar.punto, width: 30, height: 30,
-                      child: Tooltip(message: s.etiqueta, child: const _PinFarmacia(tamano: 28))),
-              ]),
+              // Las más cercanas también se agrupan: a menos de 2 km, varias caen casi en el mismo píxel.
+              ValueListenableBuilder<MapCamera?>(
+                valueListenable: _camara,
+                builder: (_, c, _) {
+                  final zoom = c?.zoom ?? _zoomInicial;
+                  return MarkerLayer(markers: [
+                    for (final g in agrupar(farmaciasCerca, math.max(15, 42 * metrosPorPixel(centro.latitude, zoom))))
+                      if (g.length == 1)
+                        Marker(point: g.first.lugar.punto, width: 36, height: 36,
+                            child: Tooltip(message: g.first.etiqueta, child: const _PinFarmacia(tamano: 34)))
+                      else
+                        Marker(point: centroDe(g), width: 44, height: 44,
+                            child: Semantics(
+                              button: true,
+                              label: '${g.length} farmacias juntas. Toca para acercar.',
+                              child: GestureDetector(
+                                onTap: () => _mapa.move(centroDe(g), math.min(zoom + 2, 18)),
+                                child: _ConCuenta(cuantos: g.length, tamano: 40, child: const _PinFarmacia(tamano: 34)),
+                              ),
+                            )),
+                  ]);
+                },
+              ),
               ValueListenableBuilder<MapCamera?>(
                 valueListenable: _camara,
                 builder: (_, c, _) {

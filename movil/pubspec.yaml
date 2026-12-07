@@ -79,6 +79,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/icono_512.png
+    - assets/farmacias_osm.json.gz
+    - assets/farmacias_fuente.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:

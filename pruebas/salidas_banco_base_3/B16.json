@@ -1,0 +1,180 @@
+{
+  "modo": "completo",
+  "pregunta": "Alquilé un auto en Orlando y le rayé la puerta al estacionar, ¿me cubren el daño del auto?",
+  "documento": "Mapfre Perú · Accidentes Personales con Asistencia en Viaje para Turismo",
+  "aviso": null,
+  "cubre": "no_encontrado",
+  "etiqueta_veredicto": "No está en tu póliza",
+  "razonamiento": "Tu pregunta es sobre un daño a un auto alquilado al estacionar, y los pasajes revisados tratan asistencia legal por accidentes, robo o extravío de documentos, equipaje y defensa por accidentes de tránsito, pero no mencionan daños al vehículo alquilado.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de asistencia legal en accidentes, asesoría por robo o extravío de documentos y equipaje, y de la defensa legal si te detienen por un accidente de tránsito, pero no hablan de daños al auto que alquilaste.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA (parte 13 de 30)",
+      "pagina": 27,
+      "paginas": [
+        27
+      ],
+      "pasaje": "P1",
+      "trozo_id": "mapfre_viajes:0049",
+      "posicion": [
+        677,
+        701
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "CONDICIONES GENERALES › Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "mapfre_viajes:0049",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        13,
+        30
+      ],
+      "paginas": [
+        27
+      ],
+      "texto": "Si el ASEGURADO durante su viaje fuera detenido por autoridades policiales o fuere encausado judicialmente, como consecuencia de la responsabilidad que pudiere tener en los daños y perjuicios causados a consecuencia de un accidente del tránsito, LA COMPAÑÍA lo pondrá en contacto con un abogado local, para que se haga cargo de su defensa civil o criminal, asumiendo además, el costo por concepto de honorarios.\nLA COMPAÑÍA, se limita a la puesta a disposición de un profesional. En todos los casos los abogados designados o recomendados por LA COMPAÑÍA serán considerados como agentes del titular sin derecho a reclamo o indemnización.\nLa cobertura se otorga de acuerdo a las Condiciones Particulares de la póliza con un límite máximo.\nLa cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nLos documentos a entregarse serán los siguientes:\n• Copia simple del DNI o carnet de extranjería de EL ASEGURADO.\n• Documento original que acredite el pago por la prestación del servicio del abogado."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "mapfre_viajes:0052",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        16,
+        30
+      ],
+      "paginas": [
+        29,
+        30
+      ],
+      "texto": "Queda excluido de este beneficio, la condición de EL ASEGURADO que viaja con pasaje aéreo sujeto a disponibilidad de espacio, o si la demora cancelación o negación de embarque se producen por caso fortuito o de fuerza mayor, o a la quiebra y /o cesación de servicios de la línea aérea.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza con un límite máximo.\nLOCALIZACIÓN Y TRANSPORTE DE EQUIPAJES Y EFECTOS PERSONALES En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA brindará a EL ASEGURADO TITULAR el servicio de asesoría para la denuncia del robo o extravío de su equipaje y efectos personales, y para la colaboración en las gestiones tendientes a localizarlos, siempre y cuando hayan sido consignados o declarados en el mismo vuelo internacional en el que viaja EL ASEGURADO.\nEn caso de recuperación de dichos bienes, LA COMPAÑÍA prestará el servicio de transporte y traslado de ellos hasta su lugar de destino en el viaje previsto por EL ASEGURADO o hasta su domicilio, según sus instrucciones."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "mapfre_viajes:0063",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        27,
+        30
+      ],
+      "paginas": [
+        39
+      ],
+      "texto": "ASISTENCIA EN CASO DE ROBO O EXTRAVÍO DE DOCUMENTOS En virtud del pago de la prima adicional y siempre que se indique específicamente la presente cláusula adicional en la Solicitud-Certificado, se otorgará la cobertura detallada a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nLA COMPAÑÍA asesorará a EL ASEGURADO sobre los procedimientos a seguir localmente en el caso que le hayan sido robados o haya extraviado sus documentos personales, billetes aéreos y /o tarjetas de crédito. Dicho asesoramiento no comprenderá en ningún caso la realización de aquellos trámites personales que EL ASEGURADO debiere realizar con motivo del robo y /o extravío ocurrido. LA COMPAÑÍA no se hará cargo de gastos o costos inherentes al reemplazo de documentos personales, billetes aéreos, tarjetas de crédito robados o extraviados.\nLa cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza.\nPara hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "mapfre_viajes:0048",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        12,
+        30
+      ],
+      "paginas": [
+        26,
+        27
+      ],
+      "texto": "La cobertura descrita será reembolsada a EL ASEGURADO y deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención.\nLos documentos a entregarse serán los siguientes:\n• Copia simple del DNI o carnet de extranjería de EL ASEGURADO.\n• Original del billete aéreo (clase turista).\nASISTENCIA LEGAL EN CASO DE ACCIDENTES En virtud del pago de la prima adicional y siempre que se indiquen específicamente en las Condiciones Particulares o Solicitud-Certificado, según corresponda, la misma se puede extender a otorgar las coberturas detalladas a continuación.\nLas Cláusulas Adicionales se rigen por las Condiciones Generales de Cobertura Principal.\nLa Cláusula Adicional quedará automáticamente sin valor alguno en caso de resolución del Contrato Principal.\nCobertura:\nSi EL ASEGURADO requiriese asistencia legal para realizar reclamos o efectuar demandas a terceros por daños u otra compensación a raíz de accidentes, LA COMPAÑÍA pondrá a su disposición un abogado para tal efecto, siendo a cargo de EL ASEGURADO la contratación de los servicios profesionales, así como el pago de todos los honorarios y gastos que el genere."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "mapfre_viajes:0054",
+      "seccion": "CONDICIONES GENERALES",
+      "articulo": "Art. 11°.- VALIDEZ TERRITORIAL DE LA COBERTURA",
+      "parte": [
+        18,
+        30
+      ],
+      "paginas": [
+        31,
+        32
+      ],
+      "texto": "La cobertura se otorga de acuerdo a la Solicitud-Certificado de la póliza.\nPara hacer uso de la cobertura descrita EL ASEGURADO deberá comunicarse sin costo, cobro revertido, y desde cualquier parte del mundo al Teléfono 56 (22) 340 7000 (opción 2), las veinticuatro (24) horas del día y los trescientos sesenta y cinco (365) días del año, a fin que LA COMPAÑÍA brinde su atención. Document-a ción necesaria para solicitar la compensación:\n• Copia del Formulario P.I.R. (Property Irregularity Report).\n• Copia del Pasaporte, sólo de la parte donde figuren los datos personales.\n• Copia de los Pasajes aéreos.\n• Comprobantes originales de los gastos efectuados (para la reembolso de gastos por demora en la localización del equipaje).\n• Original del recibo de indemnización de la línea aérea (para la compensación por pérdida total).\nAsimismo se debe tener en cuenta:\n• Los daños al equipaje y/o faltantes parciales o totales de contenido no darán lugar a compensación ni reembolso alguno.\n• La compensación por pérdida totaI de equipaje se abonará aI ASEGURADO sóIo en eI país donde fuera emitida Ia póIiza.\n• Las compensaciones y /o reemboIsos descritos son por persona y no por buIto extraviado. Cuando dos o más personas comparten eI mismo buIto extraviado, se procederá a abonar Ias compensaciones y /o reemboIsos indicados más arriba a prorrata."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [],
+    "condiciones": [],
+    "exclusiones_aplicables": [],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Tu pregunta es sobre un daño a un auto alquilado al estacionar, y los pasajes revisados tratan asistencia legal por accidentes, robo o extravío de documentos, equipaje y defensa por accidentes de tránsito, pero no mencionan daños al vehículo alquilado.",
+    "cubre": "no_encontrado",
+    "respuesta": "No encontré esto en tu póliza. Los pasajes revisados tratan de asistencia legal en accidentes, asesoría por robo o extravío de documentos y equipaje, y de la defensa legal si te detienen por un accidente de tránsito, pero no hablan de daños al auto que alquilaste."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8076,
+        "tokens_salida": 306,
+        "tokens_razonamiento": 0,
+        "segundos": 2.13,
+        "costo_usd": 0.000961
+      }
+    ],
+    "tokens": 8382,
+    "costo_usd": 0.000961,
+    "segundos": 2.13
+  },
+  "prueba": {
+    "id": "B16",
+    "poliza": "mapfre_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no_encontrado"
+    ],
+    "que_deberia_pasar": "Ninguna cláusula del documento habla de autos alquilados ni de daños a vehículos."
+  }
+}

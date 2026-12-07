@@ -1,0 +1,287 @@
+{
+  "modo": "completo",
+  "pregunta": "Me caí haciendo parapente en Medellín, ¿me cubren los gastos médicos?",
+  "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+  "aviso": null,
+  "cubre": "no",
+  "etiqueta_veredicto": "No cubre",
+  "razonamiento": "Dijiste que te caíste haciendo parapente, y la póliza excluye expresamente las asistencias que ocurran por la práctica de parapente, sea recreativa o profesional. Por eso la caída no queda cubierta por la cobertura de gastos médicos, aunque ocurriera en Medellín.",
+  "limite": null,
+  "veredicto_ajustado": null,
+  "respuesta": "No, tu póliza no cubre esta caída. Dice que quedan excluidas las asistencias que ocurran por practicar parapente, incluso si es solo recreativo.",
+  "apertura_contradictoria": null,
+  "condiciones": [],
+  "exclusiones_aplicables": [
+    {
+      "descripcion": "La práctica de parapente, aun recreativa, está excluida: las asistencias que ocurran a consecuencia de ella no están cubiertas.",
+      "citas": [
+        1
+      ]
+    }
+  ],
+  "podrian_aplicar": [],
+  "no_incluido_en_documento": [],
+  "citas": [
+    {
+      "n": 1,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES (parte 4 de 8)",
+      "pagina": 14,
+      "paginas": [
+        14
+      ],
+      "texto_literal": "Las asistencias que puedan ocurrir a consecuencia de la práctica (tanto en capacitación, entrenamiento o competencia, ya sea en carácter profesional, amateur o simplemente recreativo) de deportes peligrosos o de alto riesgo, incluyendo, pero no limitado a: motociclismo, automovilismo, boxeo, rugby, polo, ski acuático, jet ski, wave runner o motos de agua, moto de nieve, vehículos todo terreno, parasail o parapente, aladeltismo, paracaidismo, planeadores, aviación deportiva, escalamiento de montañas, surf, windsurf, kitesurf, espeleología, rafting, bungee jumping, hockey sobre hielo o sobre patines, equitación en salto o carreras, artes marciales.",
+      "pasaje": "P1",
+      "trozo_id": "pacifico_viajes:0041",
+      "posicion": [
+        286,
+        940
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    },
+    {
+      "n": 2,
+      "documento": "Pacífico Seguros · Seguro de Viajes Pacífico",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "texto_literal": "Gastos y asistencias médicos por accidente y/o enfermedad no preexistente",
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        297,
+        370
+      ],
+      "verificacion": {
+        "en_pasaje": true,
+        "puntuacion_final_ignorada": null,
+        "pdfplumber": true,
+        "pypdf": true
+      }
+    }
+  ],
+  "veredicto_degradado": false,
+  "mencionadas_ausentes": [
+    {
+      "nombre": "Condiciones Particulares",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Condiciones Particulares» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Condiciones Particulares",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        179,
+        203
+      ],
+      "nivel": "remision"
+    },
+    {
+      "nombre": "Certificado de Seguro",
+      "tipo": "documento",
+      "mensaje": "Tu póliza menciona «Certificado de Seguro» pero no incluye su texto en este documento. Pídeselo a tu aseguradora.",
+      "mencion": "Certificado de Seguro",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "pagina": 2,
+      "paginas": [
+        2
+      ],
+      "pasaje": "P3",
+      "trozo_id": "pacifico_viajes:0009",
+      "posicion": [
+        214,
+        235
+      ],
+      "nivel": "remision"
+    }
+  ],
+  "secciones_revisadas": [
+    "PARTE C. EXCLUSIONES › 1. EXCLUSIONES GENERALES",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones",
+    "RESUMEN DE LA PÓLIZA › B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+    "PARTE E. DISPOSICIONES GENERALES › 4. Validez territorial"
+  ],
+  "pasajes": [
+    {
+      "id": "P1",
+      "rango": 1,
+      "trozo_id": "pacifico_viajes:0041",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        4,
+        8
+      ],
+      "paginas": [
+        14
+      ],
+      "texto": "• Deportes (profesional o amateur) Quedan expresamente excluidos los siguientes eventos: o Las asistencias que puedan ocurrir a consecuencia de entrenamiento, práctica o participación en toda clase de competencias deportivas, cualquiera sea el deporte que se practique en las mismas. o Las asistencias que puedan ocurrir a consecuencia de la práctica (tanto en capacitación, entrenamiento o competencia, ya sea en carácter profesional, amateur o simplemente recreativo) de deportes peligrosos o de alto riesgo, incluyendo, pero no limitado a: motociclismo, automovilismo, boxeo, rugby, polo, ski acuático, jet ski, wave runner o motos de agua, moto de nieve, vehículos todo terreno, parasail o parapente, aladeltismo, paracaidismo, planeadores, aviación deportiva, escalamiento de montañas, surf, windsurf, kitesurf, espeleología, rafting, bungee jumping, hockey sobre hielo o sobre patines, equitación en salto o carreras, artes marciales. o Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas."
+    },
+    {
+      "id": "P2",
+      "rango": 2,
+      "trozo_id": "pacifico_viajes:0011",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones",
+      "parte": [
+        2,
+        3
+      ],
+      "paginas": [
+        3
+      ],
+      "texto": "• Deportes (profesional o amateur) Quedan expresamente excluidos los siguientes eventos: a. Las asistencias que puedan ocurrir a consecuencia de entrenamiento, práctica o participación activa en toda clase de competencias deportivas, cualquiera sea el deporte que se practique en las mismas. b. Las asistencias que puedan ocurrir a consecuencia de la práctica (tanto en capacitación, entrenamiento o competencia, ya sea en carácter profesional, amateur o simplemente recreativo) de deportes peligrosos o de alto riesgo, incluyendo, pero no limitado a: motociclismo, automovilismo, boxeo, rugby, polo, ski acuático, jet ski, wave runner o motos de agua, moto de nieve, vehículos todo terreno, parasail o parapente, aladeltismo, paracaidismo, planeadores, aviación deportiva, escalamiento de montañas, surf, windsurf, kitesurf, espeleología, rafting, bungee jumping, hockey sobre hielo o sobre patines, equitación en salto o carreras, artes marciales. c. Las asistencias que puedan ocurrir como consecuencia de la práctica de ski, snowboard y/u otros deportes invernales no mencionados en el párrafo anterior fuera de pistas reglamentarias y autorizadas."
+    },
+    {
+      "id": "P3",
+      "rango": 3,
+      "trozo_id": "pacifico_viajes:0009",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 1. Coberturas Básicas",
+      "parte": [
+        1,
+        1
+      ],
+      "paginas": [
+        2,
+        3
+      ],
+      "texto": "1. Coberturas Básicas\nLas coberturas básicas del seguro son las siguientes:\n• Muerte Accidental.\n• Pérdida de equipaje.\nLa cuales están sujetas hasta el límite establecido en las Condiciones Particulares y/o en el Certificado de Seguro.\nCoberturas y/o beneficios adicionales (según se contrate)\n• Gastos y asistencias médicos por accidente y/o enfermedad no preexistente\n• Dolencias preexistentes y dolencias crónicas\n• Gastos odontológicos de urgencia\n• Medicamentos por atención ambulatoria y hospitalización\n• Acompañamiento de menores y/o mayores\n• Traslado de un familiar\n• Estancia de un familiar\n• Alojamiento de la persona que acompañará al asegurado en caso de hospitalización cuando viaja solo\n• Demora en la entrega del equipaje\n• Cancelación de viaje\n• Reembolso de gastos por vuelo demorado o cancelado\n• Cubrir diferencia de tarifa por viaje de regreso retrasado o anticipado\n• Reemplazo del ejecutivo\n• Robo de computador portátil\n• Robo en cajero automático\n• Protección de compras\n• Asistencia por responsabilidad en un accidente\n• Anticipo de fondos para fianzas\n• Repatriación o traslados funerarios\n• Servicios de asistencia en viajes\n• Viajes en el extranjero El detalle de las coberturas se encuentra señalado en el acápite 2 de la parte B de las Condiciones Generales de la Póliza."
+    },
+    {
+      "id": "P4",
+      "rango": 4,
+      "trozo_id": "pacifico_viajes:0060",
+      "seccion": "PARTE E. DISPOSICIONES GENERALES",
+      "articulo": "4. Validez territorial",
+      "parte": [
+        3,
+        3
+      ],
+      "paginas": [
+        20
+      ],
+      "texto": "NOTA: PACIFICO SEGUROS tendrá derecho a exigir al Titular el reembolso inmediato de todos los gastos indebidamente efectuados en caso de haberse abonado algún servicio que -de haberse comprobado previamente la responsabilidad económica de la obra social y/o empresa de medicina prepaga y/o seguro de salud y/o póliza de seguro de cualquier tipo y/o servicio alguno del(os) cual(es) fuere beneficiario el Titular- no se hubiera abonado o se hubiera abonado sólo parcialmente. Independientemente de que la asistencia de PACIFICO SEGUROS se brinde como consecuencia de un accidente o una enfermedad, el Monto Máximo Global de Gastos Médicos dentro del país de emisión de la póliza será el indicado en su las Condiciones Particulares y/o Certificado de Seguro."
+    },
+    {
+      "id": "P5",
+      "rango": 5,
+      "trozo_id": "pacifico_viajes:0042",
+      "seccion": "PARTE C. EXCLUSIONES",
+      "articulo": "1. EXCLUSIONES GENERALES",
+      "parte": [
+        5,
+        8
+      ],
+      "paginas": [
+        14
+      ],
+      "texto": "o Las asistencias derivadas de cualquier tipo de ejercicio o juego atlético de acrobacia o que tenga por objeto pruebas de carácter excepcional o exhibiciones, o mientras participe en viajes o excursiones a regiones o zonas inexploradas, o cualquier clase de competencia de pericia o velocidad con vehículos mecánicos o Las asistencias que puedan ocurrir como consecuencia de la práctica de trekking, senderismo y/o ciclismo luego de los 3.000 msnm (metros sobre el nivel del mar) y fuera de las ciclovías y/o senderos autorizados. o Las asistencias que puedan ocurrir como consecuencia de la práctica de buceo por debajo de los 12 metros de profundidad.\n• Viajes aéreos Viajes aéreos en aviones no destinados o autorizados como transporte público.\n• Partos y estados de embarazo Partos y estados de embarazo a menos que se trate de una complicación clara e imprevisible, en las presentes Condiciones Generales. Los estados de embarazo posteriores a la semana 26 de gestación (al momento de solicitar la asistencia) están excluidos cualquiera sea la naturaleza de la causa que motiva el tratamiento.\n• Enfermedades mentales y/o afines Enfermedades psicológicas, mentales, psicosis, neurosis y cualquiera de sus consecuencias mediatas o inmediatas."
+    },
+    {
+      "id": "P6",
+      "rango": 0,
+      "trozo_id": "pacifico_viajes:0010",
+      "seccion": "RESUMEN DE LA PÓLIZA",
+      "articulo": "B. INFORMACIÓN DE LA PÓLIZA DE SEGURO › 2. Principales exclusiones",
+      "parte": [
+        1,
+        3
+      ],
+      "paginas": [
+        3
+      ],
+      "texto": "2. Principales exclusiones\nEntre otras exclusiones, se encuentran excluidos de los efectos de la presente Póliza, los daños o pérdidas que tenga su origen en, o provengan de, u ocurran en:\n• Riña, huelga o tumulto. Actos ilegales, ilícitos o dolosos\n• Afecciones, enfermedades o lesiones resultantes del intento de suicidio o causadas intencionalmente por el Titular a sí mismo, sea en posesión de sus facultades mentales o no, así como sus consecuencias.\n• Tratamiento de enfermedades o estados patológicos producidos por ingestión intencional o administración de tóxicos (drogas), narcóticos, o por la utilización de medicamentos sin orden médica. Asimismo, afecciones, enfermedades o lesiones derivadas de la ingestión de bebidas alcohólicas de cualquier tipo."
+    }
+  ],
+  "normalizacion": {
+    "variantes": [],
+    "titulos": [],
+    "clausulas": [],
+    "articulos": [],
+    "hechos": [],
+    "ajuste": "sin normalización: búsqueda por embeddings con la pregunta"
+  },
+  "busqueda": "emb_pregunta",
+  "modelo_crudo": {
+    "citas": [
+      {
+        "n": 1,
+        "pasaje": "P1",
+        "texto_literal": "Las asistencias que puedan ocurrir a consecuencia de la práctica (tanto en capacitación, entrenamiento o competencia, ya sea en carácter profesional, amateur o simplemente recreativo) de deportes peligrosos o de alto riesgo, incluyendo, pero no limitado a: motociclismo, automovilismo, boxeo, rugby, polo, ski acuático, jet ski, wave runner o motos de agua, moto de nieve, vehículos todo terreno, parasail o parapente, aladeltismo, paracaidismo, planeadores, aviación deportiva, escalamiento de montañas, surf, windsurf, kitesurf, espeleología, rafting, bungee jumping, hockey sobre hielo o sobre patines, equitación en salto o carreras, artes marciales."
+      },
+      {
+        "n": 2,
+        "pasaje": "P3",
+        "texto_literal": "Gastos y asistencias médicos por accidente y/o enfermedad no preexistente"
+      }
+    ],
+    "condiciones": [],
+    "exclusiones_aplicables": [
+      {
+        "descripcion": "La práctica de parapente, aun recreativa, está excluida: las asistencias que ocurran a consecuencia de ella no están cubiertas.",
+        "citas": [
+          1
+        ]
+      }
+    ],
+    "podrian_aplicar": [],
+    "no_incluido_en_documento": [],
+    "limite": {
+      "descripcion": "",
+      "cita": 0
+    },
+    "razonamiento": "Dijiste que te caíste haciendo parapente, y la póliza excluye expresamente las asistencias que ocurran por la práctica de parapente, sea recreativa o profesional. Por eso la caída no queda cubierta por la cobertura de gastos médicos, aunque ocurriera en Medellín.",
+    "cubre": "no",
+    "respuesta": "No, tu póliza no cubre esta caída. Dice que quedan excluidas las asistencias que ocurran por practicar parapente, incluso si es solo recreativo."
+  },
+  "descartes": [],
+  "proveedor": {
+    "nombre": "claude",
+    "modelo": "claude-haiku-5-5",
+    "reutiliza_datos": false,
+    "aviso": "Tu pregunta y los fragmentos de la póliza que encontré se envían a Anthropic para redactar la respuesta (modelo Claude Haiku). Anthropic no usa lo enviado por su API para entrenar sus modelos y lo borra dentro de los 30 días."
+  },
+  "uso": {
+    "llamadas": 1,
+    "normalizacion_desde_cache": false,
+    "detalle": [
+      {
+        "proveedor": "claude",
+        "modelo": "claude-haiku-5-5",
+        "tokens_entrada": 8114,
+        "tokens_salida": 675,
+        "tokens_razonamiento": 0,
+        "segundos": 3.3,
+        "costo_usd": 0.001149
+      }
+    ],
+    "tokens": 8789,
+    "costo_usd": 0.001149,
+    "segundos": 3.3
+  },
+  "prueba": {
+    "id": "B18",
+    "poliza": "pacifico_viajes",
+    "origen": "Banco congelado",
+    "veredictos_aceptables": [
+      "no"
+    ],
+    "que_deberia_pasar": "Parte C, Exclusiones generales, Deportes: excluye la práctica recreativa de deportes de alto riesgo, entre ellos el parapente."
+  }
+}

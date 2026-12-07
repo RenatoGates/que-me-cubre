@@ -20,6 +20,7 @@ class PantallaPoliza extends StatefulWidget {
 
 class _PantallaPolizaState extends State<PantallaPoliza> {
   final _pregunta = TextEditingController();
+  final _foco = FocusNode();
   final _voz = SpeechToText();
   bool _vozLista = false;
   bool _escuchando = false;
@@ -34,6 +35,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
   @override
   void dispose() {
     _pregunta.dispose();
+    _foco.dispose();
     for (final c in _aclaraciones) {
       c.dispose();
     }
@@ -126,6 +128,16 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
   Widget build(BuildContext context) {
     final estado = e;
     final p = estado.poliza;
+    final retomada = estado.retomada;
+    if (retomada != null && p != null) {
+      // Desde el historial: esa respuesta arriba y el campo listo para la siguiente pregunta.
+      estado.retomada = null;
+      _resultado = retomada;
+      _resultadoDe = p.id;
+      _aclaraciones = [];
+      _pregunta.clear();
+      WidgetsBinding.instance.addPostFrameCallback((_) => _foco.requestFocus());
+    }
     final ancho = MediaQuery.sizeOf(context).width;
     final columnas = ancho > 900;
     final conResultado = !_preguntando && _resultado != null && _resultadoDe == p?.id;
@@ -200,7 +212,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
         const Titulo('Tu póliza', icono: Icons.description_rounded),
         const SizedBox(height: 14),
         if (_subiendo)
-          const Cargando('Leyendo tu póliza. Un documento largo puede tardar medio minuto…')
+          const Cargando('Leyendo tu póliza. Un documento de 40 páginas puede tardar cerca de un minuto…')
         else if (p != null)
           Container(
             padding: const EdgeInsets.all(14),
@@ -257,6 +269,7 @@ class _PantallaPolizaState extends State<PantallaPoliza> {
         const SizedBox(height: 14),
         TextField(
           controller: _pregunta,
+          focusNode: _foco,
           minLines: 3,
           maxLines: 6,
           textCapitalization: TextCapitalization.sentences,
@@ -571,7 +584,7 @@ class _RadiografiaState extends State<_Radiografia> {
         else if (_cargando)
           const Cargando('Leyendo tu póliza: la primera vez tarda unos segundos…')
         else if (acceso == 'sin_cuenta')
-          Bloqueada(texto: 'Crea una cuenta gratis para ver una radiografía', alTocar: () => e.irA(Estado.pestanaCuenta))
+          Bloqueada(cuentaGratis: true, texto: 'Crea una cuenta gratis para ver una radiografía', alTocar: () => e.irA(Estado.pestanaCuenta))
         else if (acceso == 'bloqueada')
           Bloqueada(texto: '${Textos.botonPremium} para ver la radiografía de todas tus pólizas', alTocar: () => e.irA(Estado.pestanaCuenta))
         else

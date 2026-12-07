@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import re
 
 from pypdf import PdfReader, PdfWriter
 
@@ -76,6 +77,14 @@ def reparar(pdf: bytes) -> bytes:
         raise PolizaIlegible("No pude leer ese PDF: puede estar dañado o protegido con contraseña.") from e
 
 
+def nombre_de(archivos: list[tuple[str, bytes]]) -> str:
+    """El nombre con que se ve la póliza (en «Tus pólizas guardadas» y en ¿Pagas doble?): el de
+    sus archivos, sin «.pdf». Antes era «Tu póliza» para todas y no se distinguían."""
+    partes = [re.sub(r"[_\s]+", " ", re.sub(r"\.pdf$", "", n or "", flags=re.I)).strip() for n, _ in archivos]
+    nombre = " + ".join(p for p in partes if p) or "Tu póliza"
+    return nombre if len(nombre) <= 80 else nombre[:79].rstrip() + "…"
+
+
 def poliza_de_pdfs(archivos: list[tuple[str, bytes]]) -> Poliza:
     """[(nombre del archivo, bytes)] → la póliza indexada como un solo documento."""
     pdfs = [reparar(datos) for _, datos in archivos]
@@ -86,7 +95,7 @@ def poliza_de_pdfs(archivos: list[tuple[str, bytes]]) -> Poliza:
             f"{', '.join(escaneados)}: no tiene texto seleccionable en la mayoría de páginas (parece "
             "escaneado). Necesitaría OCR, que esta versión no hace."
         )
-    nombre = "Tu póliza" if len(archivos) == 1 else f"Tu póliza ({len(archivos)} archivos)"
+    nombre = nombre_de(archivos)
     trozos = trocear(doc.bloques, "subida", nombre)
     if not trozos:
         raise PolizaIlegible("No encontré texto en el PDF.")

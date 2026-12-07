@@ -60,7 +60,7 @@ class Api {
   Future<dynamic> delete(String ruta, [Object? cuerpo]) => _enviar(() => _http.delete(_ruta(ruta),
       headers: {..._cabeceras, 'Content-Type': 'application/json'}, body: cuerpo == null ? null : jsonEncode(cuerpo)));
 
-  Future<dynamic> subir(List<(String, Uint8List)> archivos) => _enviar(() async {
+  Future<dynamic> subir(List<(String, Uint8List)> archivos) => _enviar(alTardar: Textos.subidaLenta, () async {
         final pedido = http.MultipartRequest('POST', _ruta('/polizas'))..headers.addAll(_cabeceras);
         for (final (nombre, datos) in archivos) {
           pedido.files.add(http.MultipartFile.fromBytes('archivos', datos, filename: nombre));
@@ -68,18 +68,24 @@ class Api {
         return http.Response.fromStream(await _http.send(pedido));
       });
 
-  Future<dynamic> _enviar(Future<http.Response> Function() hacer) async {
+  Future<dynamic> _enviar(Future<http.Response> Function() hacer, {String? alTardar}) async {
     final http.Response r;
     try {
       r = await hacer().timeout(_espera);
     } on SocketException {
       throw ErrorApi(Textos.sinConexion);
     } on TimeoutException {
-      throw ErrorApi(Textos.sinConexion);
+      throw ErrorApi(alTardar ?? Textos.sinConexion);
     } on http.ClientException {
       throw ErrorApi(Textos.sinConexion);
     }
-    final cuerpo = r.body.isEmpty ? null : jsonDecode(utf8.decode(r.bodyBytes));
+    final dynamic cuerpo;
+    try {
+      cuerpo = r.body.isEmpty ? null : jsonDecode(utf8.decode(r.bodyBytes));
+    } on FormatException {
+      // Una página de error del hosting (502/503 mientras el servicio se reinicia), no la API.
+      throw ErrorApi(r.statusCode >= 500 ? Textos.servidorReiniciando : 'Algo falló. Vuelve a intentar.', status: r.statusCode);
+    }
     if (r.statusCode >= 400) {
       final detalle = cuerpo is Map ? cuerpo['detail'] : null;
       if (detalle is Map) {
