@@ -275,6 +275,29 @@ quedan por compatibilidad con la web desplegada y no salen en la documentación.
 se firma con la llave de depuración; sin `android/app/google-services.json`, Crashlytics no se
 activa y la app funciona igual. Ninguno de los dos va al repositorio.
 
+## Fase 5: publicación en Google Play
+
+En la rama `fase-5-publicacion`. Lo que pide Play Console, respondido y listo para copiar, está en
+[`docs/play/formularios.md`](docs/play/formularios.md): acceso para la revisión, clasificación del contenido,
+público objetivo, declaraciones, el producto `consultas_200` y la prueba cerrada.
+
+| Pieza | Estado | Archivo |
+|---|---|---|
+| Paquete firmado | `app-release.aab` (55,8 MB con símbolos de depuración y el mapa de R8; Play entrega a cada teléfono solo su parte), versión 1.0.0 (1), API 36, firmado con la llave de subida (verificado con `keytool -printcert`) y apuntando al backend de Render | `movil/build/app/outputs/bundle/release/` |
+| Llave de subida | RSA de 4096 bits, válida hasta 2054, fuera del repositorio; la contraseña, al azar, solo en `movil/android/key.properties` (ignorado por git, verificado con `git check-ignore`) | [`movil/android/app/build.gradle.kts`](movil/android/app/build.gradle.kts) |
+| Entrar con Google en las copias de Play | Pendiente: `google-services.json` tiene solo la huella de depuración. Faltan la de subida y la de Play | [`docs/play/formularios.md`](docs/play/formularios.md) |
+| Verificar compras | Pendiente: la cuenta de servicio con acceso a la Play Developer API, pegada en Render como `QMC_PLAY_CUENTA_SERVICIO` | [`backend/pagos.py`](backend/pagos.py) |
+| Gráficos | Ícono de 512 px, gráfico de funciones de 1024 × 500 y 4 capturas de teléfono y 4 de tablet, con condicionados públicos (Mapfre y Rimac de viajes) contra el backend desplegado; sin capturas de ubicación | [`docs/play/`](docs/play) |
+| Ficha y seguridad de los datos | La ficha ya nombra las farmacias; la URL para borrar la cuenta sin la app es la sección 8 de la política de privacidad | [`docs/ficha_play.md`](docs/ficha_play.md), [`docs/datos_play.md`](docs/datos_play.md) |
+
+Las capturas de teléfono son de un emulador de 1080 × 2400. Play no acepta un lado más del doble del otro, así
+que se recortaron las barras del sistema y se completaron los costados repitiendo el borde (1134 × 2266).
+
+Visto al hacer las capturas, sin tocar nada: con el condicionado de viajes de Rimac, «Me enfermo durante el viaje
+y tengo que ir al hospital, ¿me cubre?» respondió «No está en tu póliza» (citó solo coberturas del acompañante y
+de traslado de un familiar). Con el de Mapfre, la misma pregunta dio «Cubre con límites» con su cita verificada.
+Queda por revisar contra el texto del PDF de Rimac antes de cambiar algo.
+
 ## Instalación
 
 Python 3.11.
@@ -816,10 +839,13 @@ que-me-cubre/
 
 ## Próximos pasos
 
-- **Desplegar la Fase 2** (Render despliega `main`) y activar Langfuse cuando haya testers.
+- **Publicar en Google Play:** registrar las huellas en Firebase, crear la app y el producto
+  `consultas_200` en Play Console, conectar la cuenta de servicio y hacer la prueba cerrada de 14 días con
+  12 testers. Los pasos están en [`docs/play/formularios.md`](docs/play/formularios.md).
+- **Activar Langfuse** cuando haya testers.
+- **Revisar la respuesta de Rimac sobre enfermedad en el viaje** (ver Fase 5).
 - **Arreglar la estructura de Interseguro** (secciones con números romanos) para que la
   etiqueta de artículo sea la correcta.
-- **Fases 3 a 5:** cuentas e historial, app Android con Flutter y publicación.
 
 ## Licencia
 

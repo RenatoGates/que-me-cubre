@@ -19,7 +19,8 @@ encuentres en tu PDF.
 - Cada cita está verificada: el texto aparece literal en esa página de tu PDF.
 - Te avisa lo que tu póliza menciona pero no trae, como anexos o condiciones particulares.
 - Qué hacer ahora: a quién avisar, qué documentos llevar y tu fecha límite para reclamar.
-- Clínicas y hospitales cerca de ti, con el registro oficial de SUSALUD.
+- Clínicas y hospitales cerca de ti, con el registro oficial de SUSALUD, y farmacias y boticas
+  en el mapa.
 
 Funciones premium: guarda varias pólizas sin que se borren, compáralas para ver si pagas doble
 y mira la radiografía de cada una.
