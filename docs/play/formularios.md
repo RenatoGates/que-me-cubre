@@ -90,8 +90,8 @@ Para que el servidor verifique y confirme las compras:
 |---|---|---|
 | `icono_512.png` | Ícono de la app | 512 × 512, PNG con transparencia |
 | `grafico_destacado.png` | Gráfico de funciones | 1024 × 500 |
-| `telefono_*.png` | Capturas de teléfono | 1080 × 2400 |
-| `tableta_*.png` | Capturas de tablet de 10 pulgadas | 2560 × 1600 |
+| `telefono_*.png` | Capturas de teléfono | 1269 × 2256 (9:16) |
+| `tableta_*.png` | Capturas de tablet de 7 y de 10 pulgadas (las mismas en las dos ranuras) | 2560 × 1440 (16:9) |
 
 Las capturas usan solo condicionados públicos (Rimac y Mapfre de viajes). No hay capturas de
 «Cerca de ti», porque mostrarían una ubicación.
@@ -106,3 +106,32 @@ producción.
 2. Testers: una lista de correos de Gmail (mejor 14 o 15 que 12, por si alguien se sale).
 3. Cada tester abre el enlace de inscripción y luego instala desde Play.
 4. A los 14 días: Panel → Solicitar acceso a producción.
+
+## Estado en Play Console y Google Cloud (22 de diciembre de 2026)
+
+Hecho:
+
+- Ficha de Play (es-419): descripciones, ícono, gráfico de funciones, 4 capturas de teléfono y
+  4 de tablet en las ranuras de 7 y de 10 pulgadas. Guardada como borrador.
+- Contenido de la app: política de privacidad, anuncios (no), ID de publicidad (no; el APK no pide
+  `AD_ID`), apps gubernamentales (no), funciones financieras (ninguna), apps de salud
+  («Servicios y administración de atención médica»).
+- Seguridad de los datos: los 9 tipos de [`datos_play.md`](../datos_play.md) con sus usos, cifrado
+  en tránsito, cuentas con usuario y contraseña y con OAuth, y las URL para borrar la cuenta y
+  para borrar datos sueltos. Guardada como borrador: Play no deja enviarla hasta completar
+  «Público objetivo».
+- Firebase: la SHA-1 de la llave de subida agregada a la app de Android.
+- Google Cloud: cliente OAuth Android `android-quecubre-subida` con la SHA-1 de subida, y la
+  pantalla de consentimiento publicada («In production»), sin logo para no pedir verificación.
+
+Falta (decisiones o datos de la cuenta):
+
+- Datos de acceso: la app tiene partes con cuenta y compras, así que Play pide una cuenta de
+  prueba para revisión. Hay que crearla y anotar el correo y la contraseña en Play.
+- Público objetivo (18+), después de los datos de acceso.
+- Clasificación del contenido: el cuestionario de IARC, que pide aceptar sus términos.
+- Estado de comerciante de la app y enlace a los términos.
+- Configuración de la ficha: categoría (Productividad o Finanzas) y correo de contacto.
+- Perfil de pagos, el producto `consultas_200`, la cuenta de servicio y la prueba cerrada.
+- Después de la primera subida: registrar la SHA-1 de la llave de firma de Play en Firebase y en
+  otro cliente OAuth Android, y bajar de nuevo `google-services.json`.

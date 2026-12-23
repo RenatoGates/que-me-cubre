@@ -290,8 +290,9 @@ público objetivo, declaraciones, el producto `consultas_200` y la prueba cerrad
 | Gráficos | Ícono de 512 px, gráfico de funciones de 1024 × 500 y 4 capturas de teléfono y 4 de tablet, con condicionados públicos (Mapfre y Rimac de viajes) contra el backend desplegado; sin capturas de ubicación | [`docs/play/`](docs/play) |
 | Ficha y seguridad de los datos | La ficha ya nombra las farmacias; la URL para borrar la cuenta sin la app es la sección 8 de la política de privacidad | [`docs/ficha_play.md`](docs/ficha_play.md), [`docs/datos_play.md`](docs/datos_play.md) |
 
-Las capturas de teléfono son de un emulador de 1080 × 2400. Play no acepta un lado más del doble del otro, así
-que se recortaron las barras del sistema y se completaron los costados repitiendo el borde (1134 × 2266).
+Las capturas de teléfono son de un emulador de 1080 × 2400 y las de tablet, de la tableta en horizontal (2560 × 1600).
+Play pide 9:16 o 16:9 exactos, así que a las de teléfono se les recortaron las barras del sistema y se completaron
+los costados repitiendo el borde (1269 × 2256), y a las de tablet se les recortaron las barras (2560 × 1440).
 
 Visto al hacer las capturas, sin tocar nada: con el condicionado de viajes de Rimac, «Me enfermo durante el viaje
 y tengo que ir al hospital, ¿me cubre?» respondió «No está en tu póliza» (citó solo coberturas del acompañante y
