@@ -218,7 +218,7 @@ class _Pasos extends StatelessWidget {
                 : Text('$n', style: const TextStyle(color: Paleta.superficie, fontWeight: FontWeight.w800, fontSize: 13)),
           ),
           const SizedBox(width: 6),
-          Text(texto, style: const TextStyle(fontWeight: FontWeight.w600)),
+          Flexible(child: Text(texto, style: const TextStyle(fontWeight: FontWeight.w600))),
         ]);
     final cuenta = guardadas >= 2 ? '$guardadas guardadas' : '$guardadas de 2';
     return Semantics(

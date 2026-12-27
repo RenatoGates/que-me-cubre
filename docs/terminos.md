@@ -1,6 +1,6 @@
 # Términos y condiciones de ¿Qué Cubre?
 
-Última actualización: 06/12/2026
+Última actualización: 26/12/2026
 
 > ¿Qué Cubre? te ayuda a leer tu póliza, pero puede equivocarse. Antes de decidir o reclamar,
 > confirma con tu aseguradora: lo que vale es tu póliza, no esta app. Al usar la app aceptas
@@ -35,6 +35,10 @@ página. Funciona como app de Android y como página web.
   gasto, presentar o no un reclamo, dejar pasar un plazo, comprar o cancelar un seguro) es
   decisión tuya. El responsable de ¿Qué Cubre? no responde por las decisiones que tomes en base
   a la app, ni por los gastos, rechazos o pérdidas que resulten de ellas.
+- **El botón "Emergencia" no llama solo.** Abre tu teléfono con el número de los Bomberos (116),
+  el SAMU (106) o la Policía (105), y la llamada la haces tú. La app no avisa a nadie por ti, no
+  representa a esos servicios y no responde por su atención. El SAMU no llega a todas las
+  regiones: si no contestan, llama a los Bomberos.
 - **Sin garantía.** El servicio se ofrece tal como está, sin garantía de que las respuestas
   sean correctas, completas o estén al día.
 - **Hasta donde lo permita la ley.** Nada de esto limita los derechos que la ley peruana te

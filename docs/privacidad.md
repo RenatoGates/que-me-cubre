@@ -1,6 +1,6 @@
 # Política de privacidad de ¿Qué Cubre?
 
-Última actualización: 06/12/2026
+Última actualización: 26/12/2026
 
 > Sin cuenta, la app no guarda nada tuyo. Con cuenta, guarda el texto de tu póliza y tus
 > últimas consultas, cifrados, y quien administra la app podría leerlos. Nunca se guarda el
@@ -76,6 +76,8 @@ expresa, con una casilla que no viene marcada.
   sección 4, sin contenido.
 - Tu ubicación no pasa por el servidor de la app ni se guarda (ver OpenStreetMap en la
   sección 4).
+- El botón "Emergencia" de la app de Android solo abre tu teléfono con el número puesto. No
+  registra que lo tocaste, no sabe si llamaste y no envía tu ubicación a nadie.
 - Tus datos de pago: los maneja Google Play.
 
 ## 3. Para qué los usamos

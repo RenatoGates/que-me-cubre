@@ -21,6 +21,8 @@ encuentres en tu PDF.
 - Qué hacer ahora: a quién avisar, qué documentos llevar y tu fecha límite para reclamar.
 - Clínicas y hospitales cerca de ti, con el registro oficial de SUSALUD, y farmacias y boticas
   en el mapa.
+- Botón de emergencia: abre tu teléfono con el número de los Bomberos, el SAMU o la Policía,
+  también sin internet.
 
 Funciones premium: guarda varias pólizas sin que se borren, compáralas para ver si pagas doble
 y mira la radiografía de cada una.

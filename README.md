@@ -283,21 +283,25 @@ público objetivo, declaraciones, el producto `consultas_200` y la prueba cerrad
 
 | Pieza | Estado | Archivo |
 |---|---|---|
-| Paquete firmado | `app-release.aab` (55,8 MB con símbolos de depuración y el mapa de R8; Play entrega a cada teléfono solo su parte), versión 1.0.0 (1), API 36, firmado con la llave de subida (verificado con `keytool -printcert`) y apuntando al backend de Render | `movil/build/app/outputs/bundle/release/` |
+| Paquete firmado | `app-release.aab` (55,9 MB con símbolos de depuración y el mapa de R8; Play entrega a cada teléfono solo su parte), versión 1.0.0 (1), API 36, firmado con la llave de subida (verificado con `keytool -printcert`) y apuntando al backend de Render | `movil/build/app/outputs/bundle/release/` |
 | Llave de subida | RSA de 4096 bits, válida hasta 2054, fuera del repositorio; la contraseña, al azar, solo en `movil/android/key.properties` (ignorado por git, verificado con `git check-ignore`) | [`movil/android/app/build.gradle.kts`](movil/android/app/build.gradle.kts) |
-| Entrar con Google en las copias de Play | Pendiente: `google-services.json` tiene solo la huella de depuración. Faltan la de subida y la de Play | [`docs/play/formularios.md`](docs/play/formularios.md) |
+| Entrar con Google en las copias de Play | La huella de subida ya está en Firebase y en un cliente OAuth de Android. Falta la de Play, que aparece después de la primera subida | [`docs/play/formularios.md`](docs/play/formularios.md) |
 | Verificar compras | Pendiente: la cuenta de servicio con acceso a la Play Developer API, pegada en Render como `QMC_PLAY_CUENTA_SERVICIO` | [`backend/pagos.py`](backend/pagos.py) |
-| Gráficos | Ícono de 512 px, gráfico de funciones de 1024 × 500 y 4 capturas de teléfono y 4 de tablet, con condicionados públicos (Mapfre y Rimac de viajes) contra el backend desplegado; sin capturas de ubicación | [`docs/play/`](docs/play) |
+| Gráficos | Ícono de 512 px, gráfico de funciones de 1024 × 500 y 5 capturas de teléfono y 5 de tablet, con un condicionado público (Mapfre de viajes) contra el backend desplegado; sin capturas de ubicación | [`docs/play/`](docs/play) |
+| Botón de emergencia | «Emergencia» en amarillo al centro de la barra de abajo, en todas las pestañas, y también mientras carga, sin internet o si la app pide actualizarse. Elige Bomberos (116), SAMU (106) o Policía (105) y abre el teléfono con el número puesto. La persona toca llamar: Android no deja que una app llame sola a un número de emergencia (`ACTION_CALL` los rechaza), y así no hay llamadas falsas por un toque sin querer. No pide permisos ni deja registro. En un equipo sin línea dice «Marca 116 desde un teléfono»: en la tableta de prueba, Samsung abría «Llamadas en otros dispositivos», que no llega a emergencias. El 911 no está porque sigue en pruebas en unos distritos de Lima. Amarillo y no rojo: el rojo está reservado para «no cubre» | [`movil/lib/emergencia.dart`](movil/lib/emergencia.dart), [`movil/test/emergencia_test.dart`](movil/test/emergencia_test.dart) |
 | Ficha y seguridad de los datos | La ficha ya nombra las farmacias; la URL para borrar la cuenta sin la app es la sección 8 de la política de privacidad | [`docs/ficha_play.md`](docs/ficha_play.md), [`docs/datos_play.md`](docs/datos_play.md) |
 
-Las capturas de teléfono son de un emulador de 1080 × 2400 y las de tablet, de la tableta en horizontal (2560 × 1600).
-Play pide 9:16 o 16:9 exactos, así que a las de teléfono se les recortaron las barras del sistema y se completaron
-los costados repitiendo el borde (1269 × 2256), y a las de tablet se les recortaron las barras (2560 × 1440).
+Las capturas de teléfono son de un emulador con la pantalla puesta en 1269 × 2384 y las de tablet, de la tableta en
+horizontal (2560 × 1600). Play pide 9:16 o 16:9 exactos: recortando las barras del sistema quedan en 1269 × 2256 y
+2560 × 1440, sin deformar nada.
 
 Visto al hacer las capturas, sin tocar nada: con el condicionado de viajes de Rimac, «Me enfermo durante el viaje
 y tengo que ir al hospital, ¿me cubre?» respondió «No está en tu póliza» (citó solo coberturas del acompañante y
 de traslado de un familiar). Con el de Mapfre, la misma pregunta dio «Cubre con límites» con su cita verificada.
-Queda por revisar contra el texto del PDF de Rimac antes de cambiar algo.
+Revisado contra el PDF (26/12/2026): **la respuesta de Rimac está mal**. El artículo 9.º, numeral 9.1, pág. 5, cubre
+consultas e internación por «enfermedad aguda e imprevista». El texto está completo en el índice, así que falla la
+búsqueda o la lectura del modelo, no la extracción. No se cambió nada: el arreglo se mide con el banco de preguntas, y
+cada corrida gasta en el modelo.
 
 ## Instalación
 

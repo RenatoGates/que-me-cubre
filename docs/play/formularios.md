@@ -18,8 +18,9 @@ La seguridad de los datos está en [`../datos_play.md`](../datos_play.md) y la f
   Integridad de la app → Firma de apps, después de la primera subida.
 
 Las dos huellas tienen que estar registradas en el proyecto de Firebase (Configuración del
-proyecto → tu app de Android → Agregar huella digital). Después hay que bajar de nuevo
-`google-services.json`. Si no se registran, «Entrar con Google» falla en las copias instaladas
+proyecto → tu app de Android → Agregar huella digital) y en un cliente OAuth de Android cada una. No
+hace falta bajar de nuevo `google-services.json`: la app recibe del servidor el cliente que usa para
+entrar. Si no se registran, «Entrar con Google» falla en las copias instaladas
 desde Play.
 
 ## Acceso a la app (instrucciones para la revisión)
@@ -30,8 +31,14 @@ desde Play.
   puede crear con correo y contraseña o entrar con Google. Como PDF de prueba sirve cualquier
   condicionado público de seguro de viaje, por ejemplo el de Rimac que está en
   https://github.com/RenatoGates/que-me-cubre/tree/main/data/polizas.
-- Si Play pide una cuenta de prueba, se crea una con un correo tuyo de pruebas y se pega aquí.
-  Su contraseña no va al repositorio.
+- **Texto en inglés para «Sign in details»** (412 caracteres; el nombre de la entrada es
+  «Guest mode (no account needed)»):
+
+  > No sign-in is needed for the main features. Open the app, tap "Subir el PDF de mi póliza" and pick a Spanish insurance policy PDF. Sample: https://github.com/RenatoGates/que-me-cubre/raw/main/data/polizas/mapfre_viajes.pdf . Then type a question, e.g. "Me enfermo durante el viaje, ¿me cubre?", and tap "Preguntar". The tabs "Historial" and "Cerca de ti" and the button "Emergencia" also work without an account.
+
+- Play pide además declarar que los datos dan acceso a toda la app, también a lo que va con
+  cuenta. Para eso hace falta una cuenta de prueba, con un correo tuyo de pruebas. Su contraseña
+  se escribe solo en Play, nunca en el repositorio.
 
 ## Anuncios
 
@@ -39,12 +46,15 @@ desde Play.
 
 ## Clasificación del contenido (cuestionario IARC)
 
-- **Categoría:** Utilidades, productividad, comunicación u otra (no es un juego).
+- **Categoría:** «All Other App Types» (no es un juego).
 - Violencia, sexo, lenguaje soez, drogas, apuestas: **No** en todas.
+- **¿Muestra contenido que no viene en la descarga inicial, como contenido generado por IA?** Sí
+  (las respuestas); sin violencia, sexo, lenguaje ofensivo ni drogas.
 - **¿Los usuarios pueden interactuar o intercambiar contenido entre sí?** No.
 - **¿Comparte la ubicación del usuario con otros usuarios?** No.
 - **¿Permite comprar productos digitales?** Sí (consultas adicionales, con Google Play Billing).
-- **¿Es un navegador web o un buscador?** No.
+- **¿Las compras incluyen artículos al azar?** No.
+- **¿Es un navegador web o un buscador?** No. **¿Es de noticias o educativa?** No.
 
 ## Público objetivo
 
@@ -56,6 +66,7 @@ desde Play.
 
 | Declaración | Respuesta |
 |---|---|
+| Botón de emergencia | Abre el teléfono (`tel:`) con el 116, el 106 o el 105; la llamada la hace la persona. Sin permiso `CALL_PHONE` y sin enviar datos. En «Apps de salud» se marca también «Emergencias y primeros auxilios» |
 | App de noticias | No |
 | App de gobierno | No |
 | Apps de COVID-19 | No |
@@ -90,10 +101,10 @@ Para que el servidor verifique y confirme las compras:
 |---|---|---|
 | `icono_512.png` | Ícono de la app | 512 × 512, PNG con transparencia |
 | `grafico_destacado.png` | Gráfico de funciones | 1024 × 500 |
-| `telefono_*.png` | Capturas de teléfono | 1269 × 2256 (9:16) |
-| `tableta_*.png` | Capturas de tablet de 7 y de 10 pulgadas (las mismas en las dos ranuras) | 2560 × 1440 (16:9) |
+| `telefono_*.png` | 5 capturas de teléfono | 1269 × 2256 (9:16) |
+| `tableta_*.png` | 5 capturas de tablet de 7 y de 10 pulgadas (las mismas en las dos ranuras) | 2560 × 1440 (16:9) |
 
-Las capturas usan solo condicionados públicos (Rimac y Mapfre de viajes). No hay capturas de
+Las capturas usan solo un condicionado público (Mapfre de viajes). No hay capturas de
 «Cerca de ti», porque mostrarían una ubicación.
 
 ## Prueba cerrada antes de producción
@@ -107,15 +118,20 @@ producción.
 3. Cada tester abre el enlace de inscripción y luego instala desde Play.
 4. A los 14 días: Panel → Solicitar acceso a producción.
 
-## Estado en Play Console y Google Cloud (22 de diciembre de 2026)
+## Estado en Play Console y Google Cloud (26 de diciembre de 2026)
 
 Hecho:
 
-- Ficha de Play (es-419): descripciones, ícono, gráfico de funciones, 4 capturas de teléfono y
-  4 de tablet en las ranuras de 7 y de 10 pulgadas. Guardada como borrador.
+- Ficha de Play (es-419): descripciones, ícono, gráfico de funciones, 5 capturas de teléfono y
+  5 de tablet en las ranuras de 7 y de 10 pulgadas. Guardada como borrador.
 - Contenido de la app: política de privacidad, anuncios (no), ID de publicidad (no; el APK no pide
   `AD_ID`), apps gubernamentales (no), funciones financieras (ninguna), apps de salud
-  («Servicios y administración de atención médica»).
+  («Servicios y administración de atención médica» y «Emergencias y primeros auxilios»).
+- Clasificación del contenido (IARC): para todas las edades en casi todos los países (PEGI 3,
+  ESRB Everyone, 3+) y 14+ en Brasil. Se declaró que muestra contenido que no viene en la
+  descarga (respuestas generadas por IA) y que vende productos digitales.
+- Estado de comerciante de la app (el mismo de la cuenta) y enlace a los términos.
+- Configuración de la ficha: categoría Productividad, correo y web de contacto.
 - Seguridad de los datos: los 9 tipos de [`datos_play.md`](../datos_play.md) con sus usos, cifrado
   en tránsito, cuentas con usuario y contraseña y con OAuth, y las URL para borrar la cuenta y
   para borrar datos sueltos. Guardada como borrador: Play no deja enviarla hasta completar
@@ -129,9 +145,6 @@ Falta (decisiones o datos de la cuenta):
 - Datos de acceso: la app tiene partes con cuenta y compras, así que Play pide una cuenta de
   prueba para revisión. Hay que crearla y anotar el correo y la contraseña en Play.
 - Público objetivo (18+), después de los datos de acceso.
-- Clasificación del contenido: el cuestionario de IARC, que pide aceptar sus términos.
-- Estado de comerciante de la app y enlace a los términos.
-- Configuración de la ficha: categoría (Productividad o Finanzas) y correo de contacto.
 - Perfil de pagos, el producto `consultas_200`, la cuenta de servicio y la prueba cerrada.
 - Después de la primera subida: registrar la SHA-1 de la llave de firma de Play en Firebase y en
-  otro cliente OAuth Android, y bajar de nuevo `google-services.json`.
+  otro cliente OAuth Android.

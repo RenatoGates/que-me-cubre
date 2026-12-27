@@ -27,6 +27,10 @@ class Textos {
     'La radiografía de cada póliza',
     'Más consultas para tus casos',
   ];
+  static const emergencia = 'Emergencia';
+  static const aQuienLlamar = '¿A quién llamas?';
+  static const diDondeEstas = 'Es gratis. Di primero dónde estás.';
+  static String equipoSinLlamadas(String numero) => 'Este equipo no hace llamadas. Marca $numero desde un teléfono.';
   static const sinConexion = 'No pude conectarme. Vuelve a intentar en un momento.';
   static const subidaLenta = 'Tu póliza está tardando demasiado en leerse. Si tiene muchas páginas, sube solo el '
       'condicionado y tus condiciones particulares, o vuelve a intentar en un minuto.';
